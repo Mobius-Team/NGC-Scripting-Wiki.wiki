@@ -58,3 +58,13 @@ for example, with i = 1;
 will evaluate to true as by LSL spec, while on XEngine it will evaluate to false, because it will do (i == 2) first
 
 Even if not useful in this case, **always use parentheses (...) to enforce the order you need (and do this in any language)!** 
+
+# New language extensions 
+**Scripts using these features will only work on a compatible YEngine version. They will not compile or run on XEngine or older versions of YEngine. **
+
+If the second line of a script is (currently first line needs to be present, empty or with script engine selection)
+```LSL
+yoptions;
+```
+The following Yengine specific language extensions are activated
+* 
