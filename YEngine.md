@@ -1,13 +1,14 @@
 Welcome to the YEngineWiki wiki!
 
 # Introduction
-This is a fully functional alternative to [XEngine](http://opensimulator.org/wiki/XEngine) for LSL/OSSL scripts, featuring
 
-    * Preemptive Multitasking
-    * Improved script syntax
-    * Expressions evaluation order closer to original LSL specification
-    * Memory heap and stack use control per script
-    * Optional new language extensions 
+This is a fully functional alternative to [XEngine](http://opensimulator.org/wiki/XEngine) for LSL/OSSL scripts, featuring:
+
+* Preemptive Multitasking
+* Improved script syntax
+* Expressions evaluation order closer to original LSL specification
+* Memory heap and stack use control per script
+* Optional new language extensions 
 
 YEngine does direct translation from script language to .net IL code, this makes it compile faster than XEngine. XEngine translates script language to C#, and then uses .net compiler to generate IL, this is naturally slower. While XEngine could compile scripts in other languages like C#, YEngine only supports LSL. Due to security issues, those other languages could not be actually used, except on very special and restricted cases.
 
@@ -33,14 +34,27 @@ This, for example, solves one of XEngine worse problems: llSleep() and other int
 
 YEngine follows more closely the LSL script syntax and execution order. statements like
 
-`lsk
+```LSL
 if(oneKey)
-   ...`
+   ...
+```
 
 should now work.
 
-`lsl
+```LSL
 llSomething; // missing()
 break; // but see new extensions
-`
+```
 are now errors 
+
+#  Expressions evaluation order
+
+Complex statements execution order is closer to LSL specification than XEngine execution order.
+
+for example, with i = 1;
+```LSL
+((i == 2) && (i++ == 1))
+```
+will evaluate to true as by LSL spec, while on XEngine it will evaluate to false, because it will do (i == 2) first
+
+Even if not useful in this case, **always use parentheses (...) to enforce the order you need (and do this in any language)!** 
