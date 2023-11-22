@@ -33,7 +33,7 @@ This, for example, solves one of XEngine worse problems: llSleep() and other int
 
 YEngine follows more closely the LSL script syntax and execution order. statements like
 
-`
+`lsk
 if(oneKey)
    ...`
 
