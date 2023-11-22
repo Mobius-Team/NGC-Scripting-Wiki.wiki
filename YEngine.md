@@ -67,4 +67,73 @@ If the second line of a script is (currently first line needs to be present, emp
 yoptions;
 ```
 The following Yengine specific language extensions are activated
-* 
+
+* advflowctl - provide traditional break/continue/switch/case statements
+* arrays - provide an associative mutable datatype
+* chars - provide the character datatype
+* include - read source from another location
+* inline events - handle event processing inline instead of using event handle
+* norighttoleft - enables an optimization
+* objects - provide mechanism to create script-definable class types, including generics and fixed-dimension arrays
+* trycatch - provide mechanism to catch exceptions
+
+**Notes:**
+1. Scripts using these features will not compile or run on XEngine. 
+
+2. The keywords that are part of the extensions will not be recognized until the corresponding yoption statement has been given, so the new keywords don't interfere with existing scripts.
+
+3. The parts of the yoption statement are case-insensitive. 
+
+#  Memory heap and stack use control
+
+YEngine keeps control of the memory a script uses.
+There are two types of memory:
+
+* Stack holds function arguments and simple local variables.
+* Heap holds global variables and complex variables like lists or strings, even if they are local to a method/event.
+
+The maximum memory a script can use can be configured in the OpenSim.ini section [YEngine]
+```INI
+[YEngine]
+; maximum stack a script can use in KB
+;ScriptStackSize = 2048
+   
+; maximum heap memory a script can use in KB
+;ScriptHeapSize = 1024
+```
+You may need to increase these values 
+
+# Activation
+
+OpenSimulator default configuration selects XEngine. To change to YEngine you need to change OpenSim.ini:
+[Startup] section:
+```
+DefaultScriptEngine= "YEngine"
+```
+
+[YEngine] section:
+```
+Enable = true
+```
+
+[XEngine] section:
+```
+Enable = false
+```
+
+**Note:** in theory, OpenSimulator could run several engines at the same time, but we should not do that with XEngine and YEngine.
+
+#Configuration
+
+Please see file OpenSimDefaults.ini, section [YEngine] for details.
+As in all case, if you need to change something, copy respective lines to similar location on file OpenSim.ini, and change there
+
+# Origins
+
+YEngine is a modified derivative of XMREngine.
+XMREngine was developed by teams of DreamNation and Avination grids, based on early work by Meta7.
+It is still in use by DreamNation.
+
+http://wiki.dreamnation.net/index.php/XMREngine_Script_Engine
+
+A lot of information about XMREngine no longer applies to YEngine. Some features may still work, but may be removed or changed. 
