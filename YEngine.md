@@ -6,7 +6,7 @@ This is a fully functional alternative to [XEngine](http://opensimulator.org/wik
 
 * Preemptive Multitasking
 * Improved script syntax
-* Expressions evaluation order closer to original LSL specification
+* Expressions evaluation order closer to original LSL specification via [[yoptions]]
 * Memory heap and stack use control per script
 * Optional new language extensions 
 
