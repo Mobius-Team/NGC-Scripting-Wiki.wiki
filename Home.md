@@ -30,7 +30,7 @@ An event cannot interrupt another event. Processing of the previous event must b
 If you have never written a script in LSL before, then please have a look at the [LSL wiki](http://wiki.secondlife.com/wiki/LSL_Tutorial) to learn the scripting basics. If you do have (some) experience with writing or editing LSL scripts, then the procedure is identical to the procedure on SL. Known problems:
 
 * Error messages about scripting errors are often cryptic, and tend to be long.
-* Script syntax and execution may depend on the engine used, such as [[YEngine]], [[Phlox]], [[DotNetEngine]]. 
+* Script syntax and execution may depend on the engine used, such as [[YEngine]], [[Phlox]], [[DotNetEngine]], & [[XEngine]]. 
 * On teleports or crossings from a region using YEngine to a region using XEngine, script state (like changed values on global variables) is lost. Should be okay on the inverse direction. 
 
 ## Scripting System Status
