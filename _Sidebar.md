@@ -1,5 +1,5 @@
 * [[Home]]
-
+  1. [[ About scripting]]
 * [[YEngine]]
   1. [[Yoptions]]
   2. [[LSL-Functions Status]]
@@ -8,4 +8,5 @@
   5. [[LSL-Types Status]]
   6. [[OSSL Functions with examples]]
   7. [[OSSL Constants]]
+  8. [[Experience Tools]]
   
