@@ -17,4 +17,4 @@ yoptions;
  | [[objects]] | Provides a mechanism to create script-definable class types, including generics and fixed-dimension arrays |
  | [[trycatch]] | Provides a mechanism to catch exceptions |
  | [samples](example-scripts-using-yoptions) | Example scripts using YEngine features |
- | all | useful if using 4 or more options. does not support norighttoleft |
+ | all | useful if using 4 or more options. does not support norighttoleft ```LSL yoptions all;```|
