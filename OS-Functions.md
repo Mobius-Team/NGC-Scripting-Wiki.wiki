@@ -76,6 +76,46 @@
 ### Prim
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
+| [[osClearIneria]] |  | [[osClearObjectAnimations]] |  |
+| [[osDie]] |  | [[osForceBreakAllLinks]] |  |
+| [[osForceBreakLink]] |  | [[osForceCreateLink]] |  |
+| [[osGetInertiaData]] |  | [[osGetInventoryItemKey]] |  |
+| [[osGetInventoryName]] |  | [[osGetInventoryNames]] |  |
+| [[osGetInventoryItemKeys]] |  | [[osGetInventoryDesc]] |  |
+| [[osGetInventoryLastOwner]] |  | [[osGetLinkInventoryName]] |  |
+| [[osGetLinkInventoryNames]] |  | [[osGetLinkInventoryItemKey]] |  |
+| [[osGetLinkInventoryItemKeys]] |  | [[osGetLinkInventoryKey]] |  |
+| [[osGetLinkInventoryDesc]] |  | [[osGetLinkInventory]] |  |
+| [[osGetLinkInventoryList]] |  | [[osRemoveLinkInventory]] |  |
+| [[osGetLastChangedEventKey]] |  | [[osGetLinkNumber]] |  |
+| [[osLinkPrimitiveParams]] |  | [[osPrimitiveParams]] |  |
+| [[osGetRezzingObject]] |  | [[osGetSitActiveRage]] |  |
+| [[osGetLinkSitActiveRage]] |  | [[osGetSitTargetPos]] |  |
+| [[osGetSitTargetRot]] |  | [[osGetStandTarget]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
  
 ### Prim Drawing / Dynamic Texture
 | Function | Description | Function | Description |
