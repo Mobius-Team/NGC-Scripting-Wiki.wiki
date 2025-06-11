@@ -50,8 +50,17 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 ## T
 
 ## U
+* [[llUnescapeURL]]
+* [[llUnSit]]
+* [[llUpdateCharacter]]
+* [[llUpdateKeyValue]]
 
 ## V
+* [[llVecDist]]
+* [[llVecMag]]
+* [[llVecNorm]]
+* [[llVerifyRSA]]
+* [[llVolumeDetect]]
 
 ## W
 * [[llWanderWithin]]
