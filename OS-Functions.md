@@ -59,7 +59,20 @@
 ### NPCs
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
- 
+| [[osIsNpc]] |  | [[osNpcCreate]] |  |
+| [[osGetNpcList]] |  | [[osNpcGetPos]] |  |
+| [[osNpcGetRot]] |  | [[osNpcGetOwner]] |  |
+| [[osNpcLookAt]] |  | [[osNpcLoadAppearence]] |  |
+| [[osNpcMoveTo]] |  | [[osNpcMoveToTarget]] |  |
+| [[osNpcPlayAnimation]] |  | [[osNpcRemove]] |  |
+| [[osNpcSaveAppearence]] |  | [[osNpcSay]] |  |
+| [[osNpcSayTo]] |  | [[osNpcSetProfileAbout]] |  |
+| [[osNpcSetProfileImage]] |  | [[osNpcSetRot]] |  |
+| [[osNpcSetShout]] |  | [[osNpcSit]] |  |
+| [[osNpcStand]] |  | [[osNpcStopMoveToTarget]] |  |
+| [[osNpcStopAnimation]] |  | [[osNpcTouch]] |  |
+| [[osNpcWhisper]] |  |  |  |
+
 ### Prim
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
