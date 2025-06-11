@@ -19,14 +19,17 @@
   4. [[Events]]
        1. [[LL Events]]
        2. [[OS Events]]
-  5. [[Types]]
+  5. [[Operators]]
+  6. [[Types]]
        1. [[LL Types]]
        2. [[OS Types]]
-  6. [[SL LSL Compatibility Status]]
+  7. [[Flow Control]]
+  8. [[Tutorials]]
+  9. [[SL LSL Compatibility Status]]
        1. [[LSL-Functions Status]]
        2. [[LSL-Constants Status]]
        3. [[LSL-Events Status]]
        4. [[LSL-Types Status]]
-  7. Misc.   
+  10. Misc.   
       1. [[Experience Tools]]
   
