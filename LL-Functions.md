@@ -14,12 +14,35 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 ## A
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llAbs]] |  | [[llAcos]] |  |
+| [[llAddToLandBanList]] |  | [[llAddToLandList]] |  |
+| [[llAdjustDamage]] |  | [[llAdjustSoundVolume]] |  |
+| [[llAgentInExperince]] |  | [[llAllowInventoryDrop]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
 
 ## B
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
+| [[ll]] |  | [[ll]] |  |
 
 ## C
 | Function | Description | Function | Description |
