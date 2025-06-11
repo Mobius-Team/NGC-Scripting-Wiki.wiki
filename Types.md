@@ -12,7 +12,7 @@ integer myVar = 123;
 # Pass-by-value
 [LSL](Linden-Scripting-Language) as a language uses pass‑by‑value for all types. When a value (it can be the value in a variable) is passed as a parameter to a function, that function is provided with it's own unique copy of the value. So if in the course of executing the function, the function modifies the parameter, that modification only changes the functions copy of the value, it does not effect or change the original (or other copies).
 
-  * Built in functions will never modify the variables used as parameters.
+  * [Built in functions](Functions) will never modify the variables used as parameters.
   * User functions that change the values of parameters inside the function scope will not have those changes applied to the variables that supplied those parameters.
 
 ## Example
