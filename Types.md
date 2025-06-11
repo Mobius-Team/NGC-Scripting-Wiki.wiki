@@ -6,12 +6,13 @@ An integer for example, defines that the variable which will hold this kind (or 
 
 | type | example |
 |:-------------:|:-------------:|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| integer | 42 |
+| float | 3.14159 |
+| string | "Hello, world!" |
+| key | "1fc26194-b2c1-e5e3-20e5-45cb3ae7f73e" |
+| vector | <1.0, 2.0, 3.0> |
+| rotation | <0.0, 0.0, 0.0, 1.0> |
+| list | [42, 3.14159, "value"] |
 # Example
 ```LSL
 integer myVar = 123;
