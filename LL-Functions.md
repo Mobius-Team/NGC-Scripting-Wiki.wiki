@@ -12,40 +12,95 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 ***
 
 ## A
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## B
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## C
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## D
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## E
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## F
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## G
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## H
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## I
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## J
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## K
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## L
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## M
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## N
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## O
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## P
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## R
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
 
 ## S
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
+
 * [[llSameGroup]]
 * [[llSay]]
 * [[llScaleByFactor]]
@@ -148,6 +203,10 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llStringToBase64]]
 
 ## T
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
+
 * [[llTakeCamera]]
 * [[llTakeControls]]
 * [[llTan]]
@@ -165,12 +224,20 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llTriggerSoundLimited]]
 
 ## U
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
+
 * [[llUnescapeURL]]
 * [[llUnSit]]
 * [[llUpdateCharacter]]
 * [[llUpdateKeyValue]]
 
 ## V
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
+
 * [[llVecDist]]
 * [[llVecMag]]
 * [[llVecNorm]]
@@ -178,6 +245,10 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llVolumeDetect]]
 
 ## W
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
+|  |  |  |  |
+
 * [[llWanderWithin]]
 * [[llWater]]
 * [[llWhisper]]
@@ -185,6 +256,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llWorldPosToHUD]]
 
 ## X
-* [[llXorBase64]]
-* [[llXorBase64Strings]]
-* [[llXorBase64StringsCorrect]]
+| Function | Description | Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- | :------: | :---------- |
+| [[llXorBase64]] |  | [[llXorBase64Strings]] |  | [[llXorBase64StringsCorrect]] |  | 
