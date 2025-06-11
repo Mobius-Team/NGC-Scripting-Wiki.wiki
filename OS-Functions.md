@@ -131,22 +131,13 @@
 ### Sound
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
- 
+| [[osAdjustSoundVolume]] |  | [[osCollisionSound]] |  |
+| [[osLoopSound]] |  | [[osLoopSoundMaster]] |  |
+| [[osLoopSoundSlave]] |  | [[osPlaySound]] |  |
+| [[osPlaySoundSlave]] |  | [[osPreloadSound]] |  |
+| [[osSetSoundRadius]] |  | [[osStopSound]] |  |
+| [[osTriggerSound]] |  | [[osTriggerSoundLimited]] |  |
+| [[osTriggerSoundAtPos]] |  |  |  |
  
 ### HTTP
 | Function | Description | Function | Description |
@@ -211,21 +202,9 @@
 ### Administration
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  | 
+| [[osConsoleCommand]] |  | [[osRegionNotice]] |  |
+| [[osRegionRestart]] |  | [[osSetParcelMediaURL]] |  |
+| [[osSetParcelMusicURL]] |  | [[osSetParcelSIPAddress]] |  |
 
 ### Script
 | Function | Description |
