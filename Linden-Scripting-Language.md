@@ -1,1 +1,1 @@
-LSL (Linden Scripting Language) is the scripting language that gives behavior to Second Life primitives, objects, and avatars. This is a community effort to provide an accurate & open documentation resource on LSL for scripters of all skill levels. 
+LSL (Linden Scripting Language) is the scripting language that gives behavior to primitives, objects, and avatars in both Second Life and Virtual Worlds based on OpenSimulator, NGC, Halcyon & Whitecore. This is a community effort to provide an accurate & open documentation resource on LSL for scripters of all skill levels. 
