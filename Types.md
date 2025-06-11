@@ -4,6 +4,14 @@ A data type is a definition of the type or format of data.
 
 An integer for example, defines that the variable which will hold this kind (or 'type') of data shall contain only integers, which for 32-bit are whole number values in the range of 0x00000000 to 0xFFFFFFFF.
 
+| type | example |
+|:-------------:|:-------------:|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 # Example
 ```LSL
 integer myVar = 123;
