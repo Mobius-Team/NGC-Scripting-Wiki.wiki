@@ -6,3 +6,8 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * User functions that change the values of parameters inside the function scope will not have those changes applied to the variables that supplied those parameters. 
 
 We currently have two types of functions in LSL: the standard [Linden functions](LL-Functions) found in standard LSL, and [The OSSL Functions](OS-Functions), which is an extended set of features to LSL.
+
+| | Description |
+| :---: | :--- |
+| [[LL Functions]] | Standard LSL Functions |
+| [[OS Functions]] | Extented Functions via OSSL |
