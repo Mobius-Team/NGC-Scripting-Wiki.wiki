@@ -1,0 +1,83 @@
+Operators are used to cause an operation (or mathematical action) to be performed on one (such as !) or two operands. The easy and common example is 1 + 2 where 1 and 2 are operands, and the + is the operator. This concept can be extended much further with LSL since operands can be variables with the special case of the assignment operators requiring that the left hand side be a variable.
+
+The following table lists the operators in descending order of evaluation, i.e. higher in the table means higher evaluation precedence. Multiple operators on the same line share evaluation precedence. Parenthesize an expression if you need to force an evaluation order. 
+{| bgcolor="#FFFFFF" border="1"  cellspacing="2" cellpadding="6"
+|- bgColor="#A7C1F2"
+! Operator
+! Description
+! Usage Example
+|- 
+| <code>()</code>
+|| parentheses: grouping and evaluation precedence
+|| <code>integer val = a * (b + c);</code>
+|-
+| <code>[]</code>
+|| brackets: list constructor
+|| <code>list lst = [a, 2, "this", 0.01];</code>
+|-
+| <code>(''type'')</code>
+|| typecasting
+|| <code>string message = "The result is:" + (string)result;</code>
+|- 
+| <code>!</code> <code>~</code> <code>++</code> <code>--</code>
+|| logical NOT, bitwise NOT, increment, decrement
+|| <code>counter++;</code>
+|-
+| <code>*</code> <code>/</code> <code>%</code>
+|| multiply/dot product, divide, modulus/cross product
+|| <code>integer rollover = (count + 1) % 5;</code>
+|-
+| <code>-</code>
+|| subtraction, negation
+|| <code>integer one = 3 - 2;</code>
+<code>integer neg_one = -1;</code>
+|-
+| <code>+</code>
+|| addition, string concatenation
+|| <code>integer two = 1 + 1;</code>
+<code>string text = "Hello" + " world";</code>
+|-
+| <code>+</code>
+|| list concatenation
+|| <code>list myList = [1, 2, 3] + [4, 5];</code>
+<code>list newList = oldList + addList;</code>
+|-
+| <code>&lt;&lt;</code> <code>&gt;&gt;</code>
+|| {{Wikipedia|Arithmetic_shift|arithmetic}} left shift, {{Wikipedia|Arithmetic_shift|arithmetic}} right shift
+|| <code>integer eight = 4 &lt;&lt; 1;</code>
+<code>integer neg_one = -2 &gt;&gt; 1;</code>
+|-
+| <code>&lt;</code> <code>&lt;=</code> <code>&gt;</code> <code>&gt;=</code>
+|| less than, less than or equal to, greater than, greater than or equal to
+|| <code>integer isFalse = (6 &lt;= 4);</code>
+|-
+| <code>==</code> <code>!=</code>
+|| comparison: equal, not equal
+|| <code>integer isFalse = ("this" == "that");</code>
+|-
+| <code>&</code>
+|| bitwise AND
+|| <code>integer zero = 4 & 2;</code>
+<code>integer four = 4 & 4;</code>
+|-
+| <code>^</code>
+|| bitwise XOR
+|| <code>integer zero = 4 ^ 4;</code>
+<code>integer six = 4 ^ 2;</code>
+|-
+| <code><nowiki>|</nowiki></code>
+|| bitwise OR
+|| <code>integer four = 4 <nowiki>|</nowiki> 4;</code>
+<code>integer six = 4 <nowiki>|</nowiki> 2;</code>
+|-
+| <code>&&</code> <code><nowiki>||</nowiki></code>
+|| logical AND, logical OR
+|| <code>integer isFalse = (FALSE && TRUE);</code>
+<code>integer isTrue = (FALSE <nowiki>||</nowiki> TRUE);</code>
+|-
+| <code>=</code> <code>+=</code> <code>-=</code> <code>*=</code> <code>/=</code> <code>%=</code>
+|| assignment
+|| <code>integer four = 4;</code>
+<code>integer eight = four; eight *= 2;</code>
+|}
+
