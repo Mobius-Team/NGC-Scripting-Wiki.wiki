@@ -6,7 +6,7 @@ If the second line of a script is (currently first line needs to be present, emp
 yoption;
 ```
 
- | Yoption | Discription |
+ | Yoption | Description |
  | :---: | --- |
  | [[advflowctl]] | Provides traditional break/continue/switch/case statements |
  | [[arrays]] | Provides an associative mutable datatype |
