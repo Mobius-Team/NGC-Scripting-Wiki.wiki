@@ -99,161 +99,88 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 ## S
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
-
-* [[llSameGroup]]
-* [[llSay]]
-* [[llScaleByFactor]]
-* [[llScaleTexture]]
-* [[llScriptDanger]]
-* [[llScriptProfiler]]
-* [[llSendRemoteData]]
-* [[llSensor]]
-* [[llSensorRemove]]
-* [[llSensorRepeat]]
-* [[llSetAgentEnvironment]]
-* [[llSetAgentRot]]
-* [[llSetAlpha]]
-* [[llSetAngularVelocity]]
-* [[llSetAnimationOverride]]
-* [[llSetBuoyancy]]
-* [[llSetCameraAtOffset]]
-* [[llSetLinkCamera]]
-* [[llSetCameraEyeOffset]]
-* [[llSetCameraParams]]
-* [[llSetClickAction]]
-* [[llSetColor]]
-* [[llSetContentType]]
-* [[llSetDamage]]
-* [[llSetEnvironment]]
-* [[llSetForce]]
-* [[llSetForceAndTorque]]
-* [[llSetGroundTexture]]
-* [[llSetHoverHeight]]
-* [[llSetInventoryPermMask]]
-* [[llSetKeyframedMotion]]
-* [[llSetLinkAlpha]]
-* [[llSetLinkColor]]
-* [[llSetLinkGLTFOverrides]]
-* [[llSetLinkMedia]]
-* [[llSetLinkRenderMaterial]]
-* [[llSetLinkSitFlags]]
-* [[llSetLinkTexture]]
-* [[llSetLinkTextureAnim]]
-* [[llSetLocalRot]]
-* [[llSetMemoryLimit]]
-* [[llSetObjectDesc]]
-* [[llSetObjectName]]
-* [[llSetObjectPermMask]]
-* [[llSetParcelMusicURL]]
-* [[llSetPayPrice]]
-* [[llSetPhysicsMaterial]]
-* [[llSetPos]]
-* [[llSetLinkPrimitiveParams]]
-* [[llSetLinkPrimitiveParamsFast]]
-* [[llSetPrimitiveParams]]
-* [[llSetPrimMediaParams]]
-* [[llSetPrimURL]]
-* [[llSetRegionPos]]
-* [[llSetRemoteScriptAccessPin]]
-* [[llSetRenderMaterial]]
-* [[llSetRot]]
-* [[llSetScale]]
-* [[llSetScriptState]]
-* [[llSetSculptAnim]]
-* [[llSetSitText]]
-* [[llSetSoundQueueing]]
-* [[llSetSoundRadius]]
-* [[llSetStatus]]
-* [[llSetText]]
-* [[llSetTexture]]
-* [[llSetTextureAnim]]
-* [[llSetTimerEvent]]
-* [[llSetTorque]]
-* [[llSetTouchText]]
-* [[llSetVehicleFlags]]
-* [[llSetVehicleFloatParam]]
-* [[llSetVehicleRotationParam]]
-* [[llSetVehicleType]]
-* [[llSetVehicleVectorParam]]
-* [[llSetVelocity]]
-* [[llSHA1String]]
-* [[llSHA256String]]
-* [[llShout]]
-* [[llSignRSA]]
-* [[llSin]]
-* [[llSitOnLink]]
-* [[llSitTarget]]
-* [[llSleep]]
-* [[llSound]]
-* [[llSoundPreload]]
-* [[llSqrt]]
-* [[llsRGB2Linear]]
-* [[llsRGB2Linear/ja]]
-* [[llStartAnimation]]
-* [[llStartObjectAnimation]]
-* [[llStopAnimation]]
-* [[llStopHover]]
-* [[llStopLookAt]]
-* [[llStopMoveToTarget]]
-* [[llStopObjectAnimation]]
-* [[llStopPointAt]]
-* [[llStopSound]]
-* [[llStringLength]]
-* [[llStringToBase64]]
+| [[llSameGroup]] |  | [[llSay]] | |
+| [[llScaleByFactor]] | | [[llScaleTexture]] | |
+| [[llScriptDanger]] | | [[llScriptProfiler]]  | |
+| [[llSendRemoteData]] | | [[llSensor]] | |
+| [[llSensorRemove]] | | [[llSensorRepeat]] | |
+| [[llSetAgentEnvironment]] | | [[llSetAgentRot]] | |
+| [[llSetAlpha]] | | [[llSetAngularVelocity]] | |
+| [[llSetAnimationOverride]] | | [[llSetBuoyancy]] | |
+| [[llSetCameraAtOffset]] | | [[llSetLinkCamera]] | |
+| [[llSetCameraEyeOffset]] | | [[llSetCameraParams]] |
+| [[llSetClickAction]] | | [[llSetColor]] | 
+| [[llSetContentType]] | | [[llSetDamage]] | 
+| [[llSetEnvironment]] | | [[llSetForce]] | 
+| [[llSetForceAndTorque]] | |  [[llSetGroundTexture]] | 
+| [[llSetHoverHeight]] |  | [[llSetInventoryPermMask]] | 
+| [[llSetKeyframedMotion]] | |  [[llSetLinkAlpha]] | 
+| [[llSetLinkColor]] |  | [[llSetLinkGLTFOverrides]] | 
+| [[llSetLinkMedia]] |  | [[llSetLinkRenderMaterial]] | 
+| [[llSetLinkSitFlags]] |  | [[llSetLinkTexture]] | 
+| [[llSetLinkTextureAnim]] |  | [[llSetLocalRot]] | 
+| [[llSetMemoryLimit]] |  | [[llSetObjectDesc]] | 
+| [[llSetObjectName]] |  | [[llSetObjectPermMask]] | 
+| [[llSetParcelMusicURL]] |  | [[llSetPayPrice]] | 
+| [[llSetPhysicsMaterial]] |  | [[llSetPos]] | 
+| [[llSetLinkPrimitiveParams]] |  | [[llSetLinkPrimitiveParamsFast]] | 
+| [[llSetPrimitiveParams]] |  | [[llSetPrimMediaParams]] | 
+| [[llSetPrimURL]] |  | [[llSetRegionPos]] | 
+| [[llSetRemoteScriptAccessPin]] |  | [[llSetRenderMaterial]] | 
+| [[llSetRot]] |  | [[llSetScale]] | 
+| [[llSetScriptState]] |  | [[llSetSculptAnim]] | 
+| [[llSetSitText]] |  | [[llSetSoundQueueing]] | 
+| [[llSetSoundRadius]] |  | [[llSetStatus]] | 
+| [[llSetText]] |  | [[llSetTexture]] | 
+| [[llSetTextureAnim]] |  | [[llSetTimerEvent]] | 
+| [[llSetTorque]] |  | [[llSetTouchText]] | 
+| [[llSetVehicleFlags]] |  | [[llSetVehicleFloatParam]] | 
+| [[llSetVehicleRotationParam]] |  | [[llSetVehicleType]] | 
+| [[llSetVehicleVectorParam]] | |  [[llSetVelocity]] | 
+| [[llSHA1String]]  | | [[llSHA256String]] | 
+| [[llShout]] |  | [[llSignRSA]] | 
+| [[llSin]] |  | [[llSitOnLink]] | 
+| [[llSitTarget]] | |  [[llSleep]] | 
+| [[llSound]] |  | [[llSoundPreload]] | 
+| [[llSqrt]] | |  [[llsRGB2Linear]] | 
+| [[llStartAnimation]] |  | [[llStartObjectAnimation]] | 
+| [[llStopAnimation]] | |  [[llStopHover]] | 
+| [[llStopLookAt]] | |  [[llStopMoveToTarget]] | 
+| [[llStopObjectAnimation]] |  | [[llStopPointAt]] | 
+| [[llStopSound]] |  | [[llStringLength]] |  | 
+| [[llStringToBase64]] | | | |
 
 ## T
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
-
-* [[llTakeCamera]]
-* [[llTakeControls]]
-* [[llTan]]
-* [[llTarget]]
-* [[llTargetOmega]]
-* [[llTargetRemove]]
-* [[llTeleportAgent]]
-* [[llTeleportAgentGlobalCoords]]
-* [[llTeleportAgentHome]]
-* [[llTextBox]]
-* [[llToLower]]
-* [[llToUpper]]
-* [[llTransferLindenDollars]]
-* [[llTriggerSound]]
-* [[llTriggerSoundLimited]]
+| [[llTakeCamera]] |  | [[llTakeControls]] |
+| [[llTan]] | | [[llTarget]] | |
+| [[llTargetOmega]] | | [[llTargetRemove]] |  |
+| [[llTeleportAgent]] | | [[llTeleportAgentGlobalCoords]] |  |
+| [[llTeleportAgentHome]] | | [[llTextBox]] |  |
+| [[llToLower]] | | [[llToUpper]] |  | 
+| [[llTransferLindenDollars]] | | [[llTriggerSound]] |  |
+| [[llTriggerSoundLimited]] | | | |
 
 ## U
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
-
-* [[llUnescapeURL]]
-* [[llUnSit]]
-* [[llUpdateCharacter]]
-* [[llUpdateKeyValue]]
+| [[llUnescapeURL]] |  | [[llUnSit]] |  |
+| [[llUpdateCharacter]] |  | [[llUpdateKeyValue]] |  |
 
 ## V
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
-
-* [[llVecDist]]
-* [[llVecMag]]
-* [[llVecNorm]]
-* [[llVerifyRSA]]
-* [[llVolumeDetect]]
+| [[llVecDist]] |  | [[llVecMag]] |  |
+| [[llVecNorm]] |  | [[llVerifyRSA]] |  |
+| [[llVolumeDetect]] |  |  |  |
 
 ## W
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
-
-* [[llWanderWithin]]
-* [[llWater]]
-* [[llWhisper]]
-* [[llWind]]
-* [[llWorldPosToHUD]]
+| [[llWanderWithin]] |  | [[llWater]] |  |
+| [[llWhisper]] |  | [[llWind]] |  |
+| [[llWorldPosToHUD]] |  |  |  |
 
 ## X
 | Function | Description | Function | Description | Function | Description |
