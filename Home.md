@@ -47,7 +47,7 @@ Status Tables / Charts related to LSL and OSSL functions, constants and related 
 
 ### OSSL
 
-* [[OSSL Functions with examples]](OS Functions)
+* [OSSL Functions with examples](OS Functions)
 * [[OS Constants]]
 * [[Yoptions]]
 
