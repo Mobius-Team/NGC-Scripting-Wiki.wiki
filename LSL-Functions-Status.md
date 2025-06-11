@@ -48,7 +48,7 @@ There is a total of 415 LL Functions as of this pages last update.
 | [[llCollisionSound]] |  |
 | [[llCollisionSprite]] |  |
 | [[llCos]] |  |
-| [[llCreateKeyValue]] | Experience Tools, ported to NGC by Stolen Ruby |
+| [[llCreateKeyValue]] | Experience Tools, ported to NGC by Stolen Ruby in 2024 |
 | [[llCreateLink]] |  |
 | [[llCSV2List]] |  |
 | [[llDataSizeKeyValue]] |  |
@@ -98,11 +98,11 @@ There is a total of 415 LL Functions as of this pages last update.
 | [[llGetCenterOfMass]] |  |
 | [[llGetCreator]] |  |
 | [[llGetDate]] |  |
-| [[llGetDisplayName]] |  |
+| [[llGetDisplayName]] | Display Names, ported to NGC by Stolen Ruby in 2024 |
 | [[llGetEnv]] |  |
-| [[llGetEnviroment]] |  |
-| [[llGetExperienceDetails]] |  |
-| [[llGetExperienceErrorMessage]] |  |
+| [[llGetEnviroment]] | EEP, SL Version ported to NGC by Stolen Ruby in 2024 |
+| [[llGetExperienceDetails]] | Experience Tools, ported to NGC by Stolen Ruby in 2024 |
+| [[llGetExperienceErrorMessage]] | Experience Tools, ported to NGC by Stolen Ruby in 2024 |
 | [[llGetForce]] |  |
 | [[llGetFreeMemory]] |  |
 | [[llGetFreeURLs]] |  |
@@ -213,6 +213,95 @@ There is a total of 415 LL Functions as of this pages last update.
 | [[llLoopSounds]] |  |
 | [[llLoopSoundMaster]] |  |
 | [[llLoopSoundSlave]] |  |
+| [[llMD5String]] |  |
+| [[llMessageLinked]] |  |
+| [[llMinEventDelay]] |  |
+| [[llModifyLand]] |  |
+| [[llModPow]] |  |
+| [[llMoveToTarget]] |  |
+| [[llName2Key]] |  |
+| [[llOffsetTexture]] |  |
+| [[llOpenRemoteDataChannel]] |  |
+| [[llOrd]] |  |
+| [[llOverMyLand]] |  |
+| [[llOwnerSay]] |  |
+| [[llParcelMediaCommandList]] |  |
+| [[llParseStringKeepNulls]] |  |
+| [[llParticleSystem]] |  |
+| [[llPassCollisions]] | Core claims True/False argument only, as SL was until 2015. Needs confirmation.  |
+| [[llPassTouches]] | Core claims True/False argument only, as SL was until 2015. Needs confirmation. |
+| [[llPlaySound]] |  |
+| [[llPlaySoundSlave]] |  |
+| [[llPow]] |  |
+| [[llPreloadSound]] |  |
+| [[llPushObject]] |  |
+| [[llReadKeyValue]] | Experience Tools, ported to NGC by Stolen Ruby in 2024 |
+| [[llRegionSay]] |  |
+| [[llRegionSayTo]] |  |
+| [[llReleaseControls]] |  |
+| [[llRemoveFromLandBanList]] |  |
+| [[llRemoveFromLandPassList]] |  |
+| [[llRemoveFromInventory]] |  |
+| [[llRemoveVehicleFlags]] |  |
+| [[llRequestAgentData]] |  |
+| [[llRequestDisplayName]] | Display Names, ported to NGC by Stolen Ruby in 2024 |
+| [[llRequestExperiencePermissions]] | Experience Tools, ported to NGC by Stolen Ruby in 2024 |
+| [[llRequestInventory]] |  |
+| [[llRequestPermissions]] |  |
+| [[llRequestSimulatorData]] | Core claims Will only report status as up, if the region is registered to grid service, otherwise unknown. Does not test actual connection or any status of a region. Does not return specific version string. Needs conformation|
+| [[llRequestUserKey]] |  |
+| [[llRequestUsername]] |  |
+| [[llResetAnimationOverride]] |  |
+| [[llResetLandBanList]] |  |
+| [[llResetLandPassList]] |  |
+| [[llResetOtherScript]] |  |
+| [[llResetScript]] |  |
+| [[llResetTime]] |  |
+| [[llRezAtRoot]] |  |
+| [[llRezObject]] |  |
+| [[llRot2Angle]] |  |
+| [[llRot2Axis]] |  |
+| [[llRot2Euler]] |  |
+| [[llRot2Fwd]] |  |
+| [[llRot2Left]] |  |
+| [[llRot2Up]] |  |
+| [[llRotateTexture]] |  |
+| [[llRotBetween]] |  |
+| [[llRotLookAt]] |  |
+| [[llRotTarget]] |  |
+| [[llRotTargetRemove]] |  |
+| [[llRound]] |  |
+| [[llSameGroup]] |  |
+| [[llSay]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
+| [[ll]] |  |
 | [[ll]] |  |
 | [[ll]] |  |
 | [[ll]] |  |
