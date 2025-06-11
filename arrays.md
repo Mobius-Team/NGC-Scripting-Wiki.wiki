@@ -87,9 +87,12 @@ Enabled by: `yoption arrays;`
        v holds the value
        llOwnerSay("ar[" + (string)k + "]=" + (string)v);
    }
+```
 
-   // alternatively:
+**Alternatively:**
 
+
+```LSL
    object k;
    object v;
    integer n = ar.count;
