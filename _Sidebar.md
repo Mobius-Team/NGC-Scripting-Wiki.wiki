@@ -28,6 +28,5 @@
        3. [[LSL-Events Status]]
        4. [[LSL-Types Status]]
   7. Misc.   
-      1. [[OSSL Functions with examples]]
-      2. [[Experience Tools]]
+      1. [[Experience Tools]]
   
