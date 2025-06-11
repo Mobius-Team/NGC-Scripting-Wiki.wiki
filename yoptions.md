@@ -3,7 +3,7 @@
 
 If the second line of a script is (currently first line needs to be present, empty or with script engine selection)
 ```LSL
-yoptions;
+yoption;
 ```
 
  | Yoption | Discription |
@@ -17,4 +17,4 @@ yoptions;
  | [[objects]] | Provides a mechanism to create script-definable class types, including generics and fixed-dimension arrays |
  | [[trycatch]] | Provides a mechanism to catch exceptions |
  | [samples](example-scripts-using-yoptions) | Example scripts using YEngine features |
- | all | useful if using 4 or more options. does not support norighttoleft ```LSL yoptions all;```|
+ | all | useful if using 4 or more options. does not support norighttoleft ```LSL yoption all;```|
