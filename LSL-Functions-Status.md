@@ -248,7 +248,7 @@ There is a total of 415 LL Functions as of this pages last update.
 | [[llRequestExperiencePermissions]] | Experience Tools, ported to NGC by Stolen Ruby in 2024 |
 | [[llRequestInventory]] |  |
 | [[llRequestPermissions]] |  |
-| [[llRequestSimulatorData]] | Core claims Will only report status as up, if the region is registered to grid service, otherwise unknown. Does not test actual connection or any status of a region. Does not return specific version string. Needs conformation|
+| [[llRequestSimulatorData]] | Core claims Will only report status as up, if the region is registered to grid service, otherwise unknown. Does not test actual connection or any status of a region. Does not return specific version string. Needs confirmation|
 | [[llRequestUserKey]] |  |
 | [[llRequestUsername]] |  |
 | [[llResetAnimationOverride]] |  |
