@@ -54,5 +54,13 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 ## V
 
 ## W
+* [[llWanderWithin]]
+* [[llWater]]
+* [[llWhisper]]
+* [[llWind]]
+* [[llWorldPosToHUD]]
 
 ## X
+* [[llXorBase64]]
+* [[llXorBase64Strings]]
+* [[llXorBase64StringsCorrect]]
