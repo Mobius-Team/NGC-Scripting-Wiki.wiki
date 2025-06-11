@@ -92,15 +92,19 @@
 | [[osGetRezzingObject]] |  | [[osGetSitActiveRage]] |  |
 | [[osGetLinkSitActiveRage]] |  | [[osGetSitTargetPos]] |  |
 | [[osGetSitTargetRot]] |  | [[osGetStandTarget]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
+| [[osGetLinkStandTarget]] |  | [[osLinkParticleSystem]] |  |
+| [[osMassageAttachments]] |  | [[osMessageObject]] |  |
+| [[osParticleSystem]] |  | [[osSetIntertia]] |  |
+| [[osSetIntertiaAsBox]] |  | [[osSetIntertiaAsCylinder]] |  |
+| [[osSetIntertiaAsSphere]] |  | [[osSetPrimitiveParams]] |  |
+| [[osSetProjectionParams]] |  | [[osSetSitActiveRange]] |  |
+| [[osSetStandTarget]] |  | [[osSetLinkStandTarget]] |  |
+| [[osTeleportObject]] |  | [[osVolumeDetect]] |  |
+| [[osGetPrimCount]] |  | [[osGetSittingAvatarsCount]] |  |
+
+### Prim Drawing / Dynamic Texture
+| Function | Description | Function | Description |
+| :------: | :---------- | :------: | :---------- |
 | [[os]] |  | [[os]] |  |
 | [[os]] |  | [[os]] |  |
 | [[os]] |  | [[os]] |  |
@@ -117,55 +121,170 @@
 | [[os]] |  | [[os]] |  |
 | [[os]] |  | [[os]] |  |
  
-### Prim Drawing / Dynamic Texture
-| Function | Description | Function | Description |
-| :------: | :---------- | :------: | :---------- |
  
 ### Notecard
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
+| [[osGetNotcard]] |  | [[osGetNotecardLine]] |  |
+| [[osGetNumberOfNotecardLines]] |  | [[osMakeNotecard]] |  | 
  
 ### Sound
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+ 
  
 ### HTTP
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
+| [[osRequestSecureURL]] |  | [[osRequestURL]] |  |
+| [[osSetContentType]] |  |  |
+ 
  
 ### Parcel
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
- 
+| [[osParcelJoin]] |  | [[osParcelSubdivide]] |  |
+| [[osGetParcelDwell]] |  | [[osSetParcelDetails]] |  |
+| [[osGetParcelDetails]] |  | [[osGetParcelIDs]] |  |
+| [[osGetParcelID]] |  |  |  |
+
 ### Terrain
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
+| [[osGetTerrainHeight]] |  | [[osSetTerrainHeight]] |  |
+| [[osSetTerrainTexture]] |  | [[osSetTerrainTextures]] |  |
+| [[osSetTerrainTextureHeight]] |  | [[osTerrainFlush]] |  |
  
 ### Region / Parcel Environment
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
- 
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  | 
+
 ### Grid / Region Information 
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
- 
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  | 
+
 ### Administration
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
- 
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  | 
+
 ### Script
 | Function | Description |
 | :------: | :---------- |
 | [[osResetAllScripts]] |  |
+
 ### String Manipulation
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
- 
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  | 
+
 ### Misc
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
  
 ### Deprecated
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
- 
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  |
+| [[os]] |  | [[os]] |  | 
