@@ -33,7 +33,7 @@ An event cannot interrupt another event. Processing of the previous event must b
 
 ## Configuring scripting 
 
-##How to use scripts in OpenSimulator
+### How to use scripts in OpenSimulator
 
 If you have never written a script in LSL before, then please have a look at the [LSL wiki](http://wiki.secondlife.com/wiki/LSL_Tutorial) to learn the scripting basics. If you do have (some) experience with writing or editing LSL scripts, then the procedure is identical to the procedure on SL. Known problems:
 
