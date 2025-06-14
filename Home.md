@@ -45,7 +45,7 @@ If you have never written a script in LSL before, then please have a look at the
 
 Status Tables / Charts related to LSL and OSSL functions, constants and related material.
 
-[[LSL/OSSL Status Overview]]
+[LSL/OSSL Status Overview](SL-LSL-Compatibility-Status)
 ### LSL
 
 * [[LSL-Functions Status]]
