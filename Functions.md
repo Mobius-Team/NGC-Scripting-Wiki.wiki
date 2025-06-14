@@ -11,3 +11,5 @@ We currently have two types of functions in LSL: the standard [Linden functions]
 | :---: | :--- |
 | [[LL Functions]] | Standard LSL Functions |
 | [[OS Functions]] | Extented Functions via OSSL |
+| [[IW Functions]] | Extented Functions from InWorldz/Halcyon. Not Supported at this time. |
+| [[WC Functions]] | Extented Functions from WhiteCore-Sim. Not Supported at this time. |
