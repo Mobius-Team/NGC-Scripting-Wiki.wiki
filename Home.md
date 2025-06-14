@@ -1,5 +1,13 @@
 # Scripting Documentation
-Welcome to the YEngineWiki wiki!
+Welcome to The Unofficial NGC Tranquility LSL Wiki!
+
+## What is Tranquility?
+
+Tranquility is an Enhanced fork of OpenSimulator (or OpenSim) by the Next Generation Core (NGC) project.
+
+### What is OpenSimulator?
+
+OpenSim is a BSD Licensed Open Source project to develop a functioning virtual worlds server platform capable of supporting multiple clients and servers in a heterogeneous grid structure. OpenSim is written in C#, and runs under the Microsoft .NET 8 runtime.
 
 ## About OpenSimulator scripting
 
