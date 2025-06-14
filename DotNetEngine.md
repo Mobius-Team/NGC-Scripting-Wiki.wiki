@@ -1,0 +1,1 @@
+# **Note:** DotNetEngine was removed entirely after OpenSimulator 0.6.8. and was replaced by [[XEngine]] These notes are kept for historical purposes.
