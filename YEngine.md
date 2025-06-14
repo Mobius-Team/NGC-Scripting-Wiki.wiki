@@ -66,14 +66,18 @@ yoptions;
 ```
 The following Yengine specific language extensions are activated
 
-* [[advflowctl]] - provide traditional break/continue/switch/case statements
-* [[arrays]] - provide an associative mutable datatype
-* [[chars]] - provide the character datatype
-* [[include]] - read source from another location
-* [[inline events]] - handle event processing inline instead of using event handle
-* [[norighttoleft]] - enables an optimization
-* [[objects]] - provide mechanism to create script-definable class types, including generics and fixed-dimension arrays
-* [[trycatch]] - provide mechanism to catch exceptions
+| Yoption | Description |
+ | :---: | --- |
+ | [[advflowctl]] | Provides traditional break/continue/switch/case statements |
+ | [[arrays]] | Provides an associative mutable datatype |
+ | [[chars]] | Provides the character datatype |
+ | [[include]] | Read source from another location |
+ | [[inline events]] | Handle event processing inline instead of using event handle |
+ | [[norighttoleft]] | Enables an optimization |
+ | [[objects]] | Provides a mechanism to create script-definable class types, including generics and fixed-dimension arrays |
+ | [[trycatch]] | Provides a mechanism to catch exceptions |
+ | [samples](example-scripts-using-yoptions) | Example scripts using YEngine features |
+ | all | Useful if using 4 or more options. Does not support norighttoleft. Enable via```yoption all;```|
 
 **Notes:**
 1. Scripts using these features will not compile or run on XEngine. 
