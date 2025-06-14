@@ -1,6 +1,6 @@
 # Introduction
 
-This is a fully functional alternative to [XEngine](http://opensimulator.org/wiki/XEngine) for LSL/OSSL scripts, featuring:
+This is a fully functional replacement for [[XEngine]] for LSL/OSSL scripts, featuring:
 
 * Preemptive Multitasking
 * Improved script syntax
