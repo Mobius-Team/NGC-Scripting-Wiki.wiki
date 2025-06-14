@@ -1,9 +1,9 @@
 # Scripting Documentation
-Welcome to The Unofficial NGC Tranquility LSL Wiki!
+Welcome to The Unofficial NGC Tranquillity LSL Wiki!
 
-## What is Tranquility?
+## What is Tranquillity?
 
-Tranquility is an Enhanced fork of OpenSimulator (or OpenSim) by the Next Generation Core (NGC) project.
+Tranquillity is an Enhanced fork of OpenSimulator (or OpenSim) by the Next Generation Core (NGC) project.
 
 ### What is OpenSimulator?
 
