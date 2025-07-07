@@ -28,7 +28,10 @@ default
 ```
 
 ## Notes
-    * some note
+   * some note 1
+   * some note 2
+
 ## See Also
 ### Functions
-    * [[Some other function page]] - some related function
+   * [[Some other function page]] - some related function
+   * [[Some other function page]] - some related function
