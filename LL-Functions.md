@@ -185,7 +185,32 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 ## L
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llLinear2sRGB]] |  | [[llLinkAdjustSoundVolume]] |  |
+| [[llLinkParticleSystem]] |  | [[llLinkPlaySound]] |  |
+| [[llLinksetDataAvailable]] |  | [[llLinksetDataCountFound]] |  |
+| [[llLinksetDataCountKeys]] |  | [[llLinksetDataDelete]] |  |
+| [[llLinksetDataDeleteFound]] |  | [[llLinksetDataDeleteProtected]] |  |
+| [[llLinksetDataFindKeys]] |  | [[llLinksetDataListKeys]] |  |
+| [[llLinksetDataRead]] |  | [[llLinksetDataReadProtected]] |  |
+| [[llLinksetDataReset]] |  | [[llLinksetDataWrite]] |  |
+| [[llLinksetDataWriteProtected]] |  | [[llLinkSetSoundQueueing]] |  |
+| [[llLinkSetSoundRadius]] |  | [[llLinkSitTarget]] |  |
+| [[llLinkStopSound]] |  | [[llList2CSV]] |  |
+| [[llList2Float]] |  | [[llList2Integer]] |  |
+| [[llList2Json]] |  | [[llList2Key]] |  |
+| [[llList2List]] |  | [[llList2ListSlice]] |  |
+| [[llList2ListStrided]] |  | [[llList2Rot]] |  |
+| [[llList2String]] |  | [[llList2Vector]] |  |
+| [[llListen]] |  | [[llListenControl]] |  |
+| [[llListenRemove]] |  | [[llListFindList]] |  |
+| [[llListFindListNext]] |  | [[llListFindStrided]] |  |
+| [[llListInsertList]] |  | [[llListRandomize]] |  |
+| [[llListReplaceList]] |  | [[llListSort]] |  |
+| [[llListSortStrided]] |  | [[llListStatistics]] |  |
+| [[llLoadURL]] |  | [[llLog]] |  |
+| [[llLog10]] |  | [[llLookAt]] |  |
+| [[llLoopSound]] |  | [[llLoopSoundMaster]] |  |
+| [[llLoopSoundSlave]] |  |  |  |
 
 ## M
 | Function | Description | Function | Description |
