@@ -160,22 +160,27 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 ## H
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llHash]] | | [[llHMAC]] | |
+| [[llHTTPRequest]] | | [[llHTTPResponse]] | |
 
 ## I
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llInsertString]] | | [[llInstantMessage]] | |
+| [[llIntegerToBase64]] | | [[llIsFriend]] | |
+| [[llIsLinkGLTFMaterial]] | | | 
 
 ## J
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llJson2List]] | | [[llJsonGetValue]] | |
+| [[llJsonSetValue]] | | [[llJsonValueType]] | |
 
 ## K
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llKey2Name]] | | [[llKeyCountKeyValue]] | |
+| [[llKeysKeyValue]] | | | 
 
 ## L
 | Function | Description | Function | Description |
