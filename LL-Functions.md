@@ -9,7 +9,22 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 |**Nav:** | [A](LL-Functions#a) | [B](LL-Functions#b) | [C](LL-Functions#c) | [D](LL-Functions#d) | [E](LL-Functions#e) | [F](LL-Functions#f) | [G](LL-Functions#g) | [H](LL-Functions#h) | [I](LL-Functions#i) | [J](LL-Functions#j) | [K](LL-Functions#k) | [L](LL-Functions#l) | [M](LL-Functions#m) | [N](LL-Functions#n) | [O](LL-Functions#o) | [P](LL-Functions#p) | [R](LL-Functions#r) | [S](LL-Functions#s) | [T](LL-Functions#t) | [U](LL-Functions#u) | [V](LL-Functions#v) | [W](LL-Functions#w) | [X](LL-Functions#x) |
 | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
 
-**Key** 
+***
+
+| **Key** | **Description** |
+| :------: | :---------- |
+|  |The function was recently added. |
+|  |This function has been updated recently. |
+|  |This function requires an experience. |
+|  |The function has been deprecated but still works. It is best to avoid functions marked as deprecated. |
+|  |The function has not only been deprecated, it has been removed. Do not use functions marked as removed. |
+|  |The function has not been implemented. Do not use functions marked as not implemented. |
+|  |This is an experimental function currently being tested on the dev branch. |
+|  |This function is marked as broken and may not work. |
+|  |The function requires god-mode. Functions marked as such cannot be used |
+|  |This function requires a Grid Owned experience. |
+|  |This function has been requested by several users and has not been implemented. Do not use functions marked as requested. |![alt](url)
+
 
 ***
 
