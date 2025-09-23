@@ -18,51 +18,65 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llAddToLandBanList]] |  | [[llAddToLandList]] |  |
 | [[llAdjustDamage]] |  | [[llAdjustSoundVolume]] |  |
 | [[llAgentInExperince]] |  | [[llAllowInventoryDrop]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
+| [[llAngleBetween]] |  | [[llApplyImpulse]] |  |
+| [[llApplyRotationalImpulse]] |  | [[llAsin]] |  |
+| [[llAtan2]] |  | [[llAttachToAvatar]] |  |
+| [[llAttachToAvatarTemp]] |  | [[llAvatarOnLinkSitTarget]] |  |
+| [[llAvatarOnSitTarget]] |  | [[llAxes2Rot]] |  |
+| [[llAxisAngle2Rot]] |  |  |  |
+
 
 ## B
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
-| [[ll]] |  | [[ll]] |  |
+| [[llBase64ToInteger]] |  | [[llBase64ToString]] |  
+| [[llBreakAllLinks]] |  | [[llBreakLink]] |
 
 ## C
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llCastRay]] |  | [[llCeil]] |  |
+| [[llChar]] |  | [[llCharCameraParams]] |  |
+| [[llClearLinkMedia]] |  | [[llClearPrimMedia]] |  |
+| [[llCloseRemoteDataChannel]] |  | [[llCloud]] |  |
+| [[llCollisionSound]] |  | [[llCollisionSprite]] |  |
+| [[llComputeHash]] |  | [[llCos]] |  |
+| [[llCreateCharacter]] |  | [[llCreateKeyValue]] |  |
+| [[llCreateLink]] |  | [[llCSV2List]] |  |
 
 ## D
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llDamage]] |  | [[llDataSizeKeyValue]] |  |
+| [[llDeleteCharacter]] |  | [[llDeleteKeyValue]] |  |
+| [[llDeleteSubList]] |  | [[llDeleteSubString]] |  |
+| [[llDerezObject]] |  | [[llDetachFromAvatar]] |  |
+| [[llDetectedDamage]] |  | [[llDetectedGrab]] |  |
+| [[llDetectedGroup]] |  | [[llDetectedKey]] |  |
+| [[llDetectedLinkNumber]] |  | [[llDetectedName]] |  |
+| [[llDetectedOwner]] |  | [[llDetectedPos]] |  |
+| [[llDetectedRezzer]] |  | [[llDetectedRot]] |  |
+| [[llDetectedTouchBinormal]] |  | [[llDetectedTouchFace]] |  |
+| [[llDetectedTouchNormal]] |  | [[llDetectedTouchPos]] |  |
+| [[llDetectedTouchST]] |  | [[llDetectedTouchUV]] |  |
+| [[llDetectedType]] |  | [[llDetectedVel]] |  |
+| [[llDialog]] |  | [[llDie]] |  |
+| [[llDumpList2String]] |  |  |  |
 
 ## E
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llEdgeOfWorld]] |  | [[llEjectFromLand]] |  |
+| [[llEmail]] |  | [[llEscapeURL]] |  |
+| [[llEuler2Rot]] |  | [[llEvade]] |  |
+| [[llExecCharacterCmd]] |  |  |  |
 
 ## F
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llFabs]] |  | [[llFindNotecardTextSync]] |  | 
+| [[llFleeFrom]] |  | [[llFloor]] |  | 
+| [[llForceMouselook]] |  | [[llFrand]] |  | 
 
 ## G
 | Function | Description | Function | Description |
