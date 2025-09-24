@@ -1,9 +1,5 @@
 | Function | Description | Function | Description |
 | :------- | :------- | :------- |  :------- |
-|  |  |  |  |
-* [[llFabs]]:
-* [[llFindNotecardTextSync]]:
-* [[llFleeFrom]]:
-* [[llFloor]]:
-* [[llForceMouselook]]:
-* [[llFrand]]: 
+| [[llFabs]] |  | [[llFindNotecardTextSync]] |  |
+| [[llFleeFrom]] |  | [[llFloor]] |  |
+| [[llForceMouselook]] |  | [[llFrand]] |  |
