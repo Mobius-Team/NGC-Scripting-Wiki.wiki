@@ -31,8 +31,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llAtan2]] |  | [[llAttachToAvatar]] |  |
 | [[llAttachToAvatarTemp]] |  | [[llAvatarOnLinkSitTarget]] |  |
 | [[llAvatarOnSitTarget]] |  | [[llAxes2Rot]] |  |
-| [[llAxisAngle2Rot]] |  |  |  |
-
+| [[llAxisAngle2Rot]] |  |
 
 ## B
 | Function | Description | Function | Description |
@@ -69,7 +68,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llDetectedTouchST]] |  | [[llDetectedTouchUV]] |  |
 | [[llDetectedType]] |  | [[llDetectedVel]] |  |
 | [[llDialog]] |  | [[llDie]] |  |
-| [[llDumpList2String]] |  |  |  |
+| [[llDumpList2String]] |  |
 
 ## E
 | Function | Description | Function | Description |
@@ -77,7 +76,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llEdgeOfWorld]] |  | [[llEjectFromLand]] |  |
 | [[llEmail]] |  | [[llEscapeURL]] |  |
 | [[llEuler2Rot]] |  | [[llEvade]] |  |
-| [[llExecCharacterCmd]] |  |  |  |
+| [[llExecCharacterCmd]] |  |
 
 ## F
 | Function | Description | Function | Description |
@@ -176,7 +175,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | :------: | :---------- | :------: | :---------- |
 | [[llInsertString]] | | [[llInstantMessage]] | |
 | [[llIntegerToBase64]] | | [[llIsFriend]] | |
-| [[llIsLinkGLTFMaterial]] | | | 
+| [[llIsLinkGLTFMaterial]] | |
 
 ## J
 | Function | Description | Function | Description |
@@ -188,7 +187,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
 | [[llKey2Name]] | | [[llKeyCountKeyValue]] | |
-| [[llKeysKeyValue]] | | | 
+| [[llKeysKeyValue]] | |
 
 ## L
 | Function | Description | Function | Description |
@@ -218,7 +217,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llLoadURL]] |  | [[llLog]] |  |
 | [[llLog10]] |  | [[llLookAt]] |  |
 | [[llLoopSound]] |  | [[llLoopSoundMaster]] |  |
-| [[llLoopSoundSlave]] |  |  |  |
+| [[llLoopSoundSlave]] |  |
 
 ## M
 | Function | Description | Function | Description |
@@ -229,7 +228,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llMapDestination]] |  | [[llMD5String]] |  |
 | [[llMessageLinked]] |  | [[llMinEventDelay]] |  |
 | [[llModifyLand]] |  | [[llModPow]] |  |
-| [[llMoveToTarget]] |  |  |  |
+| [[llMoveToTarget]] |  |
 
 ## N
 | Function | Description | Function | Description |
@@ -253,7 +252,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llPlaySound]] |  | [[llPlaySoundSlave]] |  |
 | [[llPointAt]] |  | [[llPow]] |  |
 | [[llPreloadSound]] |  | [[llPursue]] |  |
-| [[llPushObject]] |  |  |  |
+| [[llPushObject]] |  |
 
 ## R
 | Function | Description | Function | Description |
@@ -283,7 +282,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llRot2Up]] |  | [[llRotateTexture]] |  |
 | [[llRotBetween]] |  | [[llRotLookAt]] |  |
 | [[llRotTarget]] |  | [[llRotTargetRemove]] |  |
-| [[llRound]] |  |  |  |
+| [[llRound]] |  |
 
 ## S
 | Function | Description | Function | Description |
@@ -337,7 +336,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llStopLookAt]] | |  [[llStopMoveToTarget]] | 
 | [[llStopObjectAnimation]] |  | [[llStopPointAt]] | 
 | [[llStopSound]] |  | [[llStringLength]] |  | 
-| [[llStringToBase64]] | | | |
+| [[llStringToBase64]] | |
 
 ## T
 | Function | Description | Function | Description |
@@ -349,7 +348,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llTeleportAgentHome]] | | [[llTextBox]] |  |
 | [[llToLower]] | | [[llToUpper]] |  | 
 | [[llTransferLindenDollars]] | | [[llTriggerSound]] |  |
-| [[llTriggerSoundLimited]] | | | |
+| [[llTriggerSoundLimited]] | |
 
 ## U
 | Function | Description | Function | Description |
@@ -362,14 +361,14 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | :------: | :---------- | :------: | :---------- |
 | [[llVecDist]] |  | [[llVecMag]] |  |
 | [[llVecNorm]] |  | [[llVerifyRSA]] |  |
-| [[llVolumeDetect]] |  |  |  |
+| [[llVolumeDetect]] |  | 
 
 ## W
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
 | [[llWanderWithin]] |  | [[llWater]] |  |
 | [[llWhisper]] |  | [[llWind]] |  |
-| [[llWorldPosToHUD]] |  |  |  |
+| [[llWorldPosToHUD]] |  | 
 
 ## X
 | Function | Description | Function | Description | Function | Description |
