@@ -5,8 +5,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * Built-in functions will never modify the variables used as parameters.
 * User functions that change the values of parameters inside the function scope will not have those changes applied to the variables that supplied those parameters. 
 
-***
-
 | **Key** | **Description** |
 | :------: | :---------- |
 |  |The function was recently added. |
@@ -20,8 +18,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 |  |The function requires god-mode. Functions marked as such cannot be used |
 |  |This function requires a Grid Owned experience. |
 |  |This function has been requested by several users and has not been implemented. Do not use functions marked as requested. |![alt](url)
-
-***
 
 ## A
 | Function | Description | Function | Description |
