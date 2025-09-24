@@ -32,13 +32,11 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llAttachToAvatarTemp]] |  | [[llAvatarOnLinkSitTarget]] |  |
 | [[llAvatarOnSitTarget]] |  | [[llAxes2Rot]] |  |
 | [[llAxisAngle2Rot]] |  |
-
 ## B
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
 | [[llBase64ToInteger]] |  | [[llBase64ToString]] |  
 | [[llBreakAllLinks]] |  | [[llBreakLink]] |
-
 ## C
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
@@ -50,7 +48,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llComputeHash]] |  | [[llCos]] |  |
 | [[llCreateCharacter]] |  | [[llCreateKeyValue]] |  |
 | [[llCreateLink]] |  | [[llCSV2List]] |  |
-
 ## D
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
@@ -69,7 +66,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llDetectedType]] |  | [[llDetectedVel]] |  |
 | [[llDialog]] |  | [[llDie]] |  |
 | [[llDumpList2String]] |  |
-
 ## E
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
@@ -77,14 +73,12 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llEmail]] |  | [[llEscapeURL]] |  |
 | [[llEuler2Rot]] |  | [[llEvade]] |  |
 | [[llExecCharacterCmd]] |  |
-
 ## F
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
 | [[llFabs]] |  | [[llFindNotecardTextSync]] |  | 
 | [[llFleeFrom]] |  | [[llFloor]] |  | 
 | [[llForceMouselook]] |  | [[llFrand]] |  | 
-
 ## G
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
@@ -163,32 +157,27 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llGodLikeRezObject]] |  | [[llGround]] |  |
 | [[llGroundContour]] |  | [[llGroundNormal]] |  |
 | [[llGroundRepel]] |  | [[llGroundSlope]] |  |
-
 ## H
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
 | [[llHash]] | | [[llHMAC]] | |
 | [[llHTTPRequest]] | | [[llHTTPResponse]] | |
-
 ## I
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
 | [[llInsertString]] | | [[llInstantMessage]] | |
 | [[llIntegerToBase64]] | | [[llIsFriend]] | |
 | [[llIsLinkGLTFMaterial]] | |
-
 ## J
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
 | [[llJson2List]] | | [[llJsonGetValue]] | |
 | [[llJsonSetValue]] | | [[llJsonValueType]] | |
-
 ## K
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
 | [[llKey2Name]] | | [[llKeyCountKeyValue]] | |
 | [[llKeysKeyValue]] | |
-
 ## L
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
@@ -218,7 +207,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llLog10]] |  | [[llLookAt]] |  |
 | [[llLoopSound]] |  | [[llLoopSoundMaster]] |  |
 | [[llLoopSoundSlave]] |  |
-
 ## M
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
@@ -229,19 +217,16 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llMessageLinked]] |  | [[llMinEventDelay]] |  |
 | [[llModifyLand]] |  | [[llModPow]] |  |
 | [[llMoveToTarget]] |  |
-
 ## N
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
 | [[llName2Key]] |  | [[llNavigateTo]] |  |
-
 ## O
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
 | [[llOffsetTexture]] |  | [[llOpenFloater]] |  |
 | [[llOpenRemoteDataChannel]] |  | [[llOrd]] |  |
 | [[llOverMyLand]] |  | [[llOwnerSay]] |  |
-
 ## P
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
@@ -253,7 +238,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llPointAt]] |  | [[llPow]] |  |
 | [[llPreloadSound]] |  | [[llPursue]] |  |
 | [[llPushObject]] |  |
-
 ## R
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
@@ -283,7 +267,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llRotBetween]] |  | [[llRotLookAt]] |  |
 | [[llRotTarget]] |  | [[llRotTargetRemove]] |  |
 | [[llRound]] |  |
-
 ## S
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
@@ -337,7 +320,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llStopObjectAnimation]] |  | [[llStopPointAt]] | 
 | [[llStopSound]] |  | [[llStringLength]] |  | 
 | [[llStringToBase64]] | |
-
 ## T
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
@@ -349,27 +331,23 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | [[llToLower]] | | [[llToUpper]] |  | 
 | [[llTransferLindenDollars]] | | [[llTriggerSound]] |  |
 | [[llTriggerSoundLimited]] | |
-
 ## U
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
 | [[llUnescapeURL]] |  | [[llUnSit]] |  |
 | [[llUpdateCharacter]] |  | [[llUpdateKeyValue]] |  |
-
 ## V
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
 | [[llVecDist]] |  | [[llVecMag]] |  |
 | [[llVecNorm]] |  | [[llVerifyRSA]] |  |
 | [[llVolumeDetect]] |  | 
-
 ## W
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
 | [[llWanderWithin]] |  | [[llWater]] |  |
 | [[llWhisper]] |  | [[llWind]] |  |
 | [[llWorldPosToHUD]] |  | 
-
 ## X
 | Function | Description | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- | :------: | :---------- |
