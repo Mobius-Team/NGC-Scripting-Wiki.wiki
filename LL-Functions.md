@@ -232,27 +232,67 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 ## M
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llMakeExplosion]] |  | [[llMakeFire]] |  |
+| [[llMakeFountain]] |  | [[llMakeSmoke]] |  |
+| [[llManageEstateAccess]] |  | [[llMapBeacon]] |  |
+| [[llMapDestination]] |  | [[llMD5String]] |  |
+| [[llMessageLinked]] |  | [[llMinEventDelay]] |  |
+| [[llModifyLand]] |  | [[llModPow]] |  |
+| [[llMoveToTarget]] |  |  |  |
 
 ## N
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llName2Key]] |  | [[llNavigateTo]] |  |
 
 ## O
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llOffsetTexture]] |  | [[llOpenFloater]] |  |
+| [[llOpenRemoteDataChannel]] |  | [[llOrd]] |  |
+| [[llOverMyLand]] |  | [[llOwnerSay]] |  |
 
 ## P
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llParcelMediaCommandList]] |  | [[llParcelMediaQuery]] |  |
+| [[llParseString2List]] |  | [[llParseStringKeepNulls]] |  |
+| [[llParticleSystem]] |  | [[llPassCollisions]] |  |
+| [[llPassTouches]] |  | [[llPatrolPoints]] |  |
+| [[llPlaySound]] |  | [[llPlaySoundSlave]] |  |
+| [[llPointAt]] |  | [[llPow]] |  |
+| [[llPreloadSound]] |  | [[llPursue]] |  |
+| [[llPushObject]] |  |  |  |
 
 ## R
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-|  |  |  |  |
+| [[llReadKeyValue]] |  | [[llRefreshPrimURL]] |  |
+| [[llRegionSay]] |  | [[llRegionSayTo]] |  |
+| [[llReleaseCamera]] |  | [[llReleaseControls]] |  |
+| [[llReleaseURL]] |  | [[llRemoteDataReply]] |  |
+| [[llRemoteDataSetRegion]] |  | [[llRemoteLoadScript]] |  |
+| [[llRemoteLoadScriptPin]] |  | [[llRemoveFromLandBanList]] |  |
+| [[llRemoveFromLandPassList]] |  | [[llRemoveInventory]] |  |
+| [[llRemoveVehicleFlags]] |  | [[llReplaceAgentEnvironment]] |  |
+| [[llReplaceEnvironment]] |  | [[llReplaceSubString]] |  |
+| [[llRequestAgentData]] |  | [[llRequestDisplayName]] |  |
+| [[llRequestExperiencePermissions]] |  | [[llRequestInventoryData]] |  |
+| [[llRequestPermissions]] |  | [[llRequestSecureURL]] |  |
+| [[llRequestSimulatorData]] |  | [[llRequestURL]] |  |
+| [[llRequestUserKey]] |  | [[llRequestUsername]] |  |
+| [[llResetAnimationOverride]] |  | [[llResetLandBanList]] |  |
+| [[llResetLandPassList]] |  | [[llResetOtherScript]] |  |
+| [[llResetScript]] |  | [[llResetTime]] |  |
+| [[llReturnObjectsByID]] |  | [[llReturnObjectsByOwner]] |  |
+| [[llRezAtRoot]] |  | [[llRezObject]] |  |
+| [[llRezObjectWithParams]] |  | [[llRot2Angle]] |  |
+| [[llRot2Axis]] |  | [[llRot2Euler]] |  |
+| [[llRot2Fwd]] |  | [[llRot2Left]] |  |
+| [[llRot2Up]] |  | [[llRotateTexture]] |  |
+| [[llRotBetween]] |  | [[llRotLookAt]] |  |
+| [[llRotTarget]] |  | [[llRotTargetRemove]] |  |
+| [[llRound]] |  |  |  |
 
 ## S
 | Function | Description | Function | Description |
