@@ -1,10 +1,7 @@
 | Function | Description | Function | Description |
 | :------- | :------- | :------- |  :------- |
-|  |  |  |  |
-[[llGenerateKey]]  
-[[llGetAccel]]
-[[llGetAgentInfo]]  
-[[llGetAgentLanguage]]
+| [[llGenerateKey]] |  | [[llGetAccel]] |  |
+| [[llGetAgentInfo]] |  | [[llGetAgentLanguage]] |  |
 [[llGetAgentList]]  
 [[llGetAgentSize]]
 [[llGetAlpha]]  
