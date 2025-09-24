@@ -21,7 +21,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 
 ## Functions
  
-| [A](LL-functionsA) | [B](LL-functionsB) | [C](ll-functionsC) | [D](ll-functionsD) |  [E](ll-functionsE) |  [F](ll-functionsF) |  [G](ll-functionsG) |  [H](ll-functionsH) |  [I](ll-functionsI) |  [J](ll-functionsJ) |  [K](ll-functionsK) |  [L](ll-functionsL) |  [M](ll-functionsM) |
+| [A](A-LL-functions) | [B](B-LL-Functions) | [C](C-LL-Functions) | [D](D-LL-Functions) |  [E](E-LL-Functions) |  [F](F-LL-Functions) |  [G](G-LL-Functions) |  [H](H-LL-Functions) |  [I](I-LL-Functions) |  [J](J-LL-Functions) |  [K](K-LL-Functions) |  [L](L-LL-Functions) |  [M](M-LL-Functions) |
 | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: |
 
 * [[llCastRay]]:
