@@ -20,50 +20,100 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 |  |This function has been requested by several users and has not been implemented. Do not use functions marked as requested. |![alt](url)
 
 ## Functions
-| Function | Description | Function | Description |
-| :------: | :---------- | :------: | :---------- |
-| [[llAbs]] |  | [[llAcos]] |  |
-| [[llAddToLandBanList]] |  | [[llAddToLandList]] |  |
-| [[llAdjustDamage]] |  | [[llAdjustSoundVolume]] |  |
-| [[llAgentInExperince]] |  | [[llAllowInventoryDrop]] |  |
-| [[llAngleBetween]] |  | [[llApplyImpulse]] |  |
-| [[llApplyRotationalImpulse]] |  | [[llAsin]] |  |
-| [[llAtan2]] |  | [[llAttachToAvatar]] |  |
-| [[llAttachToAvatarTemp]] |  | [[llAvatarOnLinkSitTarget]] |  |
-| [[llAvatarOnSitTarget]] |  | [[llAxes2Rot]] |  |
-| [[llAxisAngle2Rot]] |  |
-| [[llBase64ToInteger]] |  | [[llBase64ToString]] |  
-| [[llBreakAllLinks]] |  | [[llBreakLink]] |
-| [[llCastRay]] |  | [[llCeil]] |  |
-| [[llChar]] |  | [[llCharCameraParams]] |  |
-| [[llClearLinkMedia]] |  | [[llClearPrimMedia]] |  |
-| [[llCloseRemoteDataChannel]] |  | [[llCloud]] |  |
-| [[llCollisionSound]] |  | [[llCollisionSprite]] |  |
-| [[llComputeHash]] |  | [[llCos]] |  |
-| [[llCreateCharacter]] |  | [[llCreateKeyValue]] |  |
-| [[llCreateLink]] |  | [[llCSV2List]] |  |
-| [[llDamage]] |  | [[llDataSizeKeyValue]] |  |
-| [[llDeleteCharacter]] |  | [[llDeleteKeyValue]] |  |
-| [[llDeleteSubList]] |  | [[llDeleteSubString]] |  |
-| [[llDerezObject]] |  | [[llDetachFromAvatar]] |  |
-| [[llDetectedDamage]] |  | [[llDetectedGrab]] |  |
-| [[llDetectedGroup]] |  | [[llDetectedKey]] |  |
-| [[llDetectedLinkNumber]] |  | [[llDetectedName]] |  |
-| [[llDetectedOwner]] |  | [[llDetectedPos]] |  |
-| [[llDetectedRezzer]] |  | [[llDetectedRot]] |  |
-| [[llDetectedTouchBinormal]] |  | [[llDetectedTouchFace]] |  |
-| [[llDetectedTouchNormal]] |  | [[llDetectedTouchPos]] |  |
-| [[llDetectedTouchST]] |  | [[llDetectedTouchUV]] |  |
-| [[llDetectedType]] |  | [[llDetectedVel]] |  |
-| [[llDialog]] |  | [[llDie]] |  |
-| [[llDumpList2String]] |  |
-| [[llEdgeOfWorld]] |  | [[llEjectFromLand]] |  |
-| [[llEmail]] |  | [[llEscapeURL]] |  |
-| [[llEuler2Rot]] |  | [[llEvade]] |  |
-| [[llExecCharacterCmd]] |  |
-| [[llFabs]] |  | [[llFindNotecardTextSync]] |  | 
-| [[llFleeFrom]] |  | [[llFloor]] |  | 
-| [[llForceMouselook]] |  | [[llFrand]] |  | 
+### A
+* [[llAbs]]:
+* [[llAcos]]:
+* [[llAddToLandBanList]]:
+* [[llAddToLandList]]:
+* [[llAdjustDamage]]:
+* [[llAdjustSoundVolume]]:
+* [[llAgentInExperince]]:
+* [[llAllowInventoryDrop]]:
+* [[llAngleBetween]]:
+* [[llApplyImpulse]]:
+* [[llApplyRotationalImpulse]]:
+* [[llAsin]]:
+* [[llAtan2]]:
+* [[llAttachToAvatar]]:
+* [[llAttachToAvatarTemp]]:
+* [[llAvatarOnLinkSitTarget]]:
+* [[llAvatarOnSitTarget]]:
+* [[llAxes2Rot]]:
+* [[llAxisAngle2Rot]]:
+
+### B
+* [[llBase64ToInteger]]:
+* [[llBase64ToString]]:  
+* [[llBreakAllLinks]]:
+* [[llBreakLink]]:
+
+### C
+* [[llCastRay]]:
+* [[llCeil]]:
+* [[llChar]]:
+* [[llCharCameraParams]]:
+* [[llClearLinkMedia]]:
+* [[llClearPrimMedia]]:
+* [[llCloseRemoteDataChannel]]:
+* [[llCloud]]:
+* [[llCollisionSound]]:
+* [[llCollisionSprite]]:
+* [[llComputeHash]]:
+* [[llCos]]:
+* [[llCreateCharacter]]:
+* [[llCreateKeyValue]]:
+* [[llCreateLink]]:
+* [[llCSV2List]]:
+
+### D
+* [[llDamage]]:
+* [[llDataSizeKeyValue]]:
+* [[llDeleteCharacter]]:
+* [[llDeleteKeyValue]]:
+* [[llDeleteSubList]]:
+* [[llDeleteSubString]]:
+* [[llDerezObject]]:
+* [[llDetachFromAvatar]]:
+* [[llDetectedDamage]]:
+* [[llDetectedGrab]]:
+* [[llDetectedGroup]]:
+* [[llDetectedKey]]:
+* [[llDetectedLinkNumber]]:
+* [[llDetectedName]]:
+* [[llDetectedOwner]]:
+* [[llDetectedPos]]:
+* [[llDetectedRezzer]]:
+* [[llDetectedRot]]:
+* [[llDetectedTouchBinormal]]:
+* [[llDetectedTouchFace]]:
+* [[llDetectedTouchNormal]]:
+* [[llDetectedTouchPos]]:
+* [[llDetectedTouchST]]:
+* [[llDetectedTouchUV]]:
+* [[llDetectedType]]:
+* [[llDetectedVel]]:
+* [[llDialog]]:
+* [[llDie]]:
+* [[llDumpList2String]]:
+
+### E
+* [[llEdgeOfWorld]]: 
+* [[llEjectFromLand]]:
+* [[llEmail]]:
+* [[llEscapeURL]]:
+* [[llEuler2Rot]]:
+* [[llEvade]]:
+* [[llExecCharacterCmd]]:
+
+### F
+* [[llFabs]]:
+* [[llFindNotecardTextSync]]:
+* [[llFleeFrom]]:
+* [[llFloor]]:
+* [[llForceMouselook]]:
+* [[llFrand]]: 
+
+### G
 | [[llGenerateKey]] |  | [[llGetAccel]] |  |
 | [[llGetAgentInfo]] |  | [[llGetAgentLanguage]] |  |
 | [[llGetAgentList]] |  | [[llGetAgentSize]] |  |
