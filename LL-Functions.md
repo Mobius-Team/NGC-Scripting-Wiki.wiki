@@ -6,10 +6,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * User functions that change the values of parameters inside the function scope will not have those changes applied to the variables that supplied those parameters. 
 
 ***
-|**Nav:** | [A](LL-Functions#a) | [B](LL-Functions#b) | [C](LL-Functions#c) | [D](LL-Functions#d) | [E](LL-Functions#e) | [F](LL-Functions#f) | [G](LL-Functions#g) | [H](LL-Functions#h) | [I](LL-Functions#i) | [J](LL-Functions#j) | [K](LL-Functions#k) | [L](LL-Functions#l) | [M](LL-Functions#m) | [N](LL-Functions#n) | [O](LL-Functions#o) | [P](LL-Functions#p) | [R](LL-Functions#r) | [S](LL-Functions#s) | [T](LL-Functions#t) | [U](LL-Functions#u) | [V](LL-Functions#v) | [W](LL-Functions#w) | [X](LL-Functions#x) |
-| :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
-
-***
 
 | **Key** | **Description** |
 | :------: | :---------- |
@@ -24,7 +20,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 |  |The function requires god-mode. Functions marked as such cannot be used |
 |  |This function requires a Grid Owned experience. |
 |  |This function has been requested by several users and has not been implemented. Do not use functions marked as requested. |![alt](url)
-
 
 ***
 
