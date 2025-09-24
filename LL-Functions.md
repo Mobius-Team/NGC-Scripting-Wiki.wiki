@@ -21,25 +21,9 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 
 ## Functions
  
-* [[llAbs]]:
-* [[llAcos]]:
-* [[llAddToLandBanList]]:
-* [[llAddToLandList]]:
-* [[llAdjustDamage]]:
-* [[llAdjustSoundVolume]]:
-* [[llAgentInExperince]]:
-* [[llAllowInventoryDrop]]:
-* [[llAngleBetween]]:
-* [[llApplyImpulse]]:
-* [[llApplyRotationalImpulse]]:
-* [[llAsin]]:
-* [[llAtan2]]:
-* [[llAttachToAvatar]]:
-* [[llAttachToAvatarTemp]]:
-* [[llAvatarOnLinkSitTarget]]:
-* [[llAvatarOnSitTarget]]:
-* [[llAxes2Rot]]:
-* [[llAxisAngle2Rot]]:
+| [A](LL-functionsA) | [B](LL-functionsB) | [C](ll-functionsC) | [D](ll-functionsD) |  [E](ll-functionsE) |  [F](ll-functionsF) |  [G](ll-functionsG) |  [H](ll-functionsH) |  [I](ll-functionsI) |  [J](ll-functionsJ) |  [K](ll-functionsK) |  [L](ll-functionsL) |  [M](ll-functionsM) |
+| :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: |
+
 
 * [[llBase64ToInteger]]:
 * [[llBase64ToString]]:  
