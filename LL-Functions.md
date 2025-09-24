@@ -20,7 +20,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 |  |This function has been requested by several users and has not been implemented. Do not use functions marked as requested. |![alt](url)
 
 ## Functions
-### A
+ 
 * [[llAbs]]:
 * [[llAcos]]:
 * [[llAddToLandBanList]]:
@@ -41,13 +41,11 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llAxes2Rot]]:
 * [[llAxisAngle2Rot]]:
 
-### B
 * [[llBase64ToInteger]]:
 * [[llBase64ToString]]:  
 * [[llBreakAllLinks]]:
 * [[llBreakLink]]:
 
-### C
 * [[llCastRay]]:
 * [[llCeil]]:
 * [[llChar]]:
@@ -65,7 +63,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llCreateLink]]:
 * [[llCSV2List]]:
 
-### D
 * [[llDamage]]:
 * [[llDataSizeKeyValue]]:
 * [[llDeleteCharacter]]:
@@ -96,7 +93,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llDie]]:
 * [[llDumpList2String]]:
 
-### E
 * [[llEdgeOfWorld]]: 
 * [[llEjectFromLand]]:
 * [[llEmail]]:
@@ -105,7 +101,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llEvade]]:
 * [[llExecCharacterCmd]]:
 
-### F
 * [[llFabs]]:
 * [[llFindNotecardTextSync]]:
 * [[llFleeFrom]]:
@@ -113,7 +108,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llForceMouselook]]:
 * [[llFrand]]: 
 
-### G
 * [[llGenerateKey]]:  
 * [[llGetAccel]]:
 * [[llGetAgentInfo]]:  
@@ -265,31 +259,26 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llGroundRepel]]:  
 * [[llGroundSlope]]:
 
-### H
 * [[llHash]]: 
 * [[llHMAC]]: 
 * [[llHTTPRequest]]: 
 * [[llHTTPResponse]]: 
 
-### I
 * [[llInsertString]]: 
 * [[llInstantMessage]]: 
 * [[llIntegerToBase64]]: 
 * [[llIsFriend]]: 
 * [[llIsLinkGLTFMaterial]]: 
 
-### J
 * [[llJson2List]]: 
 * [[llJsonGetValue]]:
 * [[llJsonSetValue]]: 
 * [[llJsonValueType]]:
 
-### K
 * [[llKey2Name]]: 
 * [[llKeyCountKeyValue]]:
 * [[llKeysKeyValue]]:
 
-### L
 * [[llLinear2sRGB]]:  
 * [[llLinkAdjustSoundVolume]]:
 * [[llLinkParticleSystem]]:  
@@ -342,7 +331,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llLoopSoundMaster]]:
 * [[llLoopSoundSlave]]:
 
-### M
 * [[llMakeExplosion]]:  
 * [[llMakeFire]]:
 * [[llMakeFountain]]:  
@@ -357,11 +345,9 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llModPow]]:
 * [[llMoveToTarget]]:
 
-### N
 * [[llName2Key]]:  
 * [[llNavigateTo]]:
 
-### O
 * [[llOffsetTexture]]:  
 * [[llOpenFloater]]:
 * [[llOpenRemoteDataChannel]]:  
@@ -369,7 +355,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llOverMyLand]]:  
 * [[llOwnerSay]]:
 
-### P
 * [[llParcelMediaCommandList]]:  
 * [[llParcelMediaQuery]]:
 * [[llParseString2List]]:  
@@ -386,7 +371,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llPursue]]:
 * [[llPushObject]]:
 
-### R
 * [[llReadKeyValue]]:  
 * [[llRefreshPrimURL]]:
 * [[llRegionSay]]:  
@@ -439,7 +423,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llRotTargetRemove]]:
 * [[llRound]]:
 
-### S
 * [[llSameGroup]]:  
 * [[llSay]]:
 * [[llScaleByFactor]]: 
@@ -540,7 +523,6 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llStringLength]]: 
 * [[llStringToBase64]]:
 
-### T
 * [[llTakeCamera]]:  
 * [[llTakeControls]]:
 * [[llTan]]: 
@@ -557,27 +539,23 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 * [[llTriggerSound]]:
 * [[llTriggerSoundLimited]]:
 
-### U
 * [[llUnescapeURL]]:  
 * [[llUnSit]]:
 * [[llUpdateCharacter]]:  
 * [[llUpdateKeyValue]]:
 
-### V
 * [[llVecDist]]:  
 * [[llVecMag]]:
 * [[llVecNorm]]:  
 * [[llVerifyRSA]]:
 * [[llVolumeDetect]]: 
 
-### W
 * [[llWanderWithin]]:  
 * [[llWater]]:
 * [[llWhisper]]:  
 * [[llWind]]:
 * [[llWorldPosToHUD]]: 
 
-### X
 * [[llXorBase64]]:  
 * [[llXorBase64Strings]]:  
 * [[llXorBase64StringsCorrect]]: 
