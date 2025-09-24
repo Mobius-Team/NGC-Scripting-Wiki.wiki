@@ -29,6 +29,8 @@ LSL functions may also generate events. For example, [[llRezObject]] will trigge
 
 An event cannot interrupt another event. Processing of the previous event must be finished before accepting a new one. Events are queued up to the number of 300 (OpenSim.ini, MaxScriptEventQueue). Finally, LSL has states that implement the concept of [state machine](https://en.wikipedia.org/wiki/Finite-state_machine). A script can respond differently to a same event in different states, or to another set of events.
 
+## OSSL in a nutshell
+
 ## String type in OpenSimulator 
 
 ## Configuring scripting 
