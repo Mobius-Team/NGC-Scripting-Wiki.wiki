@@ -11,7 +11,6 @@ yoption;
  | [[advflowctl]] | Provides traditional break/continue/switch/case statements |
  | [[arrays]] | Provides an associative mutable datatype |
  | [[chars]] | Provides the character datatype |
- | [[include]] | Read source from another location |
  | [[inline events]] | Handle event processing inline instead of using event handle |
  | [[norighttoleft]] | Enables an optimization |
  | [[objects]] | Provides a mechanism to create script-definable class types, including generics and fixed-dimension arrays |
