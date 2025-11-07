@@ -20,13 +20,7 @@ default
 ```
 ### Example 2
 ```LSL
-default
-{
-    state_entry()
-    {
-        llSay( 0, "Script running");
-    }
-}
+
 ```
 
 ## Notes
