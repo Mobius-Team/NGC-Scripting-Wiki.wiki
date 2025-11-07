@@ -7,7 +7,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 
 
 | **Key** | **Description** |
-| :------: | :---------- |
+| :------: | :---- |
 |  |The function was recently added. |
 |  |This function has been updated recently. |
 |  |This function requires an experience. |
@@ -19,6 +19,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 |  |The function requires god-mode. Functions marked as such cannot be used |
 |  |This function requires a Grid Owned experience. |
 |  |This function has been requested by several users and has not been implemented. Do not use functions marked as requested. |
+
 We currently have two types of functions in LSL: the standard [Linden functions](LL-Functions) found in standard LSL, and [The OSSL Functions](OS-Functions), which is an extended set of features to LSL.
 
 | | Description |
