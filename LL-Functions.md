@@ -1,3 +1,11 @@
+
+**Due to limitations of the Github Wiki at this time we had to break the functions into multiple pages sorted by Letter**
+**Use the Nav Bar below to find the functions**
+
+## Functions 
+| [A](A-LL-functions) | [B](B-LL-Functions) | [C](C-LL-Functions) | [D](D-LL-Functions) |  [E](E-LL-Functions) |  [F](F-LL-Functions) |  [G](G-LL-Functions) |  [H](H-LL-Functions) |  [I](I-LL-Functions) |  [J](J-LL-Functions) |  [K](K-LL-Functions) |  [L](L-LL-Functions) |  [M](M-LL-Functions) |  [N](N-LL-Functions) |  [O](O-LL-Functions) |  [P](P-LL-Functions) |  [R](R-LL-Functions) |  [S](S-LL-Functions) |  [T](T-LL-Functions) |  [U](U-LL-Functions) |  [V](V-LL-Functions) |  [W](W-LL-Functions) |  [X](X-LL-Functions) |
+| :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: |
+
 This category contains built-in LSL functions. 
 # Mutability
 All types in LSL are immutable (they can't be mutated by side effect), variables can only be changed by being overwritten. There is no way to modify a variable's value indirectly; the only way is through direct interaction with a storing operator (=, +=, -=, *=, /=, %=, ++, --).
@@ -18,11 +26,3 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 |  |The function requires god-mode. Functions marked as such cannot be used |
 |  |This function requires a Grid Owned experience. |
 |  |This function has been requested by several users and has not been implemented. Do not use functions marked as requested. |
-
-## Functions
-
-**Due to limitations of the Github Wiki at this time we had to break the functions into multiple pages sorted by Letter**
-**Use the Nav Bar below to find the functions**
- 
-| [A](A-LL-functions) | [B](B-LL-Functions) | [C](C-LL-Functions) | [D](D-LL-Functions) |  [E](E-LL-Functions) |  [F](F-LL-Functions) |  [G](G-LL-Functions) |  [H](H-LL-Functions) |  [I](I-LL-Functions) |  [J](J-LL-Functions) |  [K](K-LL-Functions) |  [L](L-LL-Functions) |  [M](M-LL-Functions) |  [N](N-LL-Functions) |  [O](O-LL-Functions) |  [P](P-LL-Functions) |  [R](R-LL-Functions) |  [S](S-LL-Functions) |  [T](T-LL-Functions) |  [U](U-LL-Functions) |  [V](V-LL-Functions) |  [W](W-LL-Functions) |  [X](X-LL-Functions) |
-| :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: |
