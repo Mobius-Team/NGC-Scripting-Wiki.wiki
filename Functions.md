@@ -10,6 +10,7 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 | :------: | :---- |
 |  |The function was recently added. |
 |  |This function has been updated recently. |
+|  |This function is Exclusive to Tranquility |
 |  |This function requires an experience. |
 |  |The function has been deprecated but still works. It is best to avoid functions marked as deprecated. |
 |  |The function has not only been deprecated, it has been removed. Do not use functions marked as removed. |
