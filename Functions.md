@@ -8,18 +8,18 @@ All types in LSL are immutable (they can't be mutated by side effect), variables
 
 | **Key** | **Description** |
 | :------: | :---- |
-|  |The function was recently added. |
-|  |This function has been updated recently. |
-|  |This function is Exclusive to Tranquility |
-|  |This function requires an experience. |
-|  |The function has been deprecated but still works. It is best to avoid functions marked as deprecated. |
-|  |The function has not only been deprecated, it has been removed. Do not use functions marked as removed. |
-|  |The function has not been implemented. Do not use functions marked as not implemented. |
-|  |This is an experimental function currently being tested on the dev branch. |
-|  |This function is marked as broken and may not work. |
-|  |The function requires god-mode. Functions marked as such cannot be used |
-|  |This function requires a Grid Owned experience. |
-|  |This function has been requested by several users and has not been implemented. Do not use functions marked as requested. |
+| ![New](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/NEW.png) |The function was recently added. |
+| ![Updated](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Updated.png) |This function has been updated recently. |
+| ![NGC](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/NGC.png) |This function is Exclusive to Tranquility |
+| ![Exp](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Exp.png) |This function requires an experience. |
+| ![Deprecated](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Deprecated.png) |The function has been deprecated but still works. It is best to avoid functions marked as deprecated. |
+| ![Removed](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Removed.png) |The function has not only been deprecated, it has been removed. Do not use functions marked as removed. |
+| ![Unimplemented](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Unimplemented.png) |The function has not been implemented. Do not use functions marked as not implemented. |
+| ![EXPERIMENTAL](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/EXPERIMENTAL.png) |This is an experimental function currently being tested on the dev branch. |
+| ![Broken](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Broken.png) |This function is marked as broken and may not work. |
+| ![God](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/God.png) |The function requires god-mode. Functions marked as such cannot be used |
+| ![GridExp](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/GridExp.png) |This function requires a Grid Owned experience. |
+| ![Requested](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Requested.png) |This function has been requested by several users and has not been implemented. Do not use functions marked as requested. |
 
 We currently have two types of functions in LSL: the standard [Linden functions](LL-Functions) found in standard LSL, and [The OSSL Functions](OS-Functions), which is an extended set of features to LSL.
 
