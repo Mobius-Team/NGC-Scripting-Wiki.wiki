@@ -137,7 +137,7 @@
 | [[osPlaySoundSlave]] |  | [[osPreloadSound]] |  |
 | [[osSetSoundRadius]] |  | [[osStopSound]] |  |
 | [[osTriggerSound]] |  | [[osTriggerSoundLimited]] |  |
-| [[osTriggerSoundAtPos]] |  |  |  |
+| [[osTriggerSoundAtPos]] |![NGC](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/NGC.png)  |  |  |
  
 ### HTTP
 | Function | Description | Function | Description |
