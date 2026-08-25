@@ -4,7 +4,7 @@
 | Function | Description | Function | Description |
 | :------- | :------- | :------- |  :------- |
 | [[llAbs]] |  | [[llAcos]] |  |
-| [[llAddToLandBanList]] |  | [[llAddToLandList]] | |
+| [[llAddToLandBanList]] |  | [[llAddToLandPassList]] | |
 | [[llAdjustDamage]] | | [[llAdjustSoundVolume]] | |
 | [[llAgentInExperince]] | | [[llAllowInventoryDrop]] | |
 | [[llAngleBetween]] | | [[llApplyImpulse]] | |
