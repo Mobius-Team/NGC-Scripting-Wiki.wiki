@@ -53,4 +53,4 @@ default {
     * Using `val-(val<<1)*(val<0)` is roughly two times faster than llAbs, as it avoids a function call and produces identical results.
 ## See Also
 ### Functions
-    * [[llFabs]] - [[float]] version of llAbs
+*  [[llFabs]] - [[float]] version of llAbs
