@@ -9,6 +9,7 @@
       5. [[norighttoleft]]
       6. [[objects]]
       7. [[trycatch]]
+* [[Phlox]]
 * [[Functions]]
   * [[LL Functions]]
   * [[OS Functions]]
@@ -28,7 +29,6 @@
   * [[LSL-Constants Status]]
   * [[LSL-Events Status]]
   * [[LSL-Types Status]]
-* Misc.   
-  * [[Phlox]]    
+* Misc.       
   * [[XEngine]]
   * [[DotNetEngine]]
