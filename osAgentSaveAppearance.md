@@ -14,7 +14,6 @@ The first variant will include HUDs, the second variant allows control that. inc
 
 * [[osNpcLoadAppearance]]
 * [[osNpcSaveAppearance]]
-* [[osAgentSaveAppearance]]
 
 |  |  |
 | :---: | :---- |
