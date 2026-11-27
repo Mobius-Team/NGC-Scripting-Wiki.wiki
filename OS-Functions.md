@@ -63,13 +63,13 @@
 | [[osIsNpc]] |  | [[osNpcCreate]] |  |
 | [[osGetNpcList]] |  | [[osNpcGetPos]] |  |
 | [[osNpcGetRot]] |  | [[osNpcGetOwner]] |  |
-| [[osNpcLookAt]] |  | [[osNpcLoadAppearence]] |  |
+| [[osNpcLookAt]] |  | [[osNpcLoadAppearance]] |  |
 | [[osNpcMoveTo]] |  | [[osNpcMoveToTarget]] |  |
 | [[osNpcPlayAnimation]] |  | [[osNpcRemove]] |  |
-| [[osNpcSaveAppearence]] |  | [[osNpcSay]] |  |
+| [[osNpcSaveAppearance]] |  | [[osNpcSay]] |  |
 | [[osNpcSayTo]] |  | [[osNpcSetProfileAbout]] |  |
 | [[osNpcSetProfileImage]] |  | [[osNpcSetRot]] |  |
-| [[osNpcSetShout]] |  | [[osNpcSit]] |  |
+| [[osNpcShout]] |  | [[osNpcSit]] |  |
 | [[osNpcStand]] |  | [[osNpcStopMoveToTarget]] |  |
 | [[osNpcStopAnimation]] |  | [[osNpcTouch]] |  |
 | [[osNpcWhisper]] |  |  |  |
@@ -77,7 +77,7 @@
 ### Prim
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-| [[osClearIneria]] |  | [[osClearObjectAnimations]] |  |
+| [[osClearInertia]] |  | [[osClearObjectAnimations]] |  |
 | [[osDie]] |  | [[osForceBreakAllLinks]] |  |
 | [[osForceBreakLink]] |  | [[osForceCreateLink]] |  |
 | [[osGetInertiaData]] |  | [[osGetInventoryItemKey]] |  |
@@ -86,47 +86,47 @@
 | [[osGetInventoryLastOwner]] |  | [[osGetLinkInventoryName]] |  |
 | [[osGetLinkInventoryNames]] |  | [[osGetLinkInventoryItemKey]] |  |
 | [[osGetLinkInventoryItemKeys]] |  | [[osGetLinkInventoryKey]] |  |
-| [[osGetLinkInventoryDesc]] |  | [[osGetLinkInventory]] |  |
-| [[osGetLinkInventoryList]] |  | [[osRemoveLinkInventory]] |  |
+| [[osGetLinkInventoryDesc]] |  | [[osGiveLinkInventory]] |  |
+| [[osGiveLinkInventoryList]] |  | [[osRemoveLinkInventory]] |  |
 | [[osGetLastChangedEventKey]] |  | [[osGetLinkNumber]] |  |
-| [[osLinkPrimitiveParams]] |  | [[osPrimitiveParams]] |  |
-| [[osGetRezzingObject]] |  | [[osGetSitActiveRage]] |  |
-| [[osGetLinkSitActiveRage]] |  | [[osGetSitTargetPos]] |  |
+| [[osGetLinkPrimitiveParams]] |  | [[osGetPrimitiveParams]] |  |
+| [[osGetRezzingObject]] |  | [[osGetSitActiveRange]] |  |
+| [[osGetLinkSitActiveRange]] |  | [[osGetSitTargetPos]] |  |
 | [[osGetSitTargetRot]] |  | [[osGetStandTarget]] |  |
 | [[osGetLinkStandTarget]] |  | [[osLinkParticleSystem]] |  |
-| [[osMassageAttachments]] |  | [[osMessageObject]] |  |
-| [[osParticleSystem]] |  | [[osSetIntertia]] |  |
-| [[osSetIntertiaAsBox]] |  | [[osSetIntertiaAsCylinder]] |  |
-| [[osSetIntertiaAsSphere]] |  | [[osSetPrimitiveParams]] |  |
+| [[osMessageAttachments]] |  | [[osMessageObject]] |  |
+| [[osParticleSystem]] |  | [[osSetInertia]] |  |
+| [[osSetInertiaAsBox]] |  | [[osSetInertiaAsCylinder]] |  |
+| [[osSetInertiaAsSphere]] |  | [[osSetPrimitiveParams]] |  |
 | [[osSetProjectionParams]] |  | [[osSetSitActiveRange]] |  |
 | [[osSetStandTarget]] |  | [[osSetLinkStandTarget]] |  |
 | [[osTeleportObject]] |  | [[osVolumeDetect]] |  |
 | [[osGetPrimCount]] |  | [[osGetSittingAvatarsCount]] |  |
+| [[osSetLinkSitActiveRange]] |  |  |  |
 
 ### Prim Drawing / Dynamic Texture
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
+| [[osDrawEllipse]] |  | [[osDrawFilledEllipse]] |  |
+| [[osDrawFilledPolygon]] |  | [[osDrawFilledRectangle]] |  |
+| [[osDrawImage]] |  | [[osDrawLine]] |  |
+| [[osDrawPolygon]] |  | [[osDrawRectangle]] |  |
+| [[osDrawResetTransform]] |  | [[osDrawRotationTransform]] |  |
+| [[osDrawScaleTransform]] |  | [[osDrawText]] |  |
+| [[osDrawTranslationTransform]] |  | [[osGetDrawStringSize]] |  |
+| [[osMovePen]] |  | [[osSetFontName]] |  |
+| [[osSetFontSize]] |  | [[osSetPenCap]] |  |
+| [[osSetPenColor]] |  | [[osSetPenSize]] |  |
+| [[osSetDynamicTextureData]] |  | [[osSetDynamicTextureDataFace]] |  |
+| [[osSetDynamicTextureDataBlend]] |  | [[osSetDynamicTextureDataBlendFace]] |  |
+| [[osSetDynamicTextureURL]] |  | [[osSetDynamicTextureURLBlend]] |  |
+| [[osSetDynamicTextureURLBlendFace]] |  |  |  |
  
  
 ### Notecard
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-| [[osGetNotcard]] |  | [[osGetNotecardLine]] |  |
+| [[osGetNotecard]] |  | [[osGetNotecardLine]] |  |
 | [[osGetNumberOfNotecardLines]] |  | [[osMakeNotecard]] |  | 
  
 ### Sound
@@ -138,7 +138,7 @@
 | [[osPlaySoundSlave]] |  | [[osPreloadSound]] |  |
 | [[osSetSoundRadius]] |  | [[osStopSound]] |  |
 | [[osTriggerSound]] |  | [[osTriggerSoundLimited]] |  |
-| [[osTriggerSoundAtPos]] |![NGC](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/NGC.png)  |  |  |
+| [[osTriggerSoundAtPos]] |![[NGC](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/NGC.png)](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/NGC.png)  |  |  |
  
 ### HTTP
 | Function | Description | Function | Description |
@@ -165,40 +165,26 @@
 ### Region / Parcel Environment
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  | 
+| [[osGetCurrentSunHour]] |  | [[osGetApparentTime]] |  |
+| [[osGetApparentTimeString]] |  | [[osGetApparentRegionTime]] |  |
+| [[osGetApparentRegionTimeString]] |  | [[osGetWindParam]] |  |
+| [[osSetRegionWaterHeight]] |  | [[osSetWindParam]] |  |
+| [[osWindActiveModelPluginName]] |  | [[osReplaceParcelEnvironment]] |  |
+| [[osReplaceRegionEnvironment]] |  | [[osResetEnvironment]] |  |
 
 ### Grid / Region Information 
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  | 
+| [[osCheckODE]] |  | [[osGetGridCustom]] |  |
+| [[osGetGridGatekeeperURI]] |  | [[osGetGridHomeURI]] |  |
+| [[osGetGridLoginURI]] |  | [[osGetGridName]] |  |
+| [[osGetGridNick]] |  | [[osGetMapTexture]] |  |
+| [[osGetPhysicsEngineName]] |  | [[osGetPhysicsEngineType]] |  |
+| [[osGetRegionMapTexture]] |  | [[osGetRegionSize]] |  |
+| [[osGetRegionStats]] |  | [[osGetScriptEngineName]] |  |
+| [[osGetSimulatorMemory]] |  | [[osGetSimulatorMemoryKB]] |  |
+| [[osGetSimulatorVersion]] |  | [[osLoadedCreationDate]] |  |
+| [[osLoadedCreationID]] |  | [[osLoadedCreationTime]] |  |
 
 ### Administration
 | Function | Description | Function | Description |
@@ -215,56 +201,31 @@
 ### String Manipulation
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  | 
+| [[osFormatString]] |  | [[osListenRegex]] |  |
+| [[osMatchString]] |  | [[osRegexIsMatch]] |  |
+| [[osReplaceString]] |  | [[osStringSubString]] |  |
+| [[osStringStartsWith]] |  | [[osStringEndsWith]] |  |
+| [[osStringIndexOf]] |  | [[osStringLastIndexOf]] |  |
+| [[osStringRemove]] |  | [[osStringReplace]] |  |
 
 ### Misc
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
+| [[osAESEncrypt]] |  | [[osAESEncryptTo]] |  |
+| [[osAngleBetween]] |  | [[osApproxEquals]] |  |
+| [[osGetPSTWallclock]] |  | [[osListAs]] |  |
+| [[osListSortInPlace]] |  | [[osListSortInPlaceStrided]] |  |
+| [[osIsUUID]] |  | [[osIsNotValidNumber]] |  |
+| [[osKey2Name]] |  | [[osMax]] |  |
+| [[osMin]] |  | [[osRound]] |  |
+| [[osSHA256]] |  | [[osSlerp]] |  |
+| [[osUnixTimeToTimestamp]] |  | [[osVecDistSquare]] |  |
+| [[osVecMagSquare]] |  |  |  |
  
 ### Deprecated
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  |
-| [[os]] |  | [[os]] |  | 
+| [[osList2Double]] |  | [[osGrantScriptPermissions]] |  |
+| [[osRevokeScriptPermissions]] |  | [[osGetSunParam]] |  |
+| [[osSetEstateSunSettings]] |  | [[osSetRegionSunSettings]] |  |
+| [[osSetSunParam]] |  | [[osSetPrimFloatOnWater]] |  |
