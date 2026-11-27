@@ -35,6 +35,7 @@
 ### Avatars 
 | Function | Description | Function | Description |
 | :------: | :---------- | :------: | :---------- |
+| [[osAddAgentToGroup]] |  |  |  |
 | [[osAgentSaveAppearance]] |  | [[osAvatarName2Key]]  |  |
 | [[osAvatarPlayAnimation]] |  | [[osAvatarStopAnimation]] |  |  
 | [[osAvatarType]] |   | [[osCauseDamage]]  |  |
