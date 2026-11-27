@@ -1,0 +1,19 @@
+# [Function](functions): osRemoveLinkInventory( [[integer]] linkNumber, [[string]] name );
+Remove an item from a child prim inventory.
+
+|  |  |
+| :---: | :---- |
+| Threat Level | This function does not do a threat level check |
+| Permissions | Use of this function is always allowed by default |
+| Extra Delay | 0 seconds |
+
+## Examples
+### Example 1
+```LSL
+
+```
+
+## Notes
+This function was added in 0.9.3.0
+
+---
