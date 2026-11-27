@@ -9,12 +9,6 @@ The avatar must be present in the region when this function is invoked.
 The baked textures for the avatar (necessary to recreate appearance on the NPC) are saved permanently.
 
 The first variant will include HUDs, the second variant allows control that. incluceHuds  1 (TRUE) will include 0(FALSE) will not
-
-### See Also
-
-* [[osNpcLoadAppearance]]
-* [[osNpcSaveAppearance]]
-
 |  |  |
 | :---: | :---- |
 | Threat Level | VeryHigh |
