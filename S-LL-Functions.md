@@ -32,7 +32,7 @@
 | [[llSetPrimURL]] |  | [[llSetRegionPos]] |  |
 | [[llSetRemoteScriptAccessPin]] |  | [[llSetRenderMaterial]] |  |
 | [[llSetRot]] |  | [[llSetScale]] |  |
-| [[llSetScriptState]] |  | [[llSetSculptAnim]] |  |
+| [[llSetScriptState]] |  |  |  |
 | [[llSetSitText]] |  | [[llSetSoundQueueing]] |  |
 | [[llSetSoundRadius]] |  | [[llSetStatus]] |  |
 | [[llSetText]] |  | [[llSetTexture]] |  |
