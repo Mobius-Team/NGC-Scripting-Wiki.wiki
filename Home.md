@@ -62,3 +62,6 @@ Status Tables / Charts related to LSL and OSSL functions, constants and related 
 * [[Yoptions]]
 
 ## Additional Resources for Scripting (LSL)
+
+### SLua
+SLua is a friendly fork of Luau for efficient serializable relocatable scripted entities in virtual worlds (Created by Second Life)
