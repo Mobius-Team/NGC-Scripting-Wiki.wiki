@@ -3,55 +3,29 @@
 
 | Function | Description | Function | Description |
 | :------- | :------- | :------- |  :------- |
-|  |  |  |  |
-[[llReadKeyValue]]  
-[[llRefreshPrimURL]]
-[[llRegionSay]]  
-[[llRegionSayTo]]
-[[llReleaseCamera]]  
-[[llReleaseControls]]
-[[llReleaseURL]]  
-[[llRemoteDataReply]]
-[[llRemoteDataSetRegion]]  
-[[llRemoteLoadScript]]
-[[llRemoteLoadScriptPin]]  
-[[llRemoveFromLandBanList]]
-[[llRemoveFromLandPassList]]  
-[[llRemoveInventory]]
-[[llRemoveVehicleFlags]]  
-[[llReplaceAgentEnvironment]]
-[[llReplaceEnvironment]]  
-[[llReplaceSubString]]
-[[llRequestAgentData]]  
-[[llRequestDisplayName]]
-[[llRequestExperiencePermissions]]  
-[[llRequestInventoryData]]
-[[llRequestPermissions]]  
-[[llRequestSecureURL]]
-[[llRequestSimulatorData]]  
-[[llRequestURL]]
-[[llRequestUserKey]]  
-[[llRequestUsername]]
-[[llResetAnimationOverride]]  
-[[llResetLandBanList]]
-[[llResetLandPassList]]  
-[[llResetOtherScript]]
-[[llResetScript]]  
-[[llResetTime]]
-[[llReturnObjectsByID]]  
-[[llReturnObjectsByOwner]]
-[[llRezAtRoot]]  
-[[llRezObject]]
-[[llRezObjectWithParams]]  
-[[llRot2Angle]]
-[[llRot2Axis]]  
-[[llRot2Euler]]
-[[llRot2Fwd]]  
-[[llRot2Left]]
-[[llRot2Up]]  
-[[llRotateTexture]]
-[[llRotBetween]]  
-[[llRotLookAt]]
-[[llRotTarget]]  
-[[llRotTargetRemove]]
-[[llRound]]
+| [[llReadKeyValue]] |  | [[llRefreshPrimURL]] |  |
+| [[llRegionSay]] |  | [[llRegionSayTo]] |  |
+| [[llReleaseCamera]] |  | [[llReleaseControls]] |  |
+| [[llReleaseURL]] |  | [[llRemoteDataReply]] |  |
+| [[llRemoteDataSetRegion]] |  | [[llRemoteLoadScript]] |  |
+| [[llRemoteLoadScriptPin]] |  | [[llRemoveFromLandBanList]] |  |
+| [[llRemoveFromLandPassList]] |  | [[llRemoveInventory]] |  |
+| [[llRemoveVehicleFlags]] |  | [[llReplaceAgentEnvironment]] |  |
+| [[llReplaceEnvironment]] |  | [[llReplaceSubString]] |  |
+| [[llRequestAgentData]] |  | [[llRequestDisplayName]] |  |
+| [[llRequestExperiencePermissions]] |  | [[llRequestInventoryData]] |  |
+| [[llRequestPermissions]] |  | [[llRequestSecureURL]] |  |
+| [[llRequestSimulatorData]] |  | [[llRequestURL]] |  |
+| [[llRequestUserKey]] |  | [[llRequestUsername]] |  |
+| [[llResetAnimationOverride]] |  | [[llResetLandBanList]] |  |
+| [[llResetLandPassList]] |  | [[llResetOtherScript]] |  |
+| [[llResetScript]] |  | [[llResetTime]] |  |
+| [[llReturnObjectsByID]] |  | [[llReturnObjectsByOwner]] |  |
+| [[llRezAtRoot]] |  | [[llRezObject]] |  |
+| [[llRezObjectWithParams]] |  | [[llRot2Angle]] |  |
+| [[llRot2Axis]] |  | [[llRot2Euler]] |  |
+| [[llRot2Fwd]] |  | [[llRot2Left]] |  |
+| [[llRot2Up]] |  | [[llRotateTexture]] |  |
+| [[llRotBetween]] |  | [[llRotLookAt]] |  |
+| [[llRotTarget]] |  | [[llRotTargetRemove]] |  |
+| [[llRound]] |  |  |  |

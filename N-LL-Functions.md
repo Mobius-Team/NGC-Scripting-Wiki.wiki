@@ -3,4 +3,4 @@
 
 | Function | Description | Function | Description |
 | :------- | :------- | :------- |  :------- |
-| [[llName2Key]]   |  | [[llNavigateTo]] |  |
+| [[llName2Key]] |  | [[llNavigateTo]] |  |

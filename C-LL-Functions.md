@@ -4,10 +4,11 @@
 | Function | Description | Function | Description |
 | :------- | :------- | :------- |  :------- |
 | [[llCastRay]] |  | [[llCeil]] |  |
-| [[llChar]] |  | [[llCharCameraParams]] |  |
+| [[llChar]] |  | [[llClearCameraParams]] |  |
 | [[llClearLinkMedia]] |  | [[llClearPrimMedia]] |  |
 | [[llCloseRemoteDataChannel]] |  | [[llCloud]] |  |
-| [[llCollisionSound]] |  | [[llCollisionSprite]] |  |
-| [[llComputeHash]] |  | [[llCos]] |  |
-| [[llCreateCharacter]] |  | [[llCreateKeyValue]] |  |
-| [[llCreateLink]] |  | [[llCSV2List]] |  |
+| [[llCollisionFilter]] |  | [[llCollisionSound]] |  |
+| [[llCollisionSprite]] |  | [[llComputeHash]] |  |
+| [[llCos]] |  | [[llCreateCharacter]] |  |
+| [[llCreateKeyValue]] |  | [[llCreateLink]] |  |
+| [[llCSV2List]] |  |  |  |

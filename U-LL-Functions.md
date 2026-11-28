@@ -3,5 +3,5 @@
 
 | Function | Description | Function | Description |
 | :------- | :------- | :------- |  :------- |
-| [[llUnescapeURL]]  |  | [[llUnSit]] |  |
-| [[llUpdateCharacter]]   |  | [[llUpdateKeyValue]]  |  |
+| [[llUnescapeURL]] |  | [[llUnSit]] |  |
+| [[llUpdateCharacter]] |  | [[llUpdateKeyValue]] |  |
