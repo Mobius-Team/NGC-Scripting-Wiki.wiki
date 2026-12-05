@@ -6,7 +6,7 @@
 | [[CHANGED_POSITION]] |  |
 | [[CHANGED_REGION_RESTART]] |  |
 
-##  llGetParcelDetails
+##  [[llGetParcelDetails]]()
 | Constant | Description |
 | :------: | :---------- |
 | [[PARCEL_DETAILS_ANY_AVATAR_SOUNDS]] |  |
