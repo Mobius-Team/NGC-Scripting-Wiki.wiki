@@ -1,12 +1,12 @@
 # [Function](functions): [[integer]] llIsLinkGLTFMaterial( [[integer]] link, [[integer]] face );
 Checks the specified face on the linked prim link. Returns TRUE if the face material is a PBR render material, or FALSE if it uses Blinn-Phong diffuse textures.
 
-   * [[integer]] **link** – Link number (or LINK_* flag) of the prim to inspect.
-   * [[integer]] **face** – Face number (or ALL_SIDES) of the prim to inspect.
+* [[integer]] **link** – Link number (or LINK_* flag) of the prim to inspect.
+* [[integer]] **face** – Face number (or ALL_SIDES) of the prim to inspect.
 
 ## Caveats
-* Returns [FALSE](https://wiki.secondlife.com/wiki/FALSE) if link does not exist or refers to a multi-link target (such as [LINK_SET](https://wiki.secondlife.com/wiki/LINK_SET)).
-* Returns [FALSE](https://wiki.secondlife.com/wiki/FALSE) if face does not exist.
+* Returns [[FALSE]] if link does not exist or refers to a multi-link target (such as [[LINK_SET]]).
+* Returns [[FALSE]] if face does not exist.
 
 ## Examples
 ### Example 1

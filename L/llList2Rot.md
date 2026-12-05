@@ -1,13 +1,13 @@
 # [Function](functions): [[rotation]] llList2Rot( [[list]] src, [[integer]] index );
 Returns the rotation value at index in the list src. Returns ZERO_ROTATION if the index is out of bounds or if the value cannot be type-cast.
 
-   * [[list]] **src** – Source list containing the element of interest.
-   * [[integer]] **index** – Zero-based index of the entry.
+* [[list]] **src** – Source list containing the element of interest.
+* [[integer]] **index** – Zero-based index of the entry.
 
 Please read [this intro of how to iterate over a list in LSL](https://wiki.secondlife.com/wiki/User:Kireji_Haiku/How_to_deal_with_lists_in_LSL).
 
 ## Caveats
-* When used to typecast from a string it will result in a [ZERO_ROTATION](https://wiki.secondlife.com/wiki/ZERO_ROTATION)
+* When used to typecast from a string it will result in a [[ZERO_ROTATION]]
    * A true typecast will solve this: ([[rotation]])[[llList2String]](src, index);
       * Unfortunately, if it was already a rotation type, using [[llList2String]] will cause the decimal values to be truncated to six decimal places.
 
@@ -37,4 +37,4 @@ default
 ## See Also
 ### Functions
 * [[llGetListEntryType]]
-   * [[llList2String]]
+* [[llList2String]]

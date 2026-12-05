@@ -1,8 +1,8 @@
 # [Function](functions): [[string]] llList2String( [[list]] src, [[integer]] index );
 Returns the string value at index in the list src. Returns an empty string if the index is out of bounds.
 
-   * [[list]] **src** – Source list containing the element of interest.
-   * [[integer]] **index** – Zero-based index of the entry.
+* [[list]] **src** – Source list containing the element of interest.
+* [[integer]] **index** – Zero-based index of the entry.
 
 ## Caveats
 * When using this function to typecast a list element to a string it will truncated float based types to 6 decimal places.
@@ -39,7 +39,7 @@ default
 ## See Also
 ### Functions
 * [[llDumpList2String]]
-   * [[llGetListEntryType]]
-   * [[llList2Float]]
-   * [[llList2Integer]]
-   * [[llList2Key]]
+* [[llGetListEntryType]]
+* [[llList2Float]]
+* [[llList2Integer]]
+* [[llList2Key]]

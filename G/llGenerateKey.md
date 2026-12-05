@@ -3,7 +3,7 @@ Generates and returns a unique versioned UUID key (utilizing SHA-1 hashing). Due
 
 ## Caveats
 * The specific UUID version is an implementation detail that has changed in the past and may change again in the future. Do not depend upon the UUID that is returned to be Version 5.
-* As the UUID produced is versioned, it should never return a value of [NULL_KEY](https://wiki.secondlife.com/wiki/NULL_KEY).
+* As the UUID produced is versioned, it should never return a value of [[NULL_KEY]].
 
 ## Examples
 ### Example 1

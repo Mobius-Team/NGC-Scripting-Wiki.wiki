@@ -1,7 +1,7 @@
 # [Function](functions): llMinEventDelay( [[float]] delay );
 Sets the minimum delay time between events being handled (minimums and defaults vary by event type).
 
-   * [[float]] **delay** – Minimum delay duration in seconds.
+* [[float]] **delay** – Minimum delay duration in seconds.
 
 ## Caveats
 Minimum delay is maintained between state changes.

@@ -1,8 +1,8 @@
 # [Function](functions): llRegionSay( [[integer]] channel, [[string]] msg );
 Broadcasts the message msg to all scripts listening on channel Channel within the region. PUBLIC_CHANNEL (0) cannot be used, so, only scripts can receive the message.
 
-   * [[integer]] **channel** – Chat channel (any 32-bit signed integer value except zero) to chat the message on.
-   * [[string]] **msg** – Text message string to broadcast.
+* [[integer]] **channel** – Chat channel (any 32-bit signed integer value except zero) to chat the message on.
+* [[string]] **msg** – Text message string to broadcast.
 
 Regardless of where the prim is, the message will not travel over region borders.
 
@@ -47,13 +47,13 @@ If you wish two objects owned by the same person to communicate within a SIM, on
 ## See Also
 ### Functions
 * [[llListen]]
-   * [[llRegionSayTo]] – Sends chat directly to specified target within region
-   * [[llOwnerSay]] – Sends chat to the owner only
-   * [[llWhisper]] – Sends chat limited to 10 meters
-   * [[llSay]] – Sends chat limited to 20 meters
-   * [[llShout]] – Sends chat limited to 100 meters
-   * [[llInstantMessage]]
-   * [[llDialog]]
-   * [[llTextBox]]
+* [[llRegionSayTo]] – Sends chat directly to specified target within region
+* [[llOwnerSay]] – Sends chat to the owner only
+* [[llWhisper]] – Sends chat limited to 10 meters
+* [[llSay]] – Sends chat limited to 20 meters
+* [[llShout]] – Sends chat limited to 100 meters
+* [[llInstantMessage]]
+* [[llDialog]]
+* [[llTextBox]]
 ### Events
-* [listen](https://wiki.secondlife.com/wiki/listen)
+* [[listen]]

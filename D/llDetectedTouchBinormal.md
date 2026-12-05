@@ -1,9 +1,10 @@
 # [Function](functions): [[vector]] llDetectedTouchBinormal( [[integer]] index );
 Returns the surface binormal vector (tangent to the surface, pointing along the positive T (V) direction of tangent space) at the touched location specified by index. Can be used with [[llDetectedTouchNormal]] to determine the tangent space.
 
-   * [[integer]] **index** – Index of the detection information.
+* [[integer]] **index** – Index of the detection information.
 
-For the touch category of events only. The prim that was touched may not be the prim receiving the event, use [[llDetectedLinkNumber]] to check for this; likewise you can use [[llDetectedTouchFace]] to determine which face was touched.To find the third tangent vector, [cross](https://wiki.secondlife.com/wiki/LSL_Cross_Product) this vector with the [[normal|llDetectedTouchNormal]].
+For the touch category of events only. The prim that was touched may not be the prim receiving the event, use [[llDetectedLinkNumber]] to check for this; likewise you can use [[llDetectedTouchFace]] to determine which face was touched.
+To find the third tangent vector, [cross](https://wiki.secondlife.com/wiki/LSL_Cross_Product) this vector with the [[normal|llDetectedTouchNormal]].
 
 ## Caveats
 * `TOUCH_INVALID_VECTOR` is returned when...
@@ -27,12 +28,12 @@ default
 ## See Also
 ### Functions
 * [[llDetectedLinkNumber]]
-   * [[llDetectedTouchFace]]
-   * [[llDetectedTouchST]]
-   * [[llDetectedTouchUV]]
-   * [[llDetectedTouchPos]]
-   * [[llDetectedTouchNormal]]
+* [[llDetectedTouchFace]]
+* [[llDetectedTouchST]]
+* [[llDetectedTouchUV]]
+* [[llDetectedTouchPos]]
+* [[llDetectedTouchNormal]]
 ### Events
-* [touch_start](https://wiki.secondlife.com/wiki/touch_start)
-   * [touch](https://wiki.secondlife.com/wiki/touch)
-   * [touch_end](https://wiki.secondlife.com/wiki/touch_end)
+* [[touch_start]]
+* [[touch]]
+* [[touch_end]]

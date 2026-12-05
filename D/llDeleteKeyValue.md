@@ -2,12 +2,12 @@
 ![Exp](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Exp.png)
 Starts an asynchronous transaction to delete the key-value pair associated with key k in the experience. Returns a key query handle for the dataserver event.
 
-   * [[string]] **k** – Key of the key-value pair to delete.
+* [[string]] **k** – Key of the key-value pair to delete.
 
-If the key does not exist the [dataserver](https://wiki.secondlife.com/wiki/dataserver) will return a failure along with the error [XP_ERROR_STORAGE_EXCEPTION](https://wiki.secondlife.com/wiki/XP_ERROR_STORAGE_EXCEPTION).
+If the key does not exist the [[dataserver]] will return a failure along with the error [[XP_ERROR_STORAGE_EXCEPTION]].
 
 ## Caveats
-   * This function requires an [[Experience|Experience-Tools]].
+* This function requires an [[Experience|Experience-Tools]].
 
 ## Examples
 ### Example 1

@@ -29,6 +29,6 @@ default
 ## See Also
 ### Functions
 * [[llRequestSimulatorData]]
-   * [[llGetSimulatorHostname]]
-   * [[llGetParcelDetails]]
-   * [[llEscapeURL]]
+* [[llGetSimulatorHostname]]
+* [[llGetParcelDetails]]
+* [[llEscapeURL]]

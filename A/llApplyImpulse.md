@@ -1,8 +1,8 @@
 # [Function](functions): llApplyImpulse( [[vector]] momentum, [[integer]] is_local );
 Applies a linear impulse (momentum) to a physical object. If local is TRUE, the impulse is applied in local coordinates; otherwise, it is applied in global region coordinates.
 
-   * [[vector]] **momentum** – Linear impulse vector to apply.
-   * [[integer]] **is_local** – Boolean. If TRUE, momentum is treated as a local directional vector; if FALSE, it is treated as a global region vector.
+* [[vector]] **momentum** – Linear impulse vector to apply.
+* [[integer]] **is_local** – Boolean. If TRUE, momentum is treated as a local directional vector; if FALSE, it is treated as a global region vector.
 
 Instantaneous impulse. [[llSetForce]] has continuous push. "Instantaneous" seems to mean a one second impulse.
 
@@ -179,7 +179,7 @@ default
 ## See Also
 ### Functions
 * [[llApplyRotationalImpulse]]
-   * [[llSetForce]] – Set continuous force
-   * [[llSetVelocity]] – Set instantaneous velocity. Spiritual successor to [[llApplyImpulse]]
-   * [[llGetMass]] – Get the mass of an object (in Lindograms)
-   * [[llGetMassMKS]] – Get the mass of an object (in Kilograms)
+* [[llSetForce]] – Set continuous force
+* [[llSetVelocity]] – Set instantaneous velocity. Spiritual successor to [[llApplyImpulse]]
+* [[llGetMass]] – Get the mass of an object (in Lindograms)
+* [[llGetMassMKS]] – Get the mass of an object (in Kilograms)

@@ -1,8 +1,8 @@
 # [Function](functions): [[integer]] llSetEnvironment( [[vector]] position, [[list]] params );
 Overrides the environmental settings at position for a parcel (or region if position is \<-1.0, -1.0, z>) using the parameters in params. Passing an empty params list removes previous overrides.
 
-   * [[vector]] **position** – Position vector in region coordinates to specify the target parcel, or \<-1.0, -1.0, z> for the entire region (where z specifies the sky track, or -1 for all tracks).
-   * [[list]] **params** – A list of environmental attributes and values to apply (or empty to clear).
+* [[vector]] **position** – Position vector in region coordinates to specify the target parcel, or \<-1.0, -1.0, z> for the entire region (where z specifies the sky track, or -1 for all tracks).
+* [[list]] **params** – A list of environmental attributes and values to apply (or empty to clear).
 
 | Value | Constant | Description |
 | :--- | :--- | :--- |
@@ -22,6 +22,6 @@ Overrides the environmental settings at position for a parcel (or region if posi
 ## See Also
 ### Functions
 * [[llGetEnvironment]]
-   * [[llSetAgentEnvironment]]
-   * [[llReplaceAgentEnvironment]]
-   * [[llReplaceEnvironment]]
+* [[llSetAgentEnvironment]]
+* [[llReplaceAgentEnvironment]]
+* [[llReplaceEnvironment]]

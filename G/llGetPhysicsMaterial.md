@@ -23,4 +23,4 @@ default
 ### Functions
 * [[llSetPhysicsMaterial]]
 ### Constants
-* [PRIM_MATERIAL](https://wiki.secondlife.com/wiki/PRIM_MATERIAL)
+* [[PRIM_MATERIAL]]

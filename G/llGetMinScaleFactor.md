@@ -19,5 +19,5 @@ default
 ## See Also
 ### Functions
 * [[llScaleByFactor]]
-   * [[llGetMaxScaleFactor]]
-   * [[llGetMinScaleFactor]]
+* [[llGetMaxScaleFactor]]
+* [[llGetMinScaleFactor]]

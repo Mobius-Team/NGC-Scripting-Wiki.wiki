@@ -2,17 +2,17 @@
 ![Deprecated](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Deprecated.png)
 Deprecated. Generates fire-like particles. Use [[llParticleSystem]] instead.
 
-   * [[integer]] **particles**
-   * [[float]] **scale**
-   * [[float]] **vel**
-   * [[float]] **lifetime**
-   * [[float]] **arc**
-   * [[string]] **texture** – Name of a texture in the prim's inventory, or a UUID.
-   * [[vector]] **offset** – Offset relative to the prim's position (expressed in local coordinates; completely ignored by the system).
+* [[integer]] **particles**
+* [[float]] **scale**
+* [[float]] **vel**
+* [[float]] **lifetime**
+* [[float]] **arc**
+* [[string]] **texture** – Name of a texture in the prim's inventory, or a UUID.
+* [[vector]] **offset** – Offset relative to the prim's position (expressed in local coordinates; completely ignored by the system).
 
 ## Caveats
-   * This function causes the script to sleep for 0.1 seconds.
-   * This function is deprecated; use [[llParticleSystem]] instead.
+* This function causes the script to sleep for 0.1 seconds.
+* This function is deprecated; use [[llParticleSystem]] instead.
 
 ## Notes
 Beginning in 1.14, the simulator will be using llParticleSystem to emulate legacy llMakeFire particles.

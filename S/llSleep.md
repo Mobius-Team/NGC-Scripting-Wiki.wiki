@@ -1,7 +1,7 @@
 # [Function](functions): llSleep( [[float]] sec );
 Puts the script to sleep for sec seconds (at least until the next server-frame, ~0.02222 seconds). The script is inactive during this time. If sec is 0.0 or less, the script does not sleep.
 
-   * [[float]] **sec** – Duration in seconds to put the script to sleep.
+* [[float]] **sec** – Duration in seconds to put the script to sleep.
 
 ## Examples
 ### Example 1
@@ -45,4 +45,4 @@ default
 ### Functions
 * [[llSetTimerEvent]]
 ### Events
-* [timer](https://wiki.secondlife.com/wiki/timer)
+* [[timer]]

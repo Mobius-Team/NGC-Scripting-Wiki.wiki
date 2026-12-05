@@ -22,4 +22,4 @@ default
 ## See Also
 ### Functions
 * [[llGetSunDirection]]
-   * [[llGetRegionTimeOfDay]]
+* [[llGetRegionTimeOfDay]]

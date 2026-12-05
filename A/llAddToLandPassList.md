@@ -1,11 +1,11 @@
 # [Function](functions): llAddToLandPassList( [[key]] avatar, [[float]] hours );
 Adds the avatar to the land pass list for the specified number of hours (or indefinitely if hours is 0).
 
-   * [[key]] **avatar** – UUID of the avatar to add to the pass list.
-   * [[float]] **hours** – Duration, in hours, to allow the avatar for (range [0.0, 144.0], 0 for indefinite).
+* [[key]] **avatar** – UUID of the avatar to add to the pass list.
+* [[float]] **hours** – Duration, in hours, to allow the avatar for (range [0.0, 144.0], 0 for indefinite).
 
 ## Caveats
-   * This function causes the script to sleep for 0.1 seconds.
+* This function causes the script to sleep for 0.1 seconds.
 * The maximum usable value for **hours** is 144.  Any value greater than 144 will be silently reduced to 144.
 
 ## Examples
@@ -104,7 +104,7 @@ default
 ## See Also
 ### Functions
 * [[llAddToLandBanList]]
-   * [[llRemoveFromLandBanList]]
-   * [[llRemoveFromLandPassList]]
-   * [[llResetLandBanList]]
-   * [[llResetLandPassList]]
+* [[llRemoveFromLandBanList]]
+* [[llRemoveFromLandPassList]]
+* [[llResetLandBanList]]
+* [[llResetLandPassList]]

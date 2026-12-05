@@ -1,9 +1,9 @@
 # [Function](functions): llLoadURL( [[key]] avatar, [[string]] message, [[string]] url );
 Shows a dialog box displaying message to the avatar avatar offering to open the specified url. Clicking yes launches the URL in their default web browser.
 
-   * [[key]] **avatar** – UUID of the avatar in the same region.
-   * [[string]] **message** – Text message to display in the dialog box.
-   * [[string]] **url** – Web URL to open.
+* [[key]] **avatar** – UUID of the avatar in the same region.
+* [[string]] **message** – Text message to display in the dialog box.
+* [[string]] **url** – Web URL to open.
 
 The **url** is truncated to 255 characters and **message** is truncated to 254 characters.
 
@@ -12,7 +12,7 @@ The protocol for the **url** must be specified, currently only "https://" and "h
 The URL should be  compliant with proper escapes.
 
 ## Caveats
-   * This function causes the script to sleep for 0.1 seconds.
+* This function causes the script to sleep for 0.1 seconds.
 * This function should not be called from group deeded objects, it will silently fail.
 * This function silently fails for an avatar that has muted itself.
 

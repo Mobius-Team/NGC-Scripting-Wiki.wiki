@@ -1,7 +1,7 @@
 # [Function](functions): [[vector]] llDetectedTouchPos( [[integer]] index );
 Returns the vector position where the object was touched (specified by index) in region coordinates, or in screen-space coordinates if the object is attached as a HUD.
 
-   * [[integer]] **index** – Index of the detection information.
+* [[integer]] **index** – Index of the detection information.
 
 For the touch category of events only. The prim that was touched may not be the prim receiving the event, use [[llDetectedLinkNumber]] to check for this; likewise you can use [[llDetectedTouchFace]] to determine which face was touched.
 
@@ -50,12 +50,12 @@ vector GetRealTouchPos(vector pos)
 ## See Also
 ### Functions
 * [[llDetectedLinkNumber]]
-   * [[llDetectedTouchFace]]
-   * [[llDetectedTouchST]]
-   * [[llDetectedTouchUV]]
-   * [[llDetectedTouchNormal]]
-   * [[llDetectedTouchBinormal]]
+* [[llDetectedTouchFace]]
+* [[llDetectedTouchST]]
+* [[llDetectedTouchUV]]
+* [[llDetectedTouchNormal]]
+* [[llDetectedTouchBinormal]]
 ### Events
-* [touch_start](https://wiki.secondlife.com/wiki/touch_start)
-   * [touch](https://wiki.secondlife.com/wiki/touch)
-   * [touch_end](https://wiki.secondlife.com/wiki/touch_end)
+* [[touch_start]]
+* [[touch]]
+* [[touch_end]]

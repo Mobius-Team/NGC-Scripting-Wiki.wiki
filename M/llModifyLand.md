@@ -1,8 +1,8 @@
 # [Function](functions): llModifyLand( [[integer]] action, [[integer]] brush );
 Modifies the terrain using the specified land action and brush size (0, 1, or 2, corresponding to 2m x 2m, 4m x 4m, or 8m x 8m).
 
-   * [[integer]] **action** – LAND_* action flag to perform (e.g., LAND_LEVEL, LAND_RAISE, LAND_LOWER, LAND_SMOOTH, LAND_NOISE, or LAND_REVERT).
-   * [[integer]] **brush** – Brush size (0, 1, or 2, representing 2m x 2m, 4m x 4m, or 8m x 8m).
+* [[integer]] **action** – LAND_* action flag to perform (e.g., LAND_LEVEL, LAND_RAISE, LAND_LOWER, LAND_SMOOTH, LAND_NOISE, or LAND_REVERT).
+* [[integer]] **brush** – Brush size (0, 1, or 2, representing 2m x 2m, 4m x 4m, or 8m x 8m).
 
 The position of the prim is used to determine the input for various flags.
 

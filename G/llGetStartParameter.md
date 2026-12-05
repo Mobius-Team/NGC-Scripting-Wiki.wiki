@@ -2,7 +2,7 @@
 Returns an integer representing the start/rez parameter passed to the object on creation (returns 0 if rezzed by an agent).
 
 * If the script was loaded with [[llRemoteLoadScriptPin]] then that start parameter is returned.
-* If the containing object was rezzed by [[llRezObjectWithParams]] or [[llRezObject]] or [[llRezAtRoot]] then the return is the [on_rez](https://wiki.secondlife.com/wiki/on_rez) parameter.
+* If the containing object was rezzed by [[llRezObjectWithParams]] or [[llRezObject]] or [[llRezAtRoot]] then the return is the [[on_rez]] parameter.
 * If the containing object was manually rezzed, by dragging from inventory, the start parameter is 0.
 
 ## Caveats
@@ -36,8 +36,8 @@ default
 ## See Also
 ### Functions
 * [[llGetStartString]] – Modern alternative that allows passing even more data.
-   * [[llRemoteLoadScriptPin]] – Used to load a script into a remote prim
-   * [[llRezObject]] – Used to rez an object at the center of mass
-   * [[llRezAtRoot]] – Used to rez an object at the root
+* [[llRemoteLoadScriptPin]] – Used to load a script into a remote prim
+* [[llRezObject]] – Used to rez an object at the center of mass
+* [[llRezAtRoot]] – Used to rez an object at the root
 ### Events
-* [on_rez](https://wiki.secondlife.com/wiki/on_rez)
+* [[on_rez]]

@@ -4,7 +4,7 @@ Returns a rotation representing the prim's orientation relative to the region's 
 ## Caveats
 * [[llGetRot]] incorrectly reports the avatars rotation when called from the root of an attached object, use [[llGetLocalRot]] for root prims, instead
    * [[llGetRot]] will return an accurate facing for Avatars seated or in mouselook, but only a rough direction otherwise when called from an attached prim.
-   * When called in an attachment's child prim, the reported rotation will only be visually correct if the object's root is attached to [ATTACH_AVATAR_CENTER](https://wiki.secondlife.com/wiki/ATTACH_AVATAR_CENTER), at [ZERO_ROTATION](https://wiki.secondlife.com/wiki/ZERO_ROTATION). Moving the attachment's root or changing the attachment point will not affect the reported rotation. Avatar animation is invisible to the simulator, so it also does not affect the reported rotation. Also see [Single or Root Prims vs Linked Prims vs Attachments](https://wiki.secondlife.com/wiki/Rotation#Single_or_Root_Prims_vs_Linked_Prims_vs_Attachments).
+   * When called in an attachment's child prim, the reported rotation will only be visually correct if the object's root is attached to [[ATTACH_AVATAR_CENTER]], at [[ZERO_ROTATION]]. Moving the attachment's root or changing the attachment point will not affect the reported rotation. Avatar animation is invisible to the simulator, so it also does not affect the reported rotation. Also see [Single or Root Prims vs Linked Prims vs Attachments](https://wiki.secondlife.com/wiki/Rotation#Single_or_Root_Prims_vs_Linked_Prims_vs_Attachments).
 
 ## Examples
 ### Example 1
@@ -31,10 +31,10 @@ default{
 ## See Also
 ### Functions
 * [[llGetLocalRot]]
-   * [[llGetRootRotation]]
-   * [[llGetPrimitiveParams]]
-   * [[llSetRot]]
-   * [[llSetLocalRot]]
-   * [[llSetPrimitiveParams]]
-   * [[llSetLinkPrimitiveParams]]
-   * [[llSetLinkPrimitiveParamsFast]]
+* [[llGetRootRotation]]
+* [[llGetPrimitiveParams]]
+* [[llSetRot]]
+* [[llSetLocalRot]]
+* [[llSetPrimitiveParams]]
+* [[llSetLinkPrimitiveParams]]
+* [[llSetLinkPrimitiveParamsFast]]

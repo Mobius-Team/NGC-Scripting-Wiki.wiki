@@ -1,8 +1,8 @@
 # [Function](functions): [[list]] llGetAgentList( [[integer]] scope, [[list]] options );
 Requests a list of avatar UUID keys for agents currently in the region, limited by scope. Returns a list of keys or a list containing an error message string.
 
-   * [[integer]] **scope** – Scope flag (AGENT_LIST_PARCEL, AGENT_LIST_PARCEL_OWNER, or AGENT_LIST_REGION) to filter the returned agents.
-   * [[list]] **options** – A list of options to apply (currently unused).
+* [[integer]] **scope** – Scope flag (AGENT_LIST_PARCEL, AGENT_LIST_PARCEL_OWNER, or AGENT_LIST_REGION) to filter the returned agents.
+* [[list]] **options** – A list of options to apply (currently unused).
 
 ## Caveats
 * There is no guaranteed understandable order or randomness to the list returned.
@@ -11,7 +11,7 @@ Requests a list of avatar UUID keys for agents currently in the region, limited 
 
 ## Examples
 ### Example 1
-To check if an avatar is in the same sim, please check whether [[llGetAgentSize]] does NOT return [ZERO_VECTOR](https://wiki.secondlife.com/wiki/ZERO_VECTOR). It's much faster and easier than calling [[llGetAgentList]] and running through the list to compare a given key with each list item.
+To check if an avatar is in the same sim, please check whether [[llGetAgentSize]] does NOT return [[ZERO_VECTOR]]. It's much faster and easier than calling [[llGetAgentList]] and running through the list to compare a given key with each list item.
 As of now, this function does not have a delimiter for its option list. This means, the function MIGHT return up to a hundred avatar keys. You'll need a lot of free memory to be able to store those keys, be warned of possible [STACK_HEAP_COLLISION_ERROR](https://wiki.secondlife.com/wiki/STACK_HEAP_COLLISION_ERROR)s.
 
 ```LSL

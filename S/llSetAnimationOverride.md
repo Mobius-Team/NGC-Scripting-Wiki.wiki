@@ -1,13 +1,13 @@
 # [Function](functions): llSetAnimationOverride( [[string]] anim_state, [[string]] anim );
 Overrides the default animation for anim_state with anim (which must be in the object's inventory or a built-in animation). Requires the PERMISSION_OVERRIDE_ANIMATIONS permission.
 
-   * [[string]] **anim_state** – Animation state to override.
-   * [[string]] **anim** – Name of an animation in the prim's inventory, or a built-in animation name.
+* [[string]] **anim_state** – Animation state to override.
+* [[string]] **anim** – Name of an animation in the prim's inventory, or a built-in animation name.
 
 Note: Animation overrides survive everything, except relog.
 
 ## Caveats
-   * Requires the `PERMISSION_OVERRIDE_ANIMATIONS` permission.
+* Requires the `PERMISSION_OVERRIDE_ANIMATIONS` permission.
 * Animation overrides survive script reset, script removal, attachment removal, crossing into another region and teleporting, but not relog.
 * State "Sit on Ground" will play the default animation in addition to any override set. This is required for correct viewer behavior.
 * Some states are transitional and have undefined behavior if set to continuously looping animations. These states are "PreJumping", "Landing", "Soft Landing" and "Standing Up".
@@ -50,6 +50,6 @@ default
 ## See Also
 ### Functions
 * [[llGetAnimationOverride]]
-   * [[llResetAnimationOverride]]
+* [[llResetAnimationOverride]]
 ### Articles
 * [Internal_Animations](https://wiki.secondlife.com/wiki/Internal_Animations) – lists internal Animations always available

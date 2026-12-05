@@ -1,11 +1,11 @@
 # [Function](functions): [[integer]] llGetInventoryPermMask( [[string]] item, [[integer]] group );
 Returns the specified item's permission flags for the specified group.
 
-   * [[string]] **item** – Name of the item in the prim's inventory.
-   * [[integer]] **group** – MASK_* group (e.g., MASK_BASE, MASK_OWNER, MASK_GROUP, MASK_EVERYONE, or MASK_NEXT) to get.
+* [[string]] **item** – Name of the item in the prim's inventory.
+* [[integer]] **group** – MASK_* group (e.g., MASK_BASE, MASK_OWNER, MASK_GROUP, MASK_EVERYONE, or MASK_NEXT) to get.
 
 ## Caveats
-* Note that including the [MASK_COMBINED](https://wiki.secondlife.com/wiki/MASK_COMBINED) bit does not impact the output of this function, as the combined permissions are the only accessible permissions for inventory items.
+* Note that including the [[MASK_COMBINED]] bit does not impact the output of this function, as the combined permissions are the only accessible permissions for inventory items.
 
 ## Examples
 ### Example 1
@@ -126,18 +126,18 @@ default
 ```
 
 ## Notes
-* In effect, the perms for articles published on this Wiki are [PERM_COPY](https://wiki.secondlife.com/wiki/PERM_COPY) and [PERM_TRANSFER](https://wiki.secondlife.com/wiki/PERM_TRANSFER) until you log in, then [PERM_MODIFY](https://wiki.secondlife.com/wiki/PERM_MODIFY), [PERM_MOVE](https://wiki.secondlife.com/wiki/PERM_MOVE), [PERM_COPY](https://wiki.secondlife.com/wiki/PERM_COPY) and [PERM_TRANSFER](https://wiki.secondlife.com/wiki/PERM_TRANSFER).
-* The default perms of a newly created script are: Base = [PERM_ALL](https://wiki.secondlife.com/wiki/PERM_ALL), Owner = [PERM_ALL](https://wiki.secondlife.com/wiki/PERM_ALL), Next = [PERM_MOVE](https://wiki.secondlife.com/wiki/PERM_MOVE) or [PERM_TRANSFER](https://wiki.secondlife.com/wiki/PERM_TRANSFER), Group = 0 (none), Everyone = 0 (none). These perms are the same, no matter if the script is created in user inventory or in an object.
+* In effect, the perms for articles published on this Wiki are [[PERM_COPY]] and [[PERM_TRANSFER]] until you log in, then [[PERM_MODIFY]], [[PERM_MOVE]], [[PERM_COPY]] and [[PERM_TRANSFER]].
+* The default perms of a newly created script are: Base = [[PERM_ALL]], Owner = [[PERM_ALL]], Next = [[PERM_MOVE]] or [[PERM_TRANSFER]], Group = 0 (none), Everyone = 0 (none). These perms are the same, no matter if the script is created in user inventory or in an object.
    * However, an option in the *[Preferences](https://wiki.secondlife.com/wiki/Preferences_window) > Advanced* menu allows to set the **Default Creation Permissions** of all items that can be created or uploaded in-world.
 
 ## See Also
 ### Functions
 * [[llGetObjectPermMask]]
-   * [[llGetInventoryAcquireTime]] – Returns the time the item was added to the prim's inventory
-   * [[llGetInventoryName]] – Returns the inventory item's name
-   * [[llGetInventoryType]] – Tests to see if an inventory item exists and returns its type
-   * [[llGetInventoryNumber]] – Returns the number of items of a specific type in inventory
-   * [[llGetInventoryKey]] – Returns the inventory item's [UUID](https://wiki.secondlife.com/wiki/UUID) (if full perm)
-   * [[llGetInventoryCreator]] – Returns the inventory item's creator
+* [[llGetInventoryAcquireTime]] – Returns the time the item was added to the prim's inventory
+* [[llGetInventoryName]] – Returns the inventory item's name
+* [[llGetInventoryType]] – Tests to see if an inventory item exists and returns its type
+* [[llGetInventoryNumber]] – Returns the number of items of a specific type in inventory
+* [[llGetInventoryKey]] – Returns the inventory item's [UUID](https://wiki.secondlife.com/wiki/UUID) (if full perm)
+* [[llGetInventoryCreator]] – Returns the inventory item's creator
 ### Articles
 * [hex](https://wiki.secondlife.com/wiki/hex)

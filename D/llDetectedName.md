@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llDetectedName( [[integer]] item );
 Returns a string representing the name of the detected object or avatar specified by item. Returns an empty string if item is not a valid index.
 
-   * [[integer]] **item** – Index of the detection information.
+* [[integer]] **item** – Index of the detection information.
 
 Returns  if **item** is not valid.
 

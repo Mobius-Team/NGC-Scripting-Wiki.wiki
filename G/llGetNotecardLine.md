@@ -1,16 +1,16 @@
 # [Function](functions): [[key]] llGetNotecardLine( [[string]] name, [[integer]] line );
 Asynchronously requests the text of line in the notecard name. Returns a key query handle for the dataserver event, which receives EOF if line is past the end of the notecard.
 
-   * [[string]] **name** – Name of the notecard in the prim's inventory, or a UUID.
-   * [[integer]] **line** – Index of the line to read.
+* [[string]] **name** – Name of the notecard in the prim's inventory, or a UUID.
+* [[integer]] **line** – Index of the line to read.
 
-If **line** is past the end of the notecard [EOF](https://wiki.secondlife.com/wiki/EOF) is returned by the [dataserver](https://wiki.secondlife.com/wiki/dataserver).
+If **line** is past the end of the notecard [[EOF]] is returned by the [[dataserver]].
 
 ## Caveats
-   * This function causes the script to sleep for 0.1 seconds.
-* If notecard contains embedded inventory items (such as textures and landmarks), [EOF](https://wiki.secondlife.com/wiki/EOF) will be returned, regardless of the line requested.
-* If the requested line is longer than 1024 bytes (*not* characters), [dataserver](https://wiki.secondlife.com/wiki/dataserver) will only return the first 1024 *bytes* of the line.
-   * To check that the returned line has not been truncated, use the example snippet on [[llStringToBase64]] to check the number of bytes returned in the [dataserver](https://wiki.secondlife.com/wiki/dataserver) event. If the string is exactly 1024 bytes, it *may* have been truncated.
+* This function causes the script to sleep for 0.1 seconds.
+* If notecard contains embedded inventory items (such as textures and landmarks), [[EOF]] will be returned, regardless of the line requested.
+* If the requested line is longer than 1024 bytes (*not* characters), [[dataserver]] will only return the first 1024 *bytes* of the line.
+   * To check that the returned line has not been truncated, use the example snippet on [[llStringToBase64]] to check the number of bytes returned in the [[dataserver]] event. If the string is exactly 1024 bytes, it *may* have been truncated.
       * Do not use [[llStringLength]] for this, because strings in LSL support multi-byte characters (UTF-8 for LSL-2, UTF-16 for Mono).
    * The maximum bytes returned by this function was increased from 255 bytes to 1024 bytes with server version [2021-10-25.565008](https://releasenotes.secondlife.com/simulator/2021-10-25.565008.html).
 
@@ -274,6 +274,6 @@ default
 ## See Also
 ### Functions
 * [[llGetNumberOfNotecardLines]]
-   * [[llGetNotecardLineSync]]
+* [[llGetNotecardLineSync]]
 ### Events
-* [dataserver](https://wiki.secondlife.com/wiki/dataserver)
+* [[dataserver]]

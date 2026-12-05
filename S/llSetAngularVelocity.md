@@ -1,8 +1,8 @@
 # [Function](functions): llSetAngularVelocity( [[vector]] initial_omega, [[integer]] is_local );
 Sets the angular velocity of a physical object to initial_omega (mass-independent). If local is TRUE, applied in local coordinates; if FALSE, applied in global coordinates. Has no effect on non-physical objects.
 
-   * [[vector]] **initial_omega** – Angular velocity vector to apply (in radians per second).
-   * [[integer]] **is_local** – Boolean. If TRUE, initial_omega is treated as a local vector; if FALSE, as a global region vector.
+* [[vector]] **initial_omega** – Angular velocity vector to apply (in radians per second).
+* [[integer]] **is_local** – Boolean. If TRUE, initial_omega is treated as a local vector; if FALSE, as a global region vector.
 
 ## Examples
 Instances :
@@ -18,4 +18,4 @@ one regular cube with mass M , and gravity 0 ( to disable the gravity) ; the obj
 ## See Also
 ### Functions
 * [[llApplyRotationalImpulse]]
-   * [[llSetVelocity]]
+* [[llSetVelocity]]

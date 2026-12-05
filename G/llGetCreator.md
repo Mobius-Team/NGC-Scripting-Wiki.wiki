@@ -20,4 +20,4 @@ default
 ## See Also
 ### Functions
 * [[llGetInventoryCreator]]
-   * [[llGetOwner]]
+* [[llGetOwner]]

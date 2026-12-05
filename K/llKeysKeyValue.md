@@ -2,15 +2,15 @@
 ![Exp](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Exp.png)
 Starts an asynchronous transaction to retrieve count keys from the experience data store starting at the zero-based index first. Returns a key query handle for the dataserver event. Fails with XP_ERROR_KEY_NOT_FOUND if out of bounds.
 
-   * [[integer]] **first** – Zero-based start index of the keys to retrieve.
-   * [[integer]] **count** – Number of keys to retrieve.
+* [[integer]] **first** – Zero-based start index of the keys to retrieve.
+* [[integer]] **count** – Number of keys to retrieve.
 
 This function will attempt to retrieve the number of keys requested but may return less if there are not enough to fulfill the full amount requested or if the list is too large. The length of the returned list is limited to 4097 characters (the success flag "1" and 4096 characters).  The order keys are returned is not guaranteed but is stable between subsequent calls as long as no keys are added or removed.
 
-The error [XP_ERROR_KEY_NOT_FOUND](https://wiki.secondlife.com/wiki/XP_ERROR_KEY_NOT_FOUND) is returned if there index given is greater than or equal to the number of keys.
+The error [[XP_ERROR_KEY_NOT_FOUND]] is returned if there index given is greater than or equal to the number of keys.
 
 ## Caveats
-   * This function requires an [[Experience|Experience-Tools]].
+* This function requires an [[Experience|Experience-Tools]].
 * It is recommended that keys do not contain commas due to this function returning keys in CSV format.
 
 ## Examples

@@ -1,10 +1,10 @@
 # [Function](functions): llRemoveFromLandPassList( [[key]] avatar );
 Removes the specified avatar from the land parcel's pass/access list.
 
-   * [[key]] **avatar** – UUID of the avatar to remove.
+* [[key]] **avatar** – UUID of the avatar to remove.
 
 ## Caveats
-   * This function causes the script to sleep for 0.1 seconds.
+* This function causes the script to sleep for 0.1 seconds.
 
 ## Examples
 ### Example 1
@@ -102,7 +102,7 @@ default
 ## See Also
 ### Functions
 * [[llAddToLandBanList]]
-   * [[llAddToLandPassList]]
-   * [[llRemoveFromLandBanList]]
-   * [[llResetLandBanList]]
-   * [[llResetLandPassList]]
+* [[llAddToLandPassList]]
+* [[llRemoveFromLandBanList]]
+* [[llResetLandBanList]]
+* [[llResetLandPassList]]

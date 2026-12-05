@@ -1,8 +1,8 @@
 # [Function](functions): [[integer]] llClearLinkMedia( [[integer]] link, [[integer]] face );
 Deletes the media and clears all parameters from the given face on the linked prim. Returns an integer STATUS_* flag detailing the success or failure of the operation.
 
-   * [[integer]] **link** – The link number (0: unlinked, 1: root prim, >1: child prims) or a LINK_* flag representing the target prim.
-   * [[integer]] **face** – Face number to clear.
+* [[integer]] **link** – The link number (0: unlinked, 1: root prim, >1: child prims) or a LINK_* flag representing the target prim.
+* [[integer]] **face** – Face number to clear.
 
 ## Examples
 ### Example 1
@@ -83,5 +83,5 @@ default
 ## See Also
 ### Functions
 * [[llClearPrimMedia]]
-   * [[llSetLinkMedia]]
-   * [[llGetLinkMedia]]
+* [[llSetLinkMedia]]
+* [[llGetLinkMedia]]

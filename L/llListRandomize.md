@@ -1,14 +1,14 @@
 # [Function](functions): [[list]] llListRandomize( [[list]] src, [[integer]] stride );
 Returns a randomized copy of the list src by blocks of size stride. If the list length is not perfectly divisible by stride, no randomization occurs.
 
-   * [[list]] **src** – Source list to randomize.
-   * [[integer]] **stride** – Size of each randomized block (defaults to 1 if less than 1).
+* [[list]] **src** – Source list to randomize.
+* [[integer]] **stride** – Size of each randomized block (defaults to 1 if less than 1).
 
 When you want to randomize the position of every list element, specify a stride of 1. This is perhaps the setting most used.
 
-If the stride is not a factor of the list length, the **src** list is returned. In other words, `llGetListLength(**src**) % stride` must be 0.
+If the stride is not a factor of the list length, the **src** list is returned. In other words, `llGetListLength(src) % stride` must be 0.
 
-Conceptually, the algorithm selects `llGetListLength(**src**) / stride` buckets, and then for each bucket swaps in the contents with another bucket.
+Conceptually, the algorithm selects `llGetListLength(src) / stride` buckets, and then for each bucket swaps in the contents with another bucket.
 
 ## Examples
 ### Example 1
@@ -52,4 +52,4 @@ Bear in mind that the source list will remain unchanged. Instead, a new list wil
 ## See Also
 ### Functions
 * [[llListSort]]
-   * [[llFrand]]
+* [[llFrand]]

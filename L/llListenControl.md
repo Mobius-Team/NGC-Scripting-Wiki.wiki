@@ -1,8 +1,8 @@
 # [Function](functions): llListenControl( [[integer]] handle, [[integer]] active );
 Enables or disables the listener specified by the integer handle. If active is TRUE, the listener is activated; if FALSE, it is deactivated.
 
-   * [[integer]] **handle** – Integer listener handle returned by [[llListen]].
-   * [[integer]] **active** – Boolean. If TRUE, activates the listener; if FALSE, deactivates it.
+* [[integer]] **handle** – Integer listener handle returned by [[llListen]].
+* [[integer]] **active** – Boolean. If TRUE, activates the listener; if FALSE, deactivates it.
 
 ## Caveats
 * On [state](https://wiki.secondlife.com/wiki/state) change or [[script reset|llResetScript]] all listens are removed automaticaly.
@@ -50,6 +50,6 @@ default
 ## See Also
 ### Functions
 * [[llListen]]
-   * [[llListenRemove]]
+* [[llListenRemove]]
 ### Events
-* [listen](https://wiki.secondlife.com/wiki/listen)
+* [[listen]]

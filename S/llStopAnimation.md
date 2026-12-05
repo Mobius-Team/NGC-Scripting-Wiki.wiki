@@ -1,10 +1,10 @@
 # [Function](functions): llStopAnimation( [[string]] anim );
 Stops the specified animation anim (inventory, built-in, or UUID) on the avatar who granted the script the PERMISSION_TRIGGER_ANIMATION permission (automatically granted for attached or sat-on objects).
 
-   * [[string]] **anim** – Name of the animation in the prim's inventory, the UUID of the animation, or the built-in animation name.
+* [[string]] **anim** – Name of the animation in the prim's inventory, the UUID of the animation, or the built-in animation name.
 
 ## Caveats
-   * Requires the `PERMISSION_TRIGGER_ANIMATION` permission.
+* Requires the `PERMISSION_TRIGGER_ANIMATION` permission.
 * If the animation to be stopped is the only playing animation (as found via [[llGetAnimationList]]), it will continue to play to its end (if looped it will continue indefinitely)
    * if you must stop a looped animation, playing a single frame non-looped one immediately after stopping it, at low priority, will clear the list.
 
@@ -42,4 +42,4 @@ llStopAnimation(llGetAnimationOverride("Sitting"))
 ## See Also
 ### Functions
 * [[llGetAnimationList]] – Gets a list of playing animations
-   * [[llStartAnimation]] – Starts playing an animation
+* [[llStartAnimation]] – Starts playing an animation

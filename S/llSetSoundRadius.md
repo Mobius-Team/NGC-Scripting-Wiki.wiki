@@ -1,7 +1,7 @@
 # [Function](functions): llSetSoundRadius( [[float]] radius );
 Limits the audibility radius of attached and triggered scripted sounds to distance radius.
 
-   * [[float]] **radius** – Maximum distance in meters at which the sounds can be heard.
+* [[float]] **radius** – Maximum distance in meters at which the sounds can be heard.
 
 ## Caveats
 * This function is a prim property, thus will survive script resets.

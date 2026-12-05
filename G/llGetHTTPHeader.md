@@ -1,8 +1,8 @@
 # [Function](functions): [[string]] llGetHTTPHeader( [[key]] request_id, [[string]] header );
 Returns a string representing the value of the specified header associated with the HTTP request_id.
 
-   * [[key]] **request_id** – Unique key of the HTTP request.
-   * [[string]] **header** – Lowercase name of the HTTP header to retrieve.
+* [[key]] **request_id** – Unique key of the HTTP request.
+* [[string]] **header** – Lowercase name of the HTTP header to retrieve.
 
 ### Generated Headers
 
@@ -25,11 +25,11 @@ Sample URL: <https://sim3015.aditi.lindenlab.com:12043/cap/a7717681-2c04-e4ac-35
 
 ### [[llHTTPRequest]] Headers
 
-Returns an empty string if the header is not found, if the **request_id** is not a valid key received through the [http_request](https://wiki.secondlife.com/wiki/http_request) event, or if the headers can no longer be accessed. Headers can only be accessed before [[llHTTPResponse]] is called and with-in the first 30 seconds after the [http_request](https://wiki.secondlife.com/wiki/http_request) event is queued.
+Returns an empty string if the header is not found, if the **request_id** is not a valid key received through the [[http_request]] event, or if the headers can no longer be accessed. Headers can only be accessed before [[llHTTPResponse]] is called and with-in the first 30 seconds after the [[http_request]] event is queued.
 
 ## Caveats
 * Header information becomes inaccessible after 30 seconds or if [[llHTTPResponse]] is called.
-* Function returns an empty string in any context outside the [http_request](https://wiki.secondlife.com/wiki/http_request) event. For instance, it cannot be used in the [http_response](https://wiki.secondlife.com/wiki/http_response) event.
+* Function returns an empty string in any context outside the [[http_request]] event. For instance, it cannot be used in the [[http_response]] event.
 * Custom headers are not supported, only the headers listed in the specification are supported.
 * LSL is not a CGI environment
    * "Content-Type" is an example of a normal header name, in a CGI environment the name would be "HTTP_CONTENT_TYPE".
@@ -99,17 +99,17 @@ default
 ```
 
 ## Notes
-* There is no specific function to set HTTP headers. Use [[llHTTPRequest]] with [HTTP_CUSTOM_HEADER](https://wiki.secondlife.com/wiki/HTTP_CUSTOM_HEADER) for requests. There is no way to set headers for responses.
+* There is no specific function to set HTTP headers. Use [[llHTTPRequest]] with [[HTTP_CUSTOM_HEADER]] for requests. There is no way to set headers for responses.
 
 ## See Also
 ### Functions
 * [[llGetFreeURLs]]
-   * [[llRequestURL]]
-   * [[llRequestSecureURL]]
-   * [[llReleaseURL]]
-   * [[llHTTPResponse]]
+* [[llRequestURL]]
+* [[llRequestSecureURL]]
+* [[llReleaseURL]]
+* [[llHTTPResponse]]
 ### Events
-* [http_request](https://wiki.secondlife.com/wiki/http_request)
+* [[http_request]]
 ### Articles
 * [LSL http server](https://wiki.secondlife.com/wiki/LSL_http_server)
-   * [Wikipedia:List of HTTP headers](https://en.wikipedia.org/wiki/List_of_HTTP_headers)
+* [Wikipedia:List of HTTP headers](https://en.wikipedia.org/wiki/List_of_HTTP_headers)

@@ -1,7 +1,7 @@
 # [Function](functions): [[float]] llTan( [[float]] theta );
 Returns the tangent of theta. Theta is in radians.
 
-   * [[float]] **theta** – Angle in radians.
+* [[float]] **theta** – Angle in radians.
 
 ## Caveats
 Because of IEE754 on floats , llTan(PI_BY_TWO) returns -22877332 ( hex: 0xCBAE8A4A) and not infinity
@@ -23,5 +23,5 @@ default
 ## See Also
 ### Functions
 * [[llSin]] [[llAsin]] – sine & inverse Sine
-   * [[llCos]] [[llAcos]] – cosine & inverse cosine
-   * [[llAtan2]] – inverse tangent
+* [[llCos]] [[llAcos]] – cosine & inverse cosine
+* [[llAtan2]] – inverse tangent

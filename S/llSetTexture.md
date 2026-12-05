@@ -1,11 +1,11 @@
 # [Function](functions): llSetTexture( [[string]] texture, [[integer]] face );
 Applies the Blinn-Phong diffuse texture to face of the prim.
 
-   * [[string]] **texture** – Name of a texture in the prim's inventory, or a UUID.
-   * [[integer]] **face** – Face number or ALL_SIDES.
+* [[string]] **texture** – Name of a texture in the prim's inventory, or a UUID.
+* [[integer]] **face** – Face number or ALL_SIDES.
 
 ## Caveats
-   * This function causes the script to sleep for 0.2 seconds.
+* This function causes the script to sleep for 0.2 seconds.
 * [Inspect](https://wiki.secondlife.com/wiki/Inspect) does not show texture information (like [[creator|llGetInventoryCreator]])
 
 ## Examples
@@ -27,8 +27,8 @@ default
 ## See Also
 ### Functions
 * [[llSetLinkTexture]]
-   * [[llGetTexture]]
-   * [[llSetPrimitiveParams]]
-   * [[llSetLinkPrimitiveParams]]
+* [[llGetTexture]]
+* [[llSetPrimitiveParams]]
+* [[llSetLinkPrimitiveParams]]
 ### Articles
 * [Internal Textures](https://wiki.secondlife.com/wiki/Internal_Textures)

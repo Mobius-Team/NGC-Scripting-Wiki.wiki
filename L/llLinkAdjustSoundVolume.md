@@ -1,8 +1,8 @@
 # [Function](functions): llLinkAdjustSoundVolume( [[integer]] link, [[float]] volume );
 Adjusts the volume of the currently playing sound attached to the linked prim link (has no effect on sounds started with [[llTriggerSound]]).
 
-   * [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag of the prim to adjust.
-   * [[float]] **volume** – Volume level to set, between 0.0 (silent) and 1.0 (loud).
+* [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag of the prim to adjust.
+* [[float]] **volume** – Volume level to set, between 0.0 (silent) and 1.0 (loud).
 
 ## Caveats
 Not work [[llTriggerSound]] and [[llCollisionSound]]
@@ -45,19 +45,19 @@ default
 ## See Also
 ### Functions
 * [[llLinkPlaySound]]
-   * [[llLinkSetSoundQueueing]]
-   * [[llLinkSetSoundRadius]]
-   * [[llLinkStopSound]]
-   * [[llLoopSound]]
-   * [[llLoopSoundMaster]]
-   * [[llLoopSoundSlave]]
-   * [[llPlaySound]]
-   * [[llPlaySoundSlave]]
-   * [[llPreloadSound]]
-   * [[llSetSoundQueueing]]
-   * [[llSetSoundRadius]]
-   * [[llSound]]
-   * [[llSoundPreload]]
-   * [[llStopSound]]
-   * [[llTriggerSound]]
-   * [[llTriggerSoundLimited]]
+* [[llLinkSetSoundQueueing]]
+* [[llLinkSetSoundRadius]]
+* [[llLinkStopSound]]
+* [[llLoopSound]]
+* [[llLoopSoundMaster]]
+* [[llLoopSoundSlave]]
+* [[llPlaySound]]
+* [[llPlaySoundSlave]]
+* [[llPreloadSound]]
+* [[llSetSoundQueueing]]
+* [[llSetSoundRadius]]
+* [[llSound]]
+* [[llSoundPreload]]
+* [[llStopSound]]
+* [[llTriggerSound]]
+* [[llTriggerSoundLimited]]

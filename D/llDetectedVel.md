@@ -1,7 +1,7 @@
 # [Function](functions): [[vector]] llDetectedVel( [[integer]] number );
 Returns the vector velocity of the detected object or avatar specified by number, or \<0.0, 0.0, 0.0> if number is not a valid offset index.
 
-   * [[integer]] **number** – Index of the detection information.
+* [[integer]] **number** – Index of the detection information.
 
 Returns <0.0, 0.0, 0.0> if **number** is not valid sensed object or avatar.
 

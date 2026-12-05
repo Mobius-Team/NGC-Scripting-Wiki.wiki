@@ -29,5 +29,5 @@ fSetLocalPos( vector vPosOffset ){
 ## See Also
 ### Functions
 * [[llGetLocalPos]] – Gets the child prims position relative to the root
-   * [[llGetPos]] – Gets the prims global position
-   * [[llSetPos]] – Sets the prims global position
+* [[llGetPos]] – Gets the prims global position
+* [[llSetPos]] – Sets the prims global position

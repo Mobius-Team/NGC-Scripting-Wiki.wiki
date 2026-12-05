@@ -1,7 +1,7 @@
 # [Function](functions): llSetObjectName( [[string]] name );
 Sets the name of the prim containing the script to name.
 
-   * [[string]] **name** – New name string.
+* [[string]] **name** – New name string.
 
 If this function is called from a child prim in a linked set, it will change the name of the child prim and not the root prim.
 
@@ -15,7 +15,7 @@ If this function is called from a child prim in a linked set, it will change the
    * Changes to the name of the root prim (with [[llSetObjectName]] for example) will not be saved to inventory; when the attachment is detached (to inventory, not dropped) this name change is discarded and the name in inventory is used instead.
    * When attachment is dropped (to the ground) and taking it into inventory, the inventory item will have the new name (not the old).
 * Changes to the names of child prims will be saved back to inventory when the object is detached to inventory. They survive detachment.
-* Changes to the object name do not trigger a [changed](https://wiki.secondlife.com/wiki/changed) event.
+* Changes to the object name do not trigger a [[changed]] event.
 
 ## Examples
 **Set this prim's name**
@@ -60,7 +60,7 @@ integer isValidObjectName(string name)
 ## See Also
 ### Functions
 * [[llGetObjectName]] – Get the prims name
-   * [[llGetLinkName]] – Get a linked prims name
-   * [[llGetObjectDesc]] – Get the prims description
-   * [[llSetObjectDesc]] – Set the prims description
-   * [[llGetObjectDetails]] – Get a list of object details
+* [[llGetLinkName]] – Get a linked prims name
+* [[llGetObjectDesc]] – Get the prims description
+* [[llSetObjectDesc]] – Set the prims description
+* [[llGetObjectDetails]] – Get a list of object details

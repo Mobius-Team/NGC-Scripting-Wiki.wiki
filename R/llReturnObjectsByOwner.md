@@ -1,8 +1,8 @@
 # [Function](functions): [[integer]] llReturnObjectsByOwner( [[key]] owner, [[integer]] scope );
 Returns objects owned by owner within the specified scope (parcel, parcel owner, or region). Requires the PERMISSION_RETURN_OBJECTS permission, and the script owner must own the parcel or be an estate manager/region owner.
 
-   * [[key]] **owner** – UUID of the avatar or group whose objects will be returned.
-   * [[integer]] **scope** – OBJECT_RETURN_* scope flag (such as OBJECT_RETURN_PARCEL, OBJECT_RETURN_PARCEL_OWNER, or OBJECT_RETURN_REGION).
+* [[key]] **owner** – UUID of the avatar or group whose objects will be returned.
+* [[integer]] **scope** – OBJECT_RETURN_* scope flag (such as OBJECT_RETURN_PARCEL, OBJECT_RETURN_PARCEL_OWNER, or OBJECT_RETURN_REGION).
 
 ### Throttle
 
@@ -17,7 +17,7 @@ If the return value is negative, it represents an [error](https://wiki.secondlif
    * The script must be owned by the estate owner or an estate manager.
 
 ## Caveats
-   * Requires the `PERMISSION_RETURN_OBJECTS` permission.
+* Requires the `PERMISSION_RETURN_OBJECTS` permission.
 * Parcel owner, estate owner and estate managers can not have their objects returned by this method.
 * Objects which are owned by the group the land is set to will not be returned by this method.
    * Objects owned by other groups will be returned to their previous owner if the object is transferable. If not transferable they are deleted.
@@ -28,5 +28,5 @@ For group-owned land you may want to explicitly code a group owner's key into th
 ## See Also
 ### Functions
 * [[llReturnObjectsByID]]
-   * [[llGetParcelPrimOwners]]
-   * [[llDie]]
+* [[llGetParcelPrimOwners]]
+* [[llDie]]

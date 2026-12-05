@@ -27,4 +27,4 @@ default {
 ## See Also
 ### Functions
 * [[llGetTime]]
-   * [[llGetAndResetTime]]
+* [[llGetAndResetTime]]

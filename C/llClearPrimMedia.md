@@ -1,10 +1,10 @@
 # [Function](functions): [[integer]] llClearPrimMedia( [[integer]] face );
 Deletes the media and clears all parameters from the specified face. Returns an integer STATUS_* flag detailing the success or failure of the operation.
 
-   * [[integer]] **face** – Face number (side) to clear.
+* [[integer]] **face** – Face number (side) to clear.
 
 ## Caveats
-   * This function causes the script to sleep for 1 second.
+* This function causes the script to sleep for 1 second.
 
 ## Examples
 ### Example 1
@@ -58,5 +58,5 @@ default
 ## See Also
 ### Functions
 * [[llClearLinkMedia]]
-   * [[llSetPrimMediaParams]]
-   * [[llGetPrimMediaParams]]
+* [[llSetPrimMediaParams]]
+* [[llGetPrimMediaParams]]

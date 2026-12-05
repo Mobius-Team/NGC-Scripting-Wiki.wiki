@@ -1,8 +1,8 @@
 # [Function](functions): [[list]] llGetClosestNavPoint( [[vector]] point, [[list]] options );
 Returns a list containing the closest vector position on the navigation mesh (navmesh) to the specified point (expressed in region-local space), or an empty list if none is found. Configured using options.
 
-   * [[vector]] **point** – Position vector in region-local coordinates.
-   * [[list]] **options** – A list of GCNP_* flags and parameters to configure the search limits.
+* [[vector]] **point** – Position vector in region-local coordinates.
+* [[list]] **options** – A list of GCNP_* flags and parameters to configure the search limits.
 
 ## Caveats
 * There is no guarantee that a path exists from your current location to the returned point.
@@ -63,4 +63,4 @@ Using the method incurs a one frame script sleep and the call can be extremely e
 * [[llUpdateCharacter]]
 * [[llWanderWithin]]
 ### Events
-* [path_update](https://wiki.secondlife.com/wiki/path_update)
+* [[path_update]]

@@ -1,7 +1,8 @@
 # [Function](functions): llDie();
 Deletes the entire object containing the script (the object does not go to inventory). Use [[llBreakLink]] first to delete only a single prim.
 
-If called in any prim in the link set the result will be the deletion of the entire object.To remove a single prim from an object, use [[llBreakLink]] first.
+If called in any prim in the link set the result will be the deletion of the entire object.
+To remove a single prim from an object, use [[llBreakLink]] first.
 
 ## Caveats
 * The script may not stop executing immediately after this function is called (SVC-7421).
@@ -29,6 +30,6 @@ default
 ## See Also
 ### Functions
 * [[llDetachFromAvatar]]
-   * [[llBreakLink]]
+* [[llBreakLink]]
 ### Articles
 * Attachment

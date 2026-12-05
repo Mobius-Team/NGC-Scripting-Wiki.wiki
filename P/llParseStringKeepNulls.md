@@ -1,9 +1,9 @@
 # [Function](functions): [[list]] llParseStringKeepNulls( [[string]] src, [[list]] separators, [[list]] spacers );
 Breaks the string src into a list of substrings, discarding separators and keeping spacers, while preserving empty null values (unlike [[llParseString2List]]). separators and spacers accept up to 8 string entries each.
 
-   * [[string]] **src** – Source string to parse.
-   * [[list]] **separators** – A list of up to 8 strings representing separators to be discarded.
-   * [[list]] **spacers** – A list of up to 8 strings representing spacers to be preserved in the list.
+* [[string]] **src** – Source string to parse.
+* [[list]] **separators** – A list of up to 8 strings representing separators to be discarded.
+* [[list]] **spacers** – A list of up to 8 strings representing spacers to be preserved in the list.
 
 The behavior is identical to that for [[llParseString2List]], except blank strings found in the list are kept. This is useful when parsing a list that contains values that can be null or empty (and subsequently removing the nulls would upset the distribution of data and the element indexes).
 
@@ -44,6 +44,6 @@ default
 ## See Also
 ### Functions
 * [[llParseString2List]]
-   * [[llDumpList2String]]
-   * [[llCSV2List]]
-   * [[llList2CSV]]
+* [[llDumpList2String]]
+* [[llCSV2List]]
+* [[llList2CSV]]

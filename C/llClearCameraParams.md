@@ -2,7 +2,7 @@
 Resets all camera parameters to default values and turns off scripted camera control. Requires the PERMISSION_CONTROL_CAMERA runtime permission (automatically granted for attached or sat-on objects).
 
 ## Caveats
-   * Requires the `PERMISSION_CONTROL_CAMERA` permission.
+* Requires the `PERMISSION_CONTROL_CAMERA` permission.
 
 ## Examples
 ### Example 1

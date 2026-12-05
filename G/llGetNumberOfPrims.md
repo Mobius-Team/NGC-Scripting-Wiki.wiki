@@ -29,4 +29,4 @@ integer getNumberOfPrims(){
 ## See Also
 ### Functions
 * [[llGetObjectPrimCount]] – Returns the number of prims in any object.
-   * [[llGetLinkNumber]] – Returns the link number of the prim the script is in.
+* [[llGetLinkNumber]] – Returns the link number of the prim the script is in.

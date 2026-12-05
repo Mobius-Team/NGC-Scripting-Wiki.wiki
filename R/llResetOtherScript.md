@@ -1,14 +1,14 @@
 # [Function](functions): llResetOtherScript( [[string]] script );
 Resets the named script name in the prim's inventory.
 
-   * [[string]] **script** – Name of the target script in the prim's inventory.
+* [[string]] **script** – Name of the target script in the prim's inventory.
 
 On script reset...
 * The current event/function is exited without further execution or return.
 * All global variables are set to their defaults
 * The event queue is cleared, and recurring events are stopped.
 * The [default](https://wiki.secondlife.com/wiki/default) state is set as the active state
-   * If it has a [state_entry](https://wiki.secondlife.com/wiki/state_entry) event, then it is queued.
+   * If it has a [[state_entry]] event, then it is queued.
 
 ## Caveats
 * If the script is not running, this call has no effect, even after the script is set running again.
@@ -39,5 +39,5 @@ default
 ## See Also
 ### Functions
 * [[llResetScript]]
-   * [[llGetScriptState]]
-   * [[llSetScriptState]]
+* [[llGetScriptState]]
+* [[llSetScriptState]]

@@ -2,7 +2,7 @@
 Returns a string containing the hostname of the server machine running the script (e.g., 'sim225.agni.lindenlab.com').
 
 ## Caveats
-   * This function causes the script to sleep for 10 seconds.
+* This function causes the script to sleep for 10 seconds.
 
 ## Examples
 ### Example 1
@@ -65,7 +65,7 @@ default
 ## See Also
 ### Functions
 * [[llGetRegionFPS]] – Gets the region FPS
-   * [[llGetRegionTimeDilation]] – Gets the region time dilation
-   * [[llGetEnv]]("simulator_hostname") – Equivalent function without the script delay
+* [[llGetRegionTimeDilation]] – Gets the region time dilation
+* [[llGetEnv]]("simulator_hostname") – Equivalent function without the script delay
 ### Articles
 * [Simulator IP Addresses](https://wiki.secondlife.com/wiki/Simulator_IP_Addresses)

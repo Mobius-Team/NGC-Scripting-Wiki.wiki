@@ -1,11 +1,11 @@
 # [Function](functions): [[key]] llGetLinkKey( [[integer]] link );
 Returns the key (UUID) of the linked prim or avatar specified by link.
 
-   * [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
+* [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
 
 ## Examples
 ### Example 1
-Drag this script on to linked and unlinked prims, with avatars sitting or not, to see how llGetLinkKey relates to [[llGetKey]], [[llGetLinkNumber]], [[llGetNumberOfPrims]], [LINK_ROOT](https://wiki.secondlife.com/wiki/LINK_ROOT), etc.
+Drag this script on to linked and unlinked prims, with avatars sitting or not, to see how llGetLinkKey relates to [[llGetKey]], [[llGetLinkNumber]], [[llGetNumberOfPrims]], [[LINK_ROOT]], etc.
 
 ```LSL
 // Return the name of a link num else the empty string.
@@ -72,4 +72,4 @@ default
 ## See Also
 ### Functions
 * [[llGetKey]]
-   * [[llGetLinkName]]
+* [[llGetLinkName]]

@@ -1,9 +1,9 @@
 # [Function](functions): llAllowInventoryDrop( [[integer]] add );
 If add is TRUE, allows users without object modify permissions to drop inventory items into the prim. If FALSE, restricts inventory dropping to users with modify permissions.
 
-   * [[integer]] **add** – Boolean. If TRUE, allows anyone to drop inventory items into the prim (even without modify rights). If FALSE, restricts inventory dropping to those with modify permissions.
+* [[integer]] **add** – Boolean. If TRUE, allows anyone to drop inventory items into the prim (even without modify rights). If FALSE, restricts inventory dropping to those with modify permissions.
 
-To actually do the dropping, you need to drag an item from your inventory and drop it onto the prim WHILE holding down your  key. If you've got everything right, then just before you release it, you will see the prim framed in red.
+To actually do the dropping, you need to drag an item from your inventory and drop it onto the prim WHILE holding down your `Ctrl` key. If you've got everything right, then just before you release it, you will see the prim framed in red.
 
 Ownership of the dropped inventory item changes to the owner of the prim. Next owner permissions kick in on the item that was dropped in. Non-transfer items cannot be dropped into a prim owned by someone else.
 
@@ -13,7 +13,7 @@ An application might be a public "suggestion box" that you want to let people dr
 * In a link set llAllowInventoryDrop must be executed from a script within the root prim or it fails silently.
 * Scripts are an exception to what is allowed to be dropped in. If a user without modify permissions to a prim attempts to drop a script into it, the inventory addition is rejected and the prim shouts (sic -- shouts, not says) "Not permitted to edit this!" This is for obvious security reasons. If you own the prim and have mod rights to it, you can drop a script in. Friends who have mod rights to your stuff can also drop scripts in.
 * Will not work if, under the Object tab on the prim, "Locked" is ticked.
-* Bear in mind when dropping a texture into a prim to be sure (a) that you see a red box framing the target prim, and (b) not to release the  button until you are sure that the texture is actually inside the box. If you see a white frame instead, or release  too soon, the texture will instead be applied to the prim face that you were on.
+* Bear in mind when dropping a texture into a prim to be sure (a) that you see a red box framing the target prim, and (b) not to release the `Ctrl` button until you are sure that the texture is actually inside the box. If you see a white frame instead, or release `Ctrl` too soon, the texture will instead be applied to the prim face that you were on.
 * There is no way to tell who dropped the item in. If you really need to know, consider making the user touch the prim first to turn the llAllowInventoryDrop on, and then grab the user's information from the touch event, and then set it back to FALSE through a timer.
 * Nor is there any way based on just llAllowInventoryDrop to tell *what* the user dropped in. See [WhoAddedWhat](https://wiki.secondlife.com/wiki/WhoAddedWhat) script to handle that.
 * Ordinary end-users may face challenges when confronted with actually performing the drag and drop. See the section below.
@@ -23,7 +23,7 @@ An application might be a public "suggestion box" that you want to let people dr
 
 ### llAllowInventoryDrop and Everyday Users
 
-* If you want someone to drag and drop notecards into a suggestion box, say, or whatever, you have to both invite them to do so, and explain how to do it (the holding down of the  key being essential to communicate.)
+* If you want someone to drag and drop notecards into a suggestion box, say, or whatever, you have to both invite them to do so, and explain how to do it (the holding down of the `Ctrl` key being essential to communicate.)
 
 * A fair bit of fine motor skill is required to do this. Someone who doesn't have this, either because of failing or unsteady hands, or using a trackpad on a laptop in an awkward seated position, may not be able to perform this operation accurately.
 
@@ -31,7 +31,7 @@ An application might be a public "suggestion box" that you want to let people dr
 
 ## Examples
 ### Example 1
-When llAllowInventoryDrop is set to TRUE, and an item is successfully dropped BY SOMEONE WITHOUT MODIFY PERMISSIONS, the event that occurs is [changed](https://wiki.secondlife.com/wiki/changed) with the [CHANGED_ALLOWED_DROP](https://wiki.secondlife.com/wiki/CHANGED_ALLOWED_DROP) bit set.
+When llAllowInventoryDrop is set to TRUE, and an item is successfully dropped BY SOMEONE WITHOUT MODIFY PERMISSIONS, the event that occurs is [[changed]] with the [[CHANGED_ALLOWED_DROP]] bit set.
 
 ```LSL
 changed(integer change)
@@ -489,4 +489,4 @@ default
 
 ## See Also
 ### Events
-* [changed](https://wiki.secondlife.com/wiki/changed) – [CHANGED_ALLOWED_DROP](https://wiki.secondlife.com/wiki/CHANGED_ALLOWED_DROP)
+* [[changed]] – [[CHANGED_ALLOWED_DROP]]

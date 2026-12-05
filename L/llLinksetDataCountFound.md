@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llLinksetDataCountFound( [[string]] pattern );
 Returns the number of keys in the linkset datastore that match the regular expression pattern.
 
-   * [[string]] **pattern** – Regular expression (regex) matching the keys to count.
+* [[string]] **pattern** – Regular expression (regex) matching the keys to count.
 
 **pattern** is a [Regular expression](https://en.wikipedia.org/wiki/Regular_expression).
 
@@ -22,11 +22,11 @@ The following code can also be used to count UUID keys in LinksetData memory.
 ## See Also
 ### Functions
 * [[llLinksetDataAvailable]]
-   * [[llLinksetDataCountKeys]]
-   * [[llLinksetDataDelete]]
-   * [[llLinksetDataDeleteFound]]
-   * [[llLinksetDataFindKeys]]
-   * [[llLinksetDataListKeys]]
-   * [[llLinksetDataRead]]
-   * [[llLinksetDataReset]]
-   * [[llLinksetDataWrite]]
+* [[llLinksetDataCountKeys]]
+* [[llLinksetDataDelete]]
+* [[llLinksetDataDeleteFound]]
+* [[llLinksetDataFindKeys]]
+* [[llLinksetDataListKeys]]
+* [[llLinksetDataRead]]
+* [[llLinksetDataReset]]
+* [[llLinksetDataWrite]]

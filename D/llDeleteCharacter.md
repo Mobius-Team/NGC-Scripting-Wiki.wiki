@@ -48,4 +48,4 @@ default
 * [[llUpdateCharacter]]
 * [[llWanderWithin]]
 ### Events
-* [path_update](https://wiki.secondlife.com/wiki/path_update)
+* [[path_update]]

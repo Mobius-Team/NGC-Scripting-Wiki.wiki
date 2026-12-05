@@ -1,18 +1,18 @@
 # [Function](functions): [[integer]] llVerifyRSA( [[string]] public_key, [[string]] msg, [[string]] signature, [[string]] algorithm );
 Returns TRUE if the Base64-formatted signature is verified as valid for the message msg when using the digest algorithm and public_key. Returns FALSE otherwise.
 
-   * [[string]] **public_key** – PEM-formatted public key to use for signature verification.
-   * [[string]] **msg** – Message string that was signed.
-   * [[string]] **signature** – Base64-encoded signature to verify.
-   * [[string]] **algorithm** – Cryptographic digest algorithm to use.
+* [[string]] **public_key** – PEM-formatted public key to use for signature verification.
+* [[string]] **msg** – Message string that was signed.
+* [[string]] **signature** – Base64-encoded signature to verify.
+* [[string]] **algorithm** – Cryptographic digest algorithm to use.
 
 This function supports sha1, sha224, sha256, sha384, sha512 for **algorithm**.
 
 Whitespace and newlines are ignored for **public_key**.
 
 ## Caveats
-* Despite its 50-byte cost (100 in Mono), if **private_key** does not include the "-----BEGIN PUBLIC KEY-----" header and "-----END PUBLIC KEY-----" footer, this function will throw a non-fatal error, "llVerifyRSA: failed to import public key", and return [FALSE](https://wiki.secondlife.com/wiki/FALSE).
-* Any invalid **algorithm** will throw a non-fatal error, "llVerifyRSA valid algorithms are: sha1, sha224, sha256, sha384, sha512", and return [FALSE](https://wiki.secondlife.com/wiki/FALSE).
+* Despite its 50-byte cost (100 in Mono), if **private_key** does not include the "-----BEGIN PUBLIC KEY-----" header and "-----END PUBLIC KEY-----" footer, this function will throw a non-fatal error, "llVerifyRSA: failed to import public key", and return [[FALSE]].
+* Any invalid **algorithm** will throw a non-fatal error, "llVerifyRSA valid algorithms are: sha1, sha224, sha256, sha384, sha512", and return [[FALSE]].
 
 ## Examples
 ### Example 1
@@ -101,7 +101,7 @@ cwIDAQAB
 ## See Also
 ### Functions
 * [[llSignRSA]]
-   * [[llHMAC]]
-   * [[llSHA1String]]
-   * [[llSHA256String]]
-   * [[llMD5String]]
+* [[llHMAC]]
+* [[llSHA1String]]
+* [[llSHA256String]]
+* [[llMD5String]]

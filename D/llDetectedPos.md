@@ -1,7 +1,7 @@
 # [Function](functions): [[vector]] llDetectedPos( [[integer]] number );
 Returns the vector position (in region coordinates) of the detected object or avatar specified by number, or \<0.0, 0.0, 0.0> if number is not a valid index.
 
-   * [[integer]] **number** – Index of the detection information.
+* [[integer]] **number** – Index of the detection information.
 
 Returns <0.0, 0.0, 0.0> if number is not valid sensed object.
 

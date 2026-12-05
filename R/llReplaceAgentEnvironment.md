@@ -2,9 +2,9 @@
 ![Exp](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Exp.png)
 Replaces the region and parcel environment seen by the specified agent_id as part of an experience, transitioning the settings over transition seconds. Passing NULL_KEY or an empty string for environment restores defaults.
 
-   * [[key]] **agent_id** – UUID of an agent in the region participating in the experience.
-   * [[float]] **transition** – Duration in seconds over which to transition to the new environment.
-   * [[string]] **environment** – Name of an environmental setting in inventory, or its asset UUID (or empty string/NULL_KEY to clear).
+* [[key]] **agent_id** – UUID of an agent in the region participating in the experience.
+* [[float]] **transition** – Duration in seconds over which to transition to the new environment.
+* [[string]] **environment** – Name of an environmental setting in inventory, or its asset UUID (or empty string/NULL_KEY to clear).
 
 | Value | Constant | Description |
 | :--- | :--- | :--- |
@@ -17,7 +17,7 @@ Replaces the region and parcel environment seen by the specified agent_id as par
 | ENV_THROTTLE | -8 | The scripts have exceeded the throttle.  Wait and retry the request. |
 
 ## Caveats
-   * This function requires an [[Experience|Experience-Tools]].
+* This function requires an [[Experience|Experience-Tools]].
 * The agent's viewer may choose to ignore this command.
 * An environment set locally on the viewer will override any environment set from this function.
 * If a UUID is passed as the environment parameter and that UUID does not specify an environment setting, the viewer quietly ignores the instruction.
@@ -67,6 +67,6 @@ default
 ## See Also
 ### Functions
 * [[llGetEnvironment]]
-   * [[llSetAgentEnvironment]]
-   * [[llSetEnvironment]]
-   * [[llReplaceEnvironment]]
+* [[llSetAgentEnvironment]]
+* [[llSetEnvironment]]
+* [[llReplaceEnvironment]]

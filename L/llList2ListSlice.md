@@ -1,11 +1,11 @@
 # [Function](functions): [[list]] llList2ListSlice( [[list]] src, [[integer]] start_index, [[integer]] end_index, [[integer]] stride, [[integer]] slice_index );
 Returns a list containing the slice_index'th element of every stride within the inclusive range from start to end in the strided list src. Stride must be a positive integer.
 
-   * [[list]] **src** – Source strided list.
-   * [[integer]] **start_index** – Zero-based start index (inclusive).
-   * [[integer]] **end_index** – Zero-based end index (inclusive).
-   * [[integer]] **stride** – Number of entries per stride (defaults to 1 if less than 1).
-   * [[integer]] **slice_index** – Zero-based element index within each stride to extract (negatives count backward from the end of the stride).
+* [[list]] **src** – Source strided list.
+* [[integer]] **start_index** – Zero-based start index (inclusive).
+* [[integer]] **end_index** – Zero-based end index (inclusive).
+* [[integer]] **stride** – Number of entries per stride (defaults to 1 if less than 1).
+* [[integer]] **slice_index** – Zero-based element index within each stride to extract (negatives count backward from the end of the stride).
 
 The index of the first entry in the list is 0
 

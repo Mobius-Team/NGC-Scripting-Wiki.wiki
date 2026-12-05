@@ -1,9 +1,9 @@
 # [Function](functions): [[list]] llDeleteSubList( [[list]] src, [[integer]] start_index, [[integer]] end_index );
 Returns a copy of the list src with the slice from start_index to end_index (inclusive) removed. Negative indices count backward from the end of the list. If start_index is greater than end_index, the deletion excludes the specified range.
 
-   * [[list]] **src** – Source list to copy and modify.
-   * [[integer]] **start_index** – Starting index of the slice to remove (inclusive).
-   * [[integer]] **end_index** – Ending index of the slice to remove (inclusive).
+* [[list]] **src** – Source list to copy and modify.
+* [[integer]] **start_index** – Starting index of the slice to remove (inclusive).
+* [[integer]] **end_index** – Ending index of the slice to remove (inclusive).
 
 While the function result is different than **src**, **src** is not modified, remember to use or store the result of this function.
 
@@ -45,5 +45,5 @@ default
 ## See Also
 ### Functions
 * [[llListInsertList]]
-   * [[llListReplaceList]]
-   * [[llList2List]]
+* [[llListReplaceList]]
+* [[llList2List]]

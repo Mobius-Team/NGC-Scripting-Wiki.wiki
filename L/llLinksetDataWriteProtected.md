@@ -1,9 +1,9 @@
 # [Function](functions): [[integer]] llLinksetDataWriteProtected( [[string]] name, [[string]] value, [[string]] pass );
 Creates or updates the protected key name in the linkset datastore with value using the passphrase pass, triggering a linkset_data event if the datastore changes. Returns an integer success or failure code.
 
-   * [[string]] **name** – Name of the protected key to write.
-   * [[string]] **value** – Value to write to the key (an empty string deletes the key).
-   * [[string]] **pass** – Passphrase used to protect or update the key.
+* [[string]] **name** – Name of the protected key to write.
+* [[string]] **value** – Value to write to the key (an empty string deletes the key).
+* [[string]] **pass** – Passphrase used to protect or update the key.
 
 ## Caveats
 * Events are only fired if the linkset's datastore is changed.
@@ -17,9 +17,9 @@ Creates or updates the protected key name in the linkset datastore with value us
    * When unlinking a child prim from a linkset, the datastore remains in the original linkset and the child prim (now its own root prim) has an empty datastore.
       * If the datastore is too large to cache in a script to be rewritten after unlinking, you may need to devise a custom method of porting the datastore from the original linkset to the child prim, if necessary.
    * When unlinking a root prim from a linkset, the datastore remains in the newly-unlinked root prim and the remaining prims in the original linkset have an empty datastore.
-* There is no limit on the size of **value** aside from the total datastore limit, so care should be taken when writing very large values that could crash other scripts in the linkset via [linkset_data](https://wiki.secondlife.com/wiki/linkset_data).
-   * If a script does not define a [linkset_data](https://wiki.secondlife.com/wiki/linkset_data) event, it will not load any event parameters into its memory when the datastore is written to, so the script should not crash from another script in the linkset writing to the datastore.
-   * If this is a possible risk, consider using **llLinksetDataWriteProtected**, which does not send **value** in [linkset_data](https://wiki.secondlife.com/wiki/linkset_data), with a static **pass**.
+* There is no limit on the size of **value** aside from the total datastore limit, so care should be taken when writing very large values that could crash other scripts in the linkset via [[linkset_data]].
+   * If a script does not define a [[linkset_data]] event, it will not load any event parameters into its memory when the datastore is written to, so the script should not crash from another script in the linkset writing to the datastore.
+   * If this is a possible risk, consider using **llLinksetDataWriteProtected**, which does not send **value** in [[linkset_data]], with a static **pass**.
 * It is possible for data to be rolled back to a previous state if the datastore is stored in an object that is restored via a simulator rollback, or in an attachment that is not properly saved back to the server on logout.
    * Viewer crashes can cause attachment states to not be saved, so care should be taken when using these functions in attachments, because datastore rollbacks are likely to occur on occasion for attachments.
 * While LSL scripts use  encoding for strings resulting in 2 bytes per character for codepoints up to U+FFFF or 4 bytes otherwise, linkset data uses  for a more varying encoding size (1 byte up to codepoint U+7F, 2 bytes up to U+7FF, 3 bytes up to U+FFFF and 4 bytes otherwise). Although a niche concern, this can result in strings not having an immediately obvious size and in very constrained situations, possibly not fit in script memory/linkset data.
@@ -240,13 +240,13 @@ default
 ## See Also
 ### Functions
 * [[llLinksetDataAvailable]]
-   * [[llLinksetDataCountFound]]
-   * [[llLinksetDataCountKeys]]
-   * [[llLinksetDataDelete]]
-   * [[llLinksetDataDeleteFound]]
-   * [[llLinksetDataFindKeys]]
-   * [[llLinksetDataListKeys]]
-   * [[llLinksetDataRead]]
-   * [[llLinksetDataReset]]
+* [[llLinksetDataCountFound]]
+* [[llLinksetDataCountKeys]]
+* [[llLinksetDataDelete]]
+* [[llLinksetDataDeleteFound]]
+* [[llLinksetDataFindKeys]]
+* [[llLinksetDataListKeys]]
+* [[llLinksetDataRead]]
+* [[llLinksetDataReset]]
 ### Events
-* [linkset_data](https://wiki.secondlife.com/wiki/linkset_data)
+* [[linkset_data]]

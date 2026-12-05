@@ -1,7 +1,7 @@
 # [Function](functions): llEjectFromLand( [[key]] avatar );
 Ejects the specified avatar from land/parcels owned by the object's owner (group or resident).
 
-   * [[key]] **avatar** – UUID of the avatar in the same region.
+* [[key]] **avatar** – UUID of the avatar in the same region.
 
 ## Examples
 ### Example 1

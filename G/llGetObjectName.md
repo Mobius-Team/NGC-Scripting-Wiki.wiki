@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llGetObjectName();
 Returns a string containing the name of the specific prim containing the script.
 
-This function **does not** get the name of the object's rootprim, but the name of the prim containing the script. Please use [[llGetLinkName]]([LINK_ROOT](https://wiki.secondlife.com/wiki/LINK_ROOT)); instead.
+This function **does not** get the name of the object's rootprim, but the name of the prim containing the script. Please use [[llGetLinkName]]([[LINK_ROOT]]); instead.
 
 ## Caveats
 * The prim name is limited to 63 bytes, any string longer than that will be truncated. This truncation does not always happen when the attribute is set or read.
@@ -45,9 +45,9 @@ A work around therefore, might be to test object name is not "(Waiting)" after c
 ## See Also
 ### Functions
 * [[llSetObjectName]] – Set the prims name
-   * [[llGetLinkName]] – Get a linked prims name
-   * [[llGetObjectDesc]] – Get the prims description
-   * [[llSetObjectDesc]] – Sets the prims description
-   * [[llGetObjectDetails]]
+* [[llGetLinkName]] – Get a linked prims name
+* [[llGetObjectDesc]] – Get the prims description
+* [[llSetObjectDesc]] – Sets the prims description
+* [[llGetObjectDetails]]
 ### Articles
 * [Prim Attribute Overloading](https://wiki.secondlife.com/wiki/Prim_Attribute_Overloading)

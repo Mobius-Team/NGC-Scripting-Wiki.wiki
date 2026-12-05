@@ -1,7 +1,7 @@
 # [Function](functions): llOwnerSay( [[string]] msg );
 Sends the chat message msg privately to the object owner (the owner must be currently in the same region for the message to be received).
 
-   * [[string]] **msg** – Text message string to send to the object owner.
+* [[string]] **msg** – Text message string to send to the object owner.
 
 ## Caveats
 * If **msg** is longer than 1024 bytes, it will be truncated to 1024 bytes. This can convey 1024 ASCII characters, or fewer if non-ASCII are present.
@@ -53,8 +53,8 @@ uOwnerSayPlus(string inputString)
 ## See Also
 ### Functions
 * [[llRegionSay]] – Sends chat region wide
-   * [[llWhisper]] – Sends chat limited to 10 meters
-   * [[llSay]] – Sends chat limited to 20 meters
-   * [[llShout]] – Sends chat limited to 100 meters
-   * [[llRegionSayTo]] – Sends private chat region wide
-   * [[llInstantMessage]] – Sends private chat anywhere on the grid
+* [[llWhisper]] – Sends chat limited to 10 meters
+* [[llSay]] – Sends chat limited to 20 meters
+* [[llShout]] – Sends chat limited to 100 meters
+* [[llRegionSayTo]] – Sends private chat region wide
+* [[llInstantMessage]] – Sends private chat anywhere on the grid

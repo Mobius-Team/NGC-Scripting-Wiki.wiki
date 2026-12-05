@@ -1,7 +1,7 @@
 # [Function](functions): [[float]] llGetTextureRot( [[integer]] face );
 Returns a float representing the texture rotation angle (in radians) on face.
 
-   * [[integer]] **face** – Face number or ALL_SIDES.
+* [[integer]] **face** – Face number or ALL_SIDES.
 
 ## Examples
 ### Example 1
@@ -25,4 +25,4 @@ default
 ## See Also
 ### Functions
 * [[llRotateTexture]]
-   * [[llGetNumberOfSides]]
+* [[llGetNumberOfSides]]

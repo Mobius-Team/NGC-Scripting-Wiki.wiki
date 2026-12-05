@@ -1,9 +1,9 @@
 # [Function](functions): [[list]] llListInsertList( [[list]] dest, [[list]] src, [[integer]] start );
 Returns a new list containing all elements of dest with the elements of src inserted starting at index start. Does not modify dest itself.
 
-   * [[list]] **dest** – Target destination list.
-   * [[list]] **src** – Source list to insert.
-   * [[integer]] **start** – Zero-based index where insertion begins.
+* [[list]] **dest** – Target destination list.
+* [[list]] **src** – Source list to insert.
+* [[integer]] **start** – Zero-based index where insertion begins.
 
 ## Examples
 ### Example 1

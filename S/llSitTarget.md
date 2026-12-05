@@ -1,12 +1,12 @@
 # [Function](functions): llSitTarget( [[vector]] offset, [[rotation]] rot );
 Sets the sit target position (offset) and rotation (rot) relative to the prim's position and orientation. Clears the sit target if offset is ZERO_VECTOR.
 
-   * [[vector]] **offset** – Target position vector in local prim coordinates.
-   * [[rotation]] **rot** – Target rotation relative to the prim's rotation.
+* [[vector]] **offset** – Target position vector in local prim coordinates.
+* [[rotation]] **rot** – Target rotation relative to the prim's rotation.
 
 llSitTarget sets the position for the Agent Target (Advanced -> Character -> View Agent Target). The position of the target is based on **rot** and the **offset**.
 
-If **offset** == [`<0.0, 0.0, 0.0>`](https://wiki.secondlife.com/wiki/ZERO_VECTOR) then the sit target is removed.
+If **offset** == [[`<0.0, 0.0, 0.0>`|ZERO_VECTOR]] then the sit target is removed.
 
 ## Caveats
 * Once a sit target is removed [[llAvatarOnSitTarget]] will only return .
@@ -142,9 +142,9 @@ list GetSitTarget(integer prim, key av)
 ## See Also
 ### Functions
 * [[llLinkSitTarget]]
-   * [[llSetSitText]]
-   * [[llAvatarOnSitTarget]]
-   * [[llAvatarOnLinkSitTarget]]
-   * [[llUnSit]]
+* [[llSetSitText]]
+* [[llAvatarOnSitTarget]]
+* [[llAvatarOnLinkSitTarget]]
+* [[llUnSit]]
 ### Events
-* [changed](https://wiki.secondlife.com/wiki/changed)
+* [[changed]]

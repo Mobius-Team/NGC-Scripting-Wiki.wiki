@@ -1,10 +1,10 @@
 # [Function](functions): llDialog( [[key]] agent, [[string]] msg, [[list]] buttons, [[integer]] channel );
 Shows a dialog box on the screen of the specified agent, displaying msg along with up to 12 choice buttons. Clicking a button chats its label on channel. The chat originates at the object's position, but uses the agent's name and UUID, so it can be heard as long as the agent is still in the region.
 
-   * [[key]] **agent** – UUID of the agent in the same region.
-   * [[string]] **msg** – Text message to display in the dialog box.
-   * [[list]] **buttons** – A list of up to 12 strings representing button labels.
-   * [[integer]] **channel** – Output chat channel (any 32-bit signed integer value) where button clicks are chatted.
+* [[key]] **agent** – UUID of the agent in the same region.
+* [[string]] **msg** – Text message to display in the dialog box.
+* [[list]] **buttons** – A list of up to 12 strings representing button labels.
+* [[integer]] **channel** – Output chat channel (any 32-bit signed integer value) where button clicks are chatted.
 
 When a button is pressed, the **avatar** says the text of the button label on **channel**.
 
@@ -28,15 +28,15 @@ The position where the chat is generated is where the root prim of the dialog ge
    * 2
 
 ## Caveats
-   * This function causes the script to sleep for 1 second.
-* This function **only** opens a dialog box. The script must then also register a listener on the same *channel* using [[llListen]] and have a [listen](https://wiki.secondlife.com/wiki/listen) event handler to receive the response.
+* This function causes the script to sleep for 1 second.
+* This function **only** opens a dialog box. The script must then also register a listener on the same *channel* using [[llListen]] and have a [[listen]] event handler to receive the response.
 * There is no way by script to kill a dialog box.
 * There is no way for the script to detect if the user clicked the small `["Ignore"]` button (no chat is generated as a result of pressing this button).
 * There is no way to distinguish the input from a dialog box and regular chat made by the same user.
    * It is important to expect that the response may not be one of the buttons.
-* In most cases, the listener will be in the same script as the llDialog, however if not, the distance between the root prim of the [listen](https://wiki.secondlife.com/wiki/listen)ing object and the dialog generating prim becomes a factor. If this distance is greater than 20 meters when a button is pressed, the response will not be heard. See [#Limits](https://wiki.secondlife.com/wiki/#Limits).
+* In most cases, the listener will be in the same script as the llDialog, however if not, the distance between the root prim of the [[listen]]ing object and the dialog generating prim becomes a factor. If this distance is greater than 20 meters when a button is pressed, the response will not be heard. See [#Limits](https://wiki.secondlife.com/wiki/#Limits).
    * This limitation affects attachments too if the wearer moves more than 20 meters from where the listener is located. See [#Limits](https://wiki.secondlife.com/wiki/#Limits).
-   * If the [listen](https://wiki.secondlife.com/wiki/listen)er resides in the same script that created the dialog, then the dialog button is heard sim-wide.
+   * If the [[listen]]er resides in the same script that created the dialog, then the dialog button is heard sim-wide.
 * By default, only one dialog can be displayed per object in the Second Life Viewer.  This can be overridden by the [ScriptDialogLimitations debug setting](https://wiki.secondlife.com/wiki/Debug_Settings) in the Viewer.
 
 ----
@@ -49,11 +49,11 @@ see bugtrace JIRA [SCR-43](https://jira.secondlife.com/browse/SCR-43)
 
 ### `message` limits
 
-* **message** must be fewer than 512 bytes in length and be not empty. If it is empty, [[llDialog]] will shout `"[[llDialog]]: must supply a message"` on the [DEBUG_CHANNEL](https://wiki.secondlife.com/wiki/DEBUG_CHANNEL). If you want to create an empty message, however, you can do it legally by using a line feed as your message, as in  
+* **message** must be fewer than 512 bytes in length and be not empty. If it is empty, [[llDialog]] will shout `"llDialog: must supply a message"` on the [[DEBUG_CHANNEL]]. If you want to create an empty message, however, you can do it legally by using a line feed as your message, as in  
 ```LSL
 llDialog(avatar_key," \n",button_list,dialog_channel);
 ```
- If the message length is greater than or equal to 512 bytes, it shouts (again on the [debug channel](https://wiki.secondlife.com/wiki/DEBUG_CHANNEL)): `"[[llDialog]]: message too long, must be less than 512 characters"`; in both instances, the dialog box will not be created for **avatar**.
+ If the message length is greater than or equal to 512 bytes, it shouts (again on the [[debug channel|DEBUG_CHANNEL]]): `"llDialog: message too long, must be less than 512 characters"`; in both instances, the dialog box will not be created for **avatar**.
 * The client only displays 20 lines of **message** at a time, not counting the top line containing the owner and name of the object. If there are more than 20 lines the dialog displays a scroll bar. See [#Appearance](https://wiki.secondlife.com/wiki/#Appearance).
 
 ### `buttons` limits
@@ -62,7 +62,7 @@ llDialog(avatar_key," \n",button_list,dialog_channel);
 * Buttons named "Client_Side_Mute" or "Client_Side_Ignore" will be interpreted by the viewer as if the user click the special "Mute" or "Ignore" buttons, respectively.
    * Prior to [SL viewer 3.3.1](https://wiki.secondlife.com/wiki/Release_Notes/Second_Life_Release/3.3.1) (released in 2012) the viewer treated the buttons with values of "Mute" and "Ignore" as being equivalent to the dialogs special buttons "Mute" and "Ignore". This was changed as a result of STORM-1718. Some very old versions of some viewer, especially those with a V1-style interface, could still have this old behavior and should be tested.
    * If you need a button in your menu that will collide with one of these special values, please consider adding spaces in the button name (e.g. `[" Ignore "]`).
-* An error will be shouted on [DEBUG_CHANNEL](https://wiki.secondlife.com/wiki/DEBUG_CHANNEL), if...
+* An error will be shouted on [[DEBUG_CHANNEL]], if...
    * there are more than 12 buttons.
    * any list item is not a string.
    * any list item string length (measured in bytes, using UTF-8 encoding) is zero or greater than 24.
@@ -394,14 +394,14 @@ llDialog(id, "dialog message", make_ordered_buttons(5), -37812);
 ## See Also
 ### Functions
 * [[llListen]]
-   * [[llTextBox]]
-   * [[llRegionSay]]
-   * [[llWhisper]] – Sends chat limited to 10 meters
-   * [[llSay]] – Sends chat limited to 20 meters
-   * [[llShout]] – Sends chat limited to 100 meters
-   * [[llInstantMessage]] – Sends chat to the specified user
-   * [[llOwnerSay]] – Sends chat to the owner only
+* [[llTextBox]]
+* [[llRegionSay]]
+* [[llWhisper]] – Sends chat limited to 10 meters
+* [[llSay]] – Sends chat limited to 20 meters
+* [[llShout]] – Sends chat limited to 100 meters
+* [[llInstantMessage]] – Sends chat to the specified user
+* [[llOwnerSay]] – Sends chat to the owner only
 ### Events
-* [listen](https://wiki.secondlife.com/wiki/listen)
+* [[listen]]
 ### Articles
 * [Dialog Menus: A step by step guide](https://wiki.secondlife.com/wiki/Dialog_Menus) – A walk through of the entire dialog menu process (aimed at learners).

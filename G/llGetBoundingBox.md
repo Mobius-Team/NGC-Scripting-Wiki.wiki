@@ -1,7 +1,7 @@
 # [Function](functions): [[list]] llGetBoundingBox( [[key]] object );
 Returns the bounding box of object (including any linked prims) relative to its root prim in local coordinates, formatted as [ (vector) min_corner, (vector) max_corner ].
 
-   * [[key]] **object** – UUID of the avatar or prim in the same region.
+* [[key]] **object** – UUID of the avatar or prim in the same region.
 
 The physical representation of an object is made up of the shape of the prims and avatars seated upon it. The bounding box is the smallest possible cuboid which can contain the physical representation of the object and have its faces aligned to the object's local axes.
 

@@ -1,8 +1,8 @@
 # [Function](functions): llNavigateTo( [[vector]] pos, [[list]] options );
 Directs a pathfinding character to navigate to the position pos (located in the current or adjacent regions) using the parameters specified in options.
 
-   * [[vector]] **pos** – Destination position vector in region coordinates.
-   * [[list]] **options** – A list of parameters to configure pathfinding behavior (currently only FORCE_DIRECT_PATH is supported).
+* [[vector]] **pos** – Destination position vector in region coordinates.
+* [[list]] **options** – A list of parameters to configure pathfinding behavior (currently only FORCE_DIRECT_PATH is supported).
 
 Adjacent regions can be reached by extending the position vector into the nearby region.
 
@@ -64,4 +64,4 @@ default
 * [[llUpdateCharacter]]
 * [[llWanderWithin]]
 ### Events
-* [path_update](https://wiki.secondlife.com/wiki/path_update)
+* [[path_update]]

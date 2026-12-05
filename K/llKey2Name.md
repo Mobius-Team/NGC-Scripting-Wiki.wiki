@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llKey2Name( [[key]] id );
 Returns a string containing the name of the prim or avatar specified by id. The target must be a valid, rezzed entity in the current region, otherwise an empty string is returned. Avatars return their legacy name.
 
-   * [[key]] **id** – UUID of the target avatar or prim in the same region.
+* [[key]] **id** – UUID of the target avatar or prim in the same region.
 
 **id** must specify a valid rezzed prim or avatar key, present in or otherwise known to the sim in which the script is running, otherwise an empty string is returned. In the case of an avatar, this function will still return a valid name if the avatar is a child agent of the sim (i.e., in an adjacent sim, but presently able to see into the one the script is in), or for a short period after the avatar leaves the sim (specifically, when the client completely disconnects from the sim, either as a main or child agent).
 
@@ -9,8 +9,8 @@ Keys of inventory items will not work; in the case of these, use [[llGetInventor
 
 ## Caveats
 * It is difficult to tell the difference between a prim that has a name that is an empty string and a prim that is not in the sim, or because an invalid key was specified. Use [[llGetObjectDetails]] to avoid this problem.
-* To get around the "avatar must be present" limitation, you can use the [[llRequestAgentData]] function and the [dataserver](https://wiki.secondlife.com/wiki/dataserver) event to obtain the avatar's name from a key.
-* The opposite function ([[llName2Key]]) can be used to find the user key associated with an avatar in the same region. To find the user key of an avatar anywhere on the grid, use [[llRequestUserKey]], which triggers a [dataserver](https://wiki.secondlife.com/wiki/dataserver) event.
+* To get around the "avatar must be present" limitation, you can use the [[llRequestAgentData]] function and the [[dataserver]] event to obtain the avatar's name from a key.
+* The opposite function ([[llName2Key]]) can be used to find the user key associated with an avatar in the same region. To find the user key of an avatar anywhere on the grid, use [[llRequestUserKey]], which triggers a [[dataserver]] event.
 * If an avatar is "ghosted" (which occasionally happens due to a longstanding server bug), an empty string is returned even though the avatar is seemingly present and shows up in [[llSensor]] and the [Mini-Map](https://wiki.secondlife.com/wiki/Mini-Map).  This fact can be used as the basis of a [Ghost Detector](https://wiki.secondlife.com/wiki/Ghost_Detector) script.
 * Unlike the related functions [[llGetUsername]] and [[llRequestUsername]], this function returns a 'nice' name in proper case and - if applicable - with a space, e.g. "Peter Stindberg", instead of "peter.stindberg" (or "Josh" instead of "josh.resident") as returned by the other two functions.
 
@@ -68,8 +68,8 @@ default
 ## See Also
 ### Functions
 * [[llGetUsername]]
-   * [[llGetDisplayName]]
-   * [[llGetObjectDetails]]
-   * [[llRequestAgentData]] – Uses the [dataserver](https://wiki.secondlife.com/wiki/dataserver) to request avatar information
+* [[llGetDisplayName]]
+* [[llGetObjectDetails]]
+* [[llRequestAgentData]] – Uses the [[dataserver]] to request avatar information
 ### Articles
 * [Prim Attribute Overloading](https://wiki.secondlife.com/wiki/Prim_Attribute_Overloading)

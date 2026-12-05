@@ -1,9 +1,9 @@
 # [Function](functions): llSetText( [[string]] text, [[vector]] color, [[float]] alpha );
 Displays floating text above the prim with the specified color vector and transparency alpha.
 
-   * [[string]] **text** – Floating text string to display.
-   * [[vector]] **color** – Color vector in RGB \<R, G, B> (values from 0.0 to 1.0).
-   * [[float]] **alpha** – Transparency value to set, from 0.0 (clear) to 1.0 (solid).
+* [[string]] **text** – Floating text string to display.
+* [[vector]] **color** – Color vector in RGB \<R, G, B> (values from 0.0 to 1.0).
+* [[float]] **alpha** – Transparency value to set, from 0.0 (clear) to 1.0 (solid).
 
 ## Caveats
 * If more than one [[llSetText]] is called (By reset,interaction or script state) within a prim the latest call will take priority over the previous.
@@ -49,7 +49,7 @@ Displays floating text above the prim with the specified color vector and transp
     llSetText("Monkeys\n\n\n\n\n", COLOR_WHITE, OPAQUE);
 ```
 
-* **Measurements showed a high impact of process time when doing numerous iterations in a while loop**. For approx. 65 thousand iterations the process times are ca. 5 seconds without floating text, 24 seconds with [[llSetText]] and 96 seconds when using [[llSetPrimitiveParams]] in combination with [PRIM_TEXT](https://wiki.secondlife.com/wiki/PRIM_TEXT). Thats why you are **not advised** to make excessive use of changing a prim's **text** within such iterations.
+* **Measurements showed a high impact of process time when doing numerous iterations in a while loop**. For approx. 65 thousand iterations the process times are ca. 5 seconds without floating text, 24 seconds with [[llSetText]] and 96 seconds when using [[llSetPrimitiveParams]] in combination with [[PRIM_TEXT]]. Thats why you are **not advised** to make excessive use of changing a prim's **text** within such iterations.
 
 ## Examples
 Example of how [[llSetText]] could be used to show prim's name in green **text**:
@@ -220,8 +220,8 @@ default
 
 ## See Also
 ### Constants
-* [PRIM_TEXT](https://wiki.secondlife.com/wiki/PRIM_TEXT)
+* [[PRIM_TEXT]]
 ### Articles
 * [Examples](https://wiki.secondlife.com/wiki/Category:LSL_Examples): [SplitLine](https://wiki.secondlife.com/wiki/SplitLine) – Insert 'new line' escape codes at certain positions of a string
-   * Useful snippet: [[llGetObjectPermMask]] – Label an object with text and newlines to give away or sell
-   * [escape codes](https://wiki.secondlife.com/wiki/escape_codes) – for details on how and when they work
+* Useful snippet: [[llGetObjectPermMask]] – Label an object with text and newlines to give away or sell
+* [escape codes](https://wiki.secondlife.com/wiki/escape_codes) – for details on how and when they work

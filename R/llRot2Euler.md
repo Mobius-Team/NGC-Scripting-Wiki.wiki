@@ -1,12 +1,12 @@
 # [Function](functions): [[vector]] llRot2Euler( [[rotation]] q );
 Returns a vector of Euler angles (roll, pitch, yaw) of q. The angles will be in radians.
 
-   * [[rotation]] **q** – Rotation to convert.
+* [[rotation]] **q** – Rotation to convert.
 
 The Euler angle vector (in radians) is converted from a rotation by doing the rotations around the 3 axes in Z, Y, X order.
 
 ## Caveats
-* Angles greater than [PI](https://wiki.secondlife.com/wiki/PI) radians (180 degrees) are returned as negative angles.
+* Angles greater than [[PI]] radians (180 degrees) are returned as negative angles.
 
 ## Examples
 ### Example 1

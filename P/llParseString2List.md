@@ -1,9 +1,9 @@
 # [Function](functions): [[list]] llParseString2List( [[string]] src, [[list]] separators, [[list]] spacers );
 Breaks the string src into a list of substrings, discarding any separators, keeping spacers, and omitting any empty null values. separators and spacers accept up to 8 string entries each.
 
-   * [[string]] **src** – Source string to parse.
-   * [[list]] **separators** – A list of up to 8 strings representing separators to be discarded.
-   * [[list]] **spacers** – A list of up to 8 strings representing spacers to be preserved in the list.
+* [[string]] **src** – Source string to parse.
+* [[list]] **separators** – A list of up to 8 strings representing separators to be discarded.
+* [[list]] **spacers** – A list of up to 8 strings representing spacers to be preserved in the list.
 
 In most situations [[llParseStringKeepNulls]] should be used instead. Discarding null values is rarely desired.
 
@@ -98,9 +98,9 @@ If an empty string is used as a separator or a spacer, it will have no effect.
 ## See Also
 ### Functions
 * [[llParseStringKeepNulls]]
-   * [[llDumpList2String]]
-   * [[llCSV2List]]
-   * [[llList2CSV]]
+* [[llDumpList2String]]
+* [[llCSV2List]]
+* [[llList2CSV]]
 ### Articles
 * [Separate Words](https://wiki.secondlife.com/wiki/Separate_Words)
-   * [LSL-Editor/Bugs](https://wiki.secondlife.com/wiki/LSL-Editor/Bugs)
+* [LSL-Editor/Bugs](https://wiki.secondlife.com/wiki/LSL-Editor/Bugs)

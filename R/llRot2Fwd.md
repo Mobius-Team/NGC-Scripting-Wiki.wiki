@@ -1,7 +1,7 @@
 # [Function](functions): [[vector]] llRot2Fwd( [[rotation]] q );
 Returns the unit vector pointing toward positive X (forward) in the coordinate space of rotation q. Equivalent to \<1, 0, 0> * q.
 
-   * [[rotation]] **q** – Rotation to convert.
+* [[rotation]] **q** – Rotation to convert.
 
 Mathematically equivalent to:
 
@@ -38,6 +38,6 @@ Can be useful to identify the orientation of the local frontal-plane of the prim
 ## See Also
 ### Functions
 * [[llRot2Left]]
-   * [[llRot2Up]]
-   * [[llRot2Axis]]
-   * [[llRot2Angle]]
+* [[llRot2Up]]
+* [[llRot2Axis]]
+* [[llRot2Angle]]

@@ -1,9 +1,9 @@
 # [Function](functions): [[string]] llDeleteSubString( [[string]] src, [[integer]] start_index, [[integer]] end_index );
 Returns a copy of the string src with the characters from start_index to end_index (inclusive) removed. Negative indices count backward from the end of the string. If start_index is greater than end_index, the deletion excludes the specified range.
 
-   * [[string]] **src** – Source string to modify.
-   * [[integer]] **start_index** – Starting codepoint index of the substring to remove (inclusive). Supports negative indexing.
-   * [[integer]] **end_index** – Ending codepoint index of the substring to remove (inclusive). Supports negative indexing.
+* [[string]] **src** – Source string to modify.
+* [[integer]] **start_index** – Starting codepoint index of the substring to remove (inclusive). Supports negative indexing.
+* [[integer]] **end_index** – Ending codepoint index of the substring to remove (inclusive). Supports negative indexing.
 
 Characters at positions **start** and **end** are removed.
 
@@ -55,8 +55,8 @@ Granted, wondering how to use this can be bewildering at times: with random text
 ## See Also
 ### Functions
 * [[llGetSubString]]
-   * [[llReplaceSubString]]
-   * [[llInsertString]]
-   * [[llDeleteSubList]]
+* [[llReplaceSubString]]
+* [[llInsertString]]
+* [[llDeleteSubList]]
 ### Articles
 * [CombinedLibrary: str_replace](https://wiki.secondlife.com/wiki/Library_Combined_Library#str_replace)

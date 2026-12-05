@@ -1,8 +1,8 @@
 # [Function](functions): [[list]] llGetParcelDetails( [[vector]] pos, [[list]] params );
 Returns a list containing the requested parcel details specified by params (retrieved in the same order) for the parcel at the vector pos.
 
-   * [[vector]] **pos** – Position vector in region coordinates (only the X and Y components are used).
-   * [[list]] **params** – A list of PARCEL_DETAILS_* flags specifying the attributes to retrieve.
+* [[vector]] **pos** – Position vector in region coordinates (only the X and Y components are used).
+* [[list]] **params** – A list of PARCEL_DETAILS_* flags specifying the attributes to retrieve.
 
 Both **x** and **y** components of **pos** are clamped to the range [0.0, 256.0], the **z** component is ignored.
 
@@ -29,7 +29,7 @@ default
 ## See Also
 ### Functions
 * [[llGetParcelFlags]]
-   * [[llGetRegionFlags]]
-   * [[llGetRegionName]]
-   * [[llRequestSimulatorData]]
-   * [[llGetObjectDetails]]
+* [[llGetRegionFlags]]
+* [[llGetRegionName]]
+* [[llRequestSimulatorData]]
+* [[llGetObjectDetails]]

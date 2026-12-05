@@ -1,8 +1,8 @@
 # [Function](functions): [[float]] llAtan2( [[float]] y, [[float]] x );
 Returns the arctangent of y/x in radians, using the signs to determine the quadrant. Note the argument order: Y is the first parameter, X is the second parameter.
 
-   * [[float]] **y** – Y coordinate.
-   * [[float]] **x** – X coordinate.
+* [[float]] **y** – Y coordinate.
+* [[float]] **x** – X coordinate.
 
 If **x** is positive zero and...
 * **y** is zero, **zero** is returned.
@@ -23,7 +23,7 @@ if((string)x != (string)0.0 && y == 0.0)//negative zero
 return ((y > 0) - (y < 0)) * PI_BY_TWO;
 ```
 
-The returned value is in the range [-[PI](https://wiki.secondlife.com/wiki/PI), PI].
+The returned value is in the range [-[[PI]], PI].
 
 Similar to the [arctangent](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions)(**y**/**x**) except it utilizes the signs of **x** & **y** to determine the quadrant and avoids  division by zero.
 
@@ -64,8 +64,8 @@ string compass (vector target)
 ## See Also
 ### Functions
 * [[llSin]] [[llAsin]] – sine & inverse Sine
-   * [[llCos]] [[llAcos]] – cosine & inverse cosine
-   * [[llTan]]  – tangent
+* [[llCos]] [[llAcos]] – cosine & inverse cosine
+* [[llTan]]  – tangent
 ### Articles
 * [Atan2](https://en.wikipedia.org/wiki/Atan2)
-   * [Inverse trigonometric function](https://en.wikipedia.org/wiki/Inverse_trigonometric_function)
+* [Inverse trigonometric function](https://en.wikipedia.org/wiki/Inverse_trigonometric_function)

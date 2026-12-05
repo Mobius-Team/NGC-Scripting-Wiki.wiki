@@ -1,9 +1,9 @@
 # [Function](functions): [[string]] llSignRSA( [[string]] private_key, [[string]] msg, [[string]] algorithm );
 Returns the Base64-encoded RSA signature of msg using the PEM-formatted private_key and the specified digest algorithm (sha1, sha224, sha256, sha384, or sha512). Can be paired with [[llVerifyRSA]] to pass verifiable messages.
 
-   * [[string]] **private_key** – PEM-formatted private key.
-   * [[string]] **msg** – Message contents to sign.
-   * [[string]] **algorithm** – Digest algorithm to use (sha1, sha224, sha256, sha384, or sha512).
+* [[string]] **private_key** – PEM-formatted private key.
+* [[string]] **msg** – Message contents to sign.
+* [[string]] **algorithm** – Digest algorithm to use (sha1, sha224, sha256, sha384, or sha512).
 
 This function supports sha1, sha224, sha256, sha384, sha512 for **algorithm**.
 
@@ -100,9 +100,9 @@ cwIDAQAB
 ## See Also
 ### Functions
 * [[llVerifyRSA]]
-   * [[llHMAC]]
-   * [[llSHA1String]]
-   * [[llSHA256String]]
-   * [[llMD5String]]
+* [[llHMAC]]
+* [[llSHA1String]]
+* [[llSHA256String]]
+* [[llMD5String]]
 ### Articles
 * [JSON Web Token in LSL](https://wiki.secondlife.com/wiki/JSON_Web_Token_in_LSL)

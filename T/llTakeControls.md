@@ -1,23 +1,23 @@
 # [Function](functions): llTakeControls( [[integer]] controls, [[integer]] accept, [[integer]] pass_on );
 Intercepts inputs (keyboard/mouse clicks) from the agent, specifically those specified by controls. The boolean accept determines if events are generated, and pass_on determines if inputs also perform their default functions. Requires the PERMISSION_TAKE_CONTROLS runtime permission.
 
-   * [[integer]] **controls** – Bitfield of CONTROL_* flags to intercept.
-   * [[integer]] **accept** – Boolean. Determines whether control events are generated to trigger script handlers.
-   * [[integer]] **pass_on** – Boolean. If TRUE, the keys also perform their default functions; if FALSE, default actions are suppressed.
+* [[integer]] **controls** – Bitfield of CONTROL_* flags to intercept.
+* [[integer]] **accept** – Boolean. Determines whether control events are generated to trigger script handlers.
+* [[integer]] **pass_on** – Boolean. If TRUE, the keys also perform their default functions; if FALSE, default actions are suppressed.
 
-If **accept** is [FALSE](https://wiki.secondlife.com/wiki/FALSE) and **pass_on** is [FALSE](https://wiki.secondlife.com/wiki/FALSE), the behavior is not intuitive.  In this case, the complement of the specified controls do not generate events and do not perform their normal functions. They are effectively disabled.  Certain control bits (e.g. CONTROL_ROT_LEFT) are also disabled when specified, in this case.
+If **accept** is [[FALSE]] and **pass_on** is [[FALSE]], the behavior is not intuitive.  In this case, the complement of the specified controls do not generate events and do not perform their normal functions. They are effectively disabled.  Certain control bits (e.g. CONTROL_ROT_LEFT) are also disabled when specified, in this case.
 
-If **accept** is [FALSE](https://wiki.secondlife.com/wiki/FALSE) and **pass_on** is [TRUE](https://wiki.secondlife.com/wiki/TRUE), then the specified controls do not generate events but perform their normal functions.
+If **accept** is [[FALSE]] and **pass_on** is [[TRUE]], then the specified controls do not generate events but perform their normal functions.
 
-If **accept** is [TRUE](https://wiki.secondlife.com/wiki/TRUE) and **pass_on** is [FALSE](https://wiki.secondlife.com/wiki/FALSE), then the specified controls generate events but do not perform their normal functions.
+If **accept** is [[TRUE]] and **pass_on** is [[FALSE]], then the specified controls generate events but do not perform their normal functions.
 
-If **accept** is [TRUE](https://wiki.secondlife.com/wiki/TRUE) and **pass_on** is [TRUE](https://wiki.secondlife.com/wiki/TRUE), then the specified controls generate events and perform their normal functions.
+If **accept** is [[TRUE]] and **pass_on** is [[TRUE]], then the specified controls generate events and perform their normal functions.
 
 ## Caveats
-   * Requires the `PERMISSION_TAKE_CONTROLS` permission.
-* There appears to be no penalty for using **accept** = TRUE, **pass_on** = TRUE when there is no [control](https://wiki.secondlife.com/wiki/control) event in the script (such as is used in AO's to ensure they work on no-script land)
+* Requires the `PERMISSION_TAKE_CONTROLS` permission.
+* There appears to be no penalty for using **accept** = TRUE, **pass_on** = TRUE when there is no [[control]] event in the script (such as is used in AO's to ensure they work on no-script land)
    * There is a bug in some permissions that prevents left clicks from working in mouselook if they are set to **accept** = FALSE, **pass_on** = TRUE
-* If you sit/are sitting on the object that has taken your controls using **accept** = [TRUE](https://wiki.secondlife.com/wiki/TRUE) and **pass_on** = [TRUE](https://wiki.secondlife.com/wiki/TRUE), then [CONTROL_FWD](https://wiki.secondlife.com/wiki/CONTROL_FWD), [CONTROL_BACK](https://wiki.secondlife.com/wiki/CONTROL_BACK), [CONTROL_ROT_LEFT](https://wiki.secondlife.com/wiki/CONTROL_ROT_LEFT), and [CONTROL_ROT_RIGHT](https://wiki.secondlife.com/wiki/CONTROL_ROT_RIGHT) will never generate events; instead these controls will only perform their normal functions.
+* If you sit/are sitting on the object that has taken your controls using **accept** = [[TRUE]] and **pass_on** = [[TRUE]], then [[CONTROL_FWD]], [[CONTROL_BACK]], [[CONTROL_ROT_LEFT]], and [[CONTROL_ROT_RIGHT]] will never generate events; instead these controls will only perform their normal functions.
 * if the undocumented controls 0x02000000 or 0x04000000 are taken with **pass_on** = FALSE, then [[llGetAnimation]] will never be "Turning Left" or "Turning Right", respectively, and those animations set by [[llSetAnimationOverride]] will never play
    * all control flags documented in [libopenmetaverse](https://github.com/openmetaversefoundation/libopenmetaverse/blob/master/OpenMetaverse/AgentManagerMovement.cs#L42) [secondlife viewer](https://github.com/secondlife/viewer/blob/c7053a6928fd5eafdc935453742e92951ae4e0c1/indra/llcommon/indra_constants.h#L255)
 * If your viewer's 'Single click on land' setting is set to 'Move to clicked point', then CONTROL_LBUTTON might not be sent to the server when taken by llTakeControls().
@@ -68,4 +68,4 @@ If a script has taken controls, it and other scripts in the same prim will not b
 ### Functions
 * [[llReleaseControls]]
 ### Events
-* [control](https://wiki.secondlife.com/wiki/control)
+* [[control]]

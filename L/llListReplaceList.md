@@ -1,10 +1,10 @@
 # [Function](functions): [[list]] llListReplaceList( [[list]] dest, [[list]] src, [[integer]] start_index, [[integer]] end_index );
 Returns a copy of the list dest with the inclusive range from start to end removed, and the elements of src inserted in its place at start.
 
-   * [[list]] **dest** – Target destination list.
-   * [[list]] **src** – Source list to insert.
-   * [[integer]] **start_index** – Zero-based start index (inclusive) of the replaced range.
-   * [[integer]] **end_index** – Zero-based end index (inclusive) of the replaced range.
+* [[list]] **dest** – Target destination list.
+* [[list]] **src** – Source list to insert.
+* [[integer]] **start_index** – Zero-based start index (inclusive) of the replaced range.
+* [[integer]] **end_index** – Zero-based end index (inclusive) of the replaced range.
 
 ## Caveats
 * If **start** is past the end of **dest**, then **src** is appended to **dest**, it will not add null entries.  To avoid this, create empty elements in the list first. A similar outcome occurs when using negative indexes.

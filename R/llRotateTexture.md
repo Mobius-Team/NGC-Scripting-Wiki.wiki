@@ -1,11 +1,11 @@
 # [Function](functions): llRotateTexture( [[float]] angle, [[integer]] face );
 Sets the texture rotation of face to the specified angle (in radians). If face is ALL_SIDES, rotates the texture on all faces.
 
-   * [[float]] **angle** – Rotation angle expressed in radians.
-   * [[integer]] **face** – Face number or ALL_SIDES.
+* [[float]] **angle** – Rotation angle expressed in radians.
+* [[integer]] **face** – Face number or ALL_SIDES.
 
 ## Caveats
-   * This function causes the script to sleep for 0.2 seconds.
+* This function causes the script to sleep for 0.2 seconds.
 
 ## Examples
 ### Example 1
@@ -25,4 +25,4 @@ This function only sets the absolute orientation of the texture. See [[llSetText
 ## See Also
 ### Functions
 * [[llGetTextureRot]] – Gets the texture rotation
-   * [[llSetTextureAnim]] – Animates the texture
+* [[llSetTextureAnim]] – Animates the texture

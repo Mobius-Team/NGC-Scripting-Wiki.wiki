@@ -1,8 +1,8 @@
 # [Function](functions): [[float]] llVecDist( [[vector]] vec_a, [[vector]] vec_b );
 Returns a float representing the undirected, non-negative distance between vectors vec_a and vec_b.
 
-   * [[vector]] **vec_a** – First vector.
-   * [[vector]] **vec_b** – Second vector.
+* [[vector]] **vec_a** – First vector.
+* [[vector]] **vec_b** – Second vector.
 
 ## Examples
 ### Example 1
@@ -52,4 +52,4 @@ https://www.youtube.com/watch?v=D0WvH58IWEo
 ## See Also
 ### Functions
 * [[llVecMag]]
-   * [[llVecNorm]]
+* [[llVecNorm]]

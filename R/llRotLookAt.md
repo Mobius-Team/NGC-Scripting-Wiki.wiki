@@ -1,9 +1,9 @@
 # [Function](functions): llRotLookAt( [[rotation]] target_direction, [[float]] strength, [[float]] damping );
 Causes the object to smoothly rotate to target_direction with a force defined by strength and damping. A strength of 0.0 cancels the rotation target. Rotation is maintained until stopped with [[llStopLookAt]].
 
-   * [[rotation]] **target_direction** – Target rotation to align the object with.
-   * [[float]] **strength** – Force of rotation (0.0 cancels the tracking; values around half the object's mass are typical).
-   * [[float]] **damping** – Timescale in seconds to critically damp the rotation.
+* [[rotation]] **target_direction** – Target rotation to align the object with.
+* [[float]] **strength** – Force of rotation (0.0 cancels the tracking; values around half the object's mass are typical).
+* [[float]] **damping** – Timescale in seconds to critically damp the rotation.
 
 To change the position in the same manner, use [[llMoveToTarget]].  For physical objects a range between .2 and 1 is good for both parameters.
 
@@ -57,6 +57,6 @@ uSteppedRotLookAt( rotation vRotTarget, float vFltRate ){
 ## See Also
 ### Functions
 * [[llLookAt]]
-   * [[llStopLookAt]]
-   * [[llSetPhysicsMaterial]]
-   * [[llSetKeyframedMotion]]
+* [[llStopLookAt]]
+* [[llSetPhysicsMaterial]]
+* [[llSetKeyframedMotion]]

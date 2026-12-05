@@ -19,7 +19,7 @@ default
 }
 ```
 ### Example 2
-A non-obvious feature is using double-negation to obtain a link number zero (for an unlinked prim) or one (for the root of a linkset). Unlike constants like [LINK_ROOT](https://wiki.secondlife.com/wiki/LINK_ROOT), this number can be used directly with functions like [[llGetLinkPrimitiveParams]] without first determining whether a prim is part of a linkset:
+A non-obvious feature is using double-negation to obtain a link number zero (for an unlinked prim) or one (for the root of a linkset). Unlike constants like [[LINK_ROOT]], this number can be used directly with functions like [[llGetLinkPrimitiveParams]] without first determining whether a prim is part of a linkset:
 
 ```LSL
 default
@@ -38,4 +38,4 @@ default
 ## See Also
 ### Functions
 * [[llGetKey]]
-   * [[llGetNumberOfPrims]]
+* [[llGetNumberOfPrims]]

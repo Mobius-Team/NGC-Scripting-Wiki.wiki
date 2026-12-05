@@ -1,10 +1,10 @@
 # [Function](functions): [[list]] llListSortStrided( [[list]] src, [[integer]] stride, [[integer]] stride_index, [[integer]] ascending );
 Returns a copy of the list src sorted into blocks of stride by the element at stride_index in each block. Sorted in ascending order (if ascending is TRUE) or descending order (if FALSE).
 
-   * [[list]] **src** – List to be sorted.
-   * [[integer]] **stride** – Number of entries per block/stride (defaults to 1 if less than 1).
-   * [[integer]] **stride_index** – Zero-based index of the element within each stride to use as the sort key (negatives count backward from the end of the stride).
-   * [[integer]] **ascending** – Boolean. If TRUE, sorts in ascending order; if FALSE, sorts in descending order.
+* [[list]] **src** – List to be sorted.
+* [[integer]] **stride** – Number of entries per block/stride (defaults to 1 if less than 1).
+* [[integer]] **stride_index** – Zero-based index of the element within each stride to use as the sort key (negatives count backward from the end of the stride).
+* [[integer]] **ascending** – Boolean. If TRUE, sorts in ascending order; if FALSE, sorts in descending order.
 
 The sort order is affected by type. For strings and keys, it is case sensitive and sorts by Unicode character code.
 
@@ -160,11 +160,11 @@ Most times, you will want to set "integer stride" to 1 (0 also works) to tell it
 
 ### Sort Order
 
-Setting the parameter "integer ascending" to [TRUE](https://wiki.secondlife.com/wiki/TRUE) returns a sorted list that is in ascending order. 
+Setting the parameter "integer ascending" to [[TRUE]] returns a sorted list that is in ascending order. 
 
 For example: ["Apples", "Bananas", "Oranges"]
 
-Setting the parameter "integer ascending" to [FALSE](https://wiki.secondlife.com/wiki/FALSE) returns a sorted list that is in descending order. 
+Setting the parameter "integer ascending" to [[FALSE]] returns a sorted list that is in descending order. 
 
 For example: ["Oranges", "Bananas", "Apples"]
 

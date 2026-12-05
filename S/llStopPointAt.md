@@ -3,7 +3,7 @@
 Stops the avatar who owns the object from pointing.
 
 ## Caveats
-   * This function is deprecated.
+* This function is deprecated.
 
 ## See Also
 ### Functions

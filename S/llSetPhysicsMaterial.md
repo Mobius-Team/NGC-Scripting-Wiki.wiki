@@ -1,14 +1,14 @@
 # [Function](functions): llSetPhysicsMaterial( [[integer]] mask, [[float]] gravity_multiplier, [[float]] restitution, [[float]] friction, [[float]] density );
 Configures the physical characteristics of an object. The mask bitfield specifies which of the other parameters (gravity_multiplier, restitution, friction, or density) should be applied to the object.
 
-   * [[integer]] **mask** – Bitwise mask combination specifying which of the floats (DENSITY, FRICTION, RESTITUTION, or GRAVITY_MULTIPLIER) to apply.
-   * [[float]] **gravity_multiplier** – Gravity multiplier float value (range [-1.0, +28.0], default is 1.0).
-   * [[float]] **restitution** – Elasticity restitution float value (range [0.0, 1.0]).
-   * [[float]] **friction** – Friction coefficient float value (range [0.0, 255.0]).
-   * [[float]] **density** – Density float value in kg/m³ (range [1.0, 22587.0]).
+* [[integer]] **mask** – Bitwise mask combination specifying which of the floats (DENSITY, FRICTION, RESTITUTION, or GRAVITY_MULTIPLIER) to apply.
+* [[float]] **gravity_multiplier** – Gravity multiplier float value (range [-1.0, +28.0], default is 1.0).
+* [[float]] **restitution** – Elasticity restitution float value (range [0.0, 1.0]).
+* [[float]] **friction** – Friction coefficient float value (range [0.0, 255.0]).
+* [[float]] **density** – Density float value in kg/m³ (range [1.0, 22587.0]).
 
 ## Caveats
-* Using [PRIM_MATERIAL](https://wiki.secondlife.com/wiki/PRIM_MATERIAL) to set the material type will reset the values for **friction** and **restitution** to that material's defaults.
+* Using [[PRIM_MATERIAL]] to set the material type will reset the values for **friction** and **restitution** to that material's defaults.
 * [[llSetPhysicsMaterial]] silently fails if called from an attachment.
 
 ## Examples
@@ -28,6 +28,6 @@ Configures the physical characteristics of an object. The mask bitfield specifie
 ## See Also
 ### Functions
 * [[llGetPhysicsMaterial]]
-   * [[llSetBuoyancy]] – Set how gravity interacts with an object. Works in attachments (changes are applied to the avatar).
+* [[llSetBuoyancy]] – Set how gravity interacts with an object. Works in attachments (changes are applied to the avatar).
 ### Constants
-* [PRIM_MATERIAL](https://wiki.secondlife.com/wiki/PRIM_MATERIAL)
+* [[PRIM_MATERIAL]]

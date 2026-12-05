@@ -1,8 +1,8 @@
 # [Function](functions): llCollisionSound( [[string]] impact_sound, [[float]] impact_volume );
 Suppresses default collision sounds and replaces default impact sounds with impact_sound at the volume level specified by impact_volume. Supply an empty string to only suppress collision sounds.
 
-   * [[string]] **impact_sound** – UUID of a sound, the name of a sound in the prim's inventory, or an empty string to suppress sounds.
-   * [[float]] **impact_volume** – Volume level to set, between 0.0 (silent) and 1.0 (loud).
+* [[string]] **impact_sound** – UUID of a sound, the name of a sound in the prim's inventory, or an empty string to suppress sounds.
+* [[float]] **impact_volume** – Volume level to set, between 0.0 (silent) and 1.0 (loud).
 
 If **impact_sound** is an empty string then the collision sound is suppressed.
 
@@ -31,8 +31,8 @@ default
 ## See Also
 ### Functions
 * [[llCollisionFilter]]
-   * [[llCollisionSprite]]
+* [[llCollisionSprite]]
 ### Events
-* [collision_start](https://wiki.secondlife.com/wiki/collision_start)
-   * [collision](https://wiki.secondlife.com/wiki/collision)
-   * [collision_end](https://wiki.secondlife.com/wiki/collision_end)
+* [[collision_start]]
+* [[collision]]
+* [[collision_end]]

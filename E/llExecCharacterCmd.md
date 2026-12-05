@@ -1,13 +1,13 @@
 # [Function](functions): llExecCharacterCmd( [[integer]] command, [[list]] options );
 Sends a command (specified by command) to the pathing system with options. Currently only supports stopping pathfinding or making the character jump.
 
-   * [[integer]] **command** – Pathfinding command to execute.
-   * [[list]] **options** – A list of options for the command (e.g., jump height for CHARACTER_CMD_JUMP).
+* [[integer]] **command** – Pathfinding command to execute.
+* [[list]] **options** – A list of options for the command (e.g., jump height for CHARACTER_CMD_JUMP).
 
 Currently only supports stopping the current pathfinding operation or causing the character to jump.
 
 ## Caveats
-* If another script in the same object issues [CHARACTER_CMD_STOP](https://wiki.secondlife.com/wiki/CHARACTER_CMD_STOP) then pathing in all scripts is cancelled.
+* If another script in the same object issues [[CHARACTER_CMD_STOP]] then pathing in all scripts is cancelled.
 
 ## Examples
 ### Example 1
@@ -71,4 +71,4 @@ state sleep
 * [[llUpdateCharacter]]
 * [[llWanderWithin]]
 ### Events
-* [path_update](https://wiki.secondlife.com/wiki/path_update)
+* [[path_update]]

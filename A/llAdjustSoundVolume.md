@@ -1,10 +1,10 @@
 # [Function](functions): llAdjustSoundVolume( [[float]] volume );
 Adjusts the volume of the currently playing attached sound (has no effect on sounds started with [[llTriggerSound]]).
 
-   * [[float]] **volume** – Volume level to set, between 0.0 (silent) and 1.0 (loud).
+* [[float]] **volume** – Volume level to set, between 0.0 (silent) and 1.0 (loud).
 
 ## Caveats
-   * This function causes the script to sleep for 0.1 seconds.
+* This function causes the script to sleep for 0.1 seconds.
 Not work [[llTriggerSound]] and [[llCollisionSound]]
 
 ## Examples
@@ -45,19 +45,19 @@ default
 ## See Also
 ### Functions
 * [[llLinkPlaySound]]
-   * [[llLinkSetSoundQueueing]]
-   * [[llLinkSetSoundRadius]]
-   * [[llLinkStopSound]]
-   * [[llLoopSound]]
-   * [[llLoopSoundMaster]]
-   * [[llLoopSoundSlave]]
-   * [[llPlaySound]]
-   * [[llPlaySoundSlave]]
-   * [[llPreloadSound]]
-   * [[llSetSoundQueueing]]
-   * [[llSetSoundRadius]]
-   * [[llSound]]
-   * [[llSoundPreload]]
-   * [[llStopSound]]
-   * [[llTriggerSound]]
-   * [[llTriggerSoundLimited]]
+* [[llLinkSetSoundQueueing]]
+* [[llLinkSetSoundRadius]]
+* [[llLinkStopSound]]
+* [[llLoopSound]]
+* [[llLoopSoundMaster]]
+* [[llLoopSoundSlave]]
+* [[llPlaySound]]
+* [[llPlaySoundSlave]]
+* [[llPreloadSound]]
+* [[llSetSoundQueueing]]
+* [[llSetSoundRadius]]
+* [[llSound]]
+* [[llSoundPreload]]
+* [[llStopSound]]
+* [[llTriggerSound]]
+* [[llTriggerSoundLimited]]

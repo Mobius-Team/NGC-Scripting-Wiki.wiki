@@ -1,11 +1,11 @@
 # [Function](functions): llSetContentType( [[key]] request_id, [[integer]] content_type );
 Sets the 'Content-Type' header of subsequent HTTP server responses (via [[llHTTPResponse]]) for request_id using the specified content_type (a CONTENT_TYPE_* constant).
 
-   * [[key]] **request_id** – Unique key identifying the incoming HTTP request.
-   * [[integer]] **content_type** – CONTENT_TYPE_* constant representing the Internet media type to use.
+* [[key]] **request_id** – Unique key identifying the incoming HTTP request.
+* [[integer]] **content_type** – CONTENT_TYPE_* constant representing the Internet media type to use.
 
 ## Caveats
-* When using [CONTENT_TYPE_HTML](https://wiki.secondlife.com/wiki/CONTENT_TYPE_HTML), this setting will be ignored unless all of these conditions are met: 
+* When using [[CONTENT_TYPE_HTML]], this setting will be ignored unless all of these conditions are met: 
    1. the web browser is the Second Life client
    1. the user (logged into the SL client viewing the page) is the owner of the object.
    1. the user (logged into the SL client viewing the page) is connected to the region the object is located in
@@ -87,8 +87,8 @@ default
 ### Functions
 * [[llHTTPResponse]]
 ### Events
-* [http_request](https://wiki.secondlife.com/wiki/http_request)
-   * [http_response](https://wiki.secondlife.com/wiki/http_response)
+* [[http_request]]
+* [[http_response]]
 ### Articles
 * [LSL HTTP server](https://wiki.secondlife.com/wiki/LSL_HTTP_server)
-   * [HTML HUD Demo](https://wiki.secondlife.com/wiki/HTML_HUD_Demo)
+* [HTML HUD Demo](https://wiki.secondlife.com/wiki/HTML_HUD_Demo)

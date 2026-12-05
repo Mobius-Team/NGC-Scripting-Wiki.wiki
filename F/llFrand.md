@@ -1,7 +1,7 @@
 # [Function](functions): [[float]] llFrand( [[float]] mag );
 Returns a pseudo-random float in the range [0.0, mag) or (mag, 0.0] depending on the sign of mag. The value is inclusive of 0.0 but exclusive of mag.
 
-   * [[float]] **mag** – Float magnitude of the random range.
+* [[float]] **mag** – Float magnitude of the random range.
 
 ## Caveats
 * The random number generator is not a source of entropy.

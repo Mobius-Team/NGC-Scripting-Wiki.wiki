@@ -24,8 +24,8 @@ default
 ## See Also
 ### Functions
 * [[llSound]] – This function has been deprecated, please use [[llPlaySound]] instead.
-   * [[llPlaySound]]
-   * [[llPlaySoundSlave]]
-   * [[llLoopSound]]
-   * [[llLoopSoundMaster]]
-   * [[llLoopSoundSlave]]
+* [[llPlaySound]]
+* [[llPlaySoundSlave]]
+* [[llLoopSound]]
+* [[llLoopSoundMaster]]
+* [[llLoopSoundSlave]]

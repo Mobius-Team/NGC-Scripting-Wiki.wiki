@@ -23,9 +23,9 @@ default
 ## See Also
 ### Functions
 * [[llGetObjectMass]] – Gets the object mass (in lindograms)
-   * [[llGetForce]] – Gets the objects force
-   * [[llGetOmega]]
-   * [[llGetVel]]
-   * [[llGetTorque]]
-   * [[llGetAccel]]
-   * [[llGetMassMKS]] – Get the mass of an object (in kilograms)
+* [[llGetForce]] – Gets the objects force
+* [[llGetOmega]]
+* [[llGetVel]]
+* [[llGetTorque]]
+* [[llGetAccel]]
+* [[llGetMassMKS]] – Get the mass of an object (in kilograms)

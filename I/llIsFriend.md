@@ -1,10 +1,10 @@
 # [Function](functions): [[integer]] llIsFriend( [[key]] agent_id );
 Returns TRUE if agent_id and the owner of the script are friends, and FALSE otherwise.
 
-   * [[key]] **agent_id** – UUID of the agent to check.
+* [[key]] **agent_id** – UUID of the agent to check.
 
 * If the prim is owned by a group this function behaves identically to [[llSameGroup]]
-* This function will return [FALSE](https://wiki.secondlife.com/wiki/FALSE) under the following edge cases:
+* This function will return [[FALSE]] under the following edge cases:
    * If neither the owner, nor the target agent are in the region.
    * If the agent_id does not specify an agent.
 
@@ -40,4 +40,4 @@ default
 ## See Also
 ### Functions
 * [[llDetectedGroup]]
-   * [[llSameGroup]]
+* [[llSameGroup]]

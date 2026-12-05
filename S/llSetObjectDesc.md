@@ -1,10 +1,10 @@
 # [Function](functions): llSetObjectDesc( [[string]] description );
 Sets the description of the prim containing the script to description (limited to 127 characters).
 
-   * [[string]] **description** – New description string (up to 127 characters).
+* [[string]] **description** – New description string (up to 127 characters).
 
 ## Caveats
-* Changing the object description does not trigger a [changed](https://wiki.secondlife.com/wiki/changed) event.
+* Changing the object description does not trigger a [[changed]] event.
 
 ## Examples
 **Set this prim's description**
@@ -39,5 +39,5 @@ default
 ## See Also
 ### Functions
 * [[llGetObjectDesc]] – Gets the prim description.
-   * [[llGetObjectName]] – Gets the prim name.
-   * [[llSetObjectName]] – Sets the prim name.
+* [[llGetObjectName]] – Gets the prim name.
+* [[llSetObjectName]] – Sets the prim name.

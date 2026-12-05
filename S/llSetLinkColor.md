@@ -1,9 +1,9 @@
 # [Function](functions): llSetLinkColor( [[integer]] link, [[vector]] color, [[integer]] face );
 Sets the Blinn-Phong diffuse RGB color of face on the linked prim link.
 
-   * [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
-   * [[vector]] **color** – Color vector in RGB \<R, G, B> (values from 0.0 to 1.0).
-   * [[integer]] **face** – Face number or ALL_SIDES.
+* [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
+* [[vector]] **color** – Color vector in RGB \<R, G, B> (values from 0.0 to 1.0).
+* [[integer]] **face** – Face number or ALL_SIDES.
 
 ## Caveats
 * llSetLinkColor will have no visible effect on faces with a PBR material. To work on faces both with and without a PBR material, use this snippet: 
@@ -53,15 +53,15 @@ default
 ## See Also
 ### Functions
 * [[llGetAlpha]] – Gets the prim's alpha
-   * [[llSetAlpha]] – Sets the prim's alpha
-   * [[llGetColor]] – Gets the prim's color
-   * [[llSetColor]] – Sets the prim's color
-   * [[llSetLinkAlpha]]
-   * [[llSetLinkTexture]]
-   * [[llSetLinkPrimitiveParams]]
-   * [PRIM_COLOR](https://wiki.secondlife.com/wiki/PRIM_COLOR) – The equivilant parameter for [[llSetPrimitiveParams]]
-   * [PRIM_GLTF_BASE_COLOR](https://wiki.secondlife.com/wiki/PRIM_GLTF_BASE_COLOR) – The equivilant PBR parameter for [[llSetPrimitiveParams]]
+* [[llSetAlpha]] – Sets the prim's alpha
+* [[llGetColor]] – Gets the prim's color
+* [[llSetColor]] – Sets the prim's color
+* [[llSetLinkAlpha]]
+* [[llSetLinkTexture]]
+* [[llSetLinkPrimitiveParams]]
+* [[PRIM_COLOR]] – The equivilant parameter for [[llSetPrimitiveParams]]
+* [[PRIM_GLTF_BASE_COLOR]] – The equivilant PBR parameter for [[llSetPrimitiveParams]]
 ### Events
-* [changed](https://wiki.secondlife.com/wiki/changed) – [CHANGED_COLOR](https://wiki.secondlife.com/wiki/CHANGED_COLOR)
+* [[changed]] – [[CHANGED_COLOR]]
 ### Articles
 * [Color and Scripting](https://wiki.secondlife.com/wiki/Color_and_Scripting)

@@ -1,8 +1,8 @@
 # [Function](functions): llSetForce( [[vector]] force, [[integer]] is_local );
 Applies a constant linear force to a physical object. If local is TRUE, force is applied relative to local coordinates; if FALSE, applied relative to region coordinates.
 
-   * [[vector]] **force** – Directional force vector to apply.
-   * [[integer]] **is_local** – Boolean. If TRUE, force is treated as a local vector; if FALSE, as a global region vector.
+* [[vector]] **force** – Directional force vector to apply.
+* [[integer]] **is_local** – Boolean. If TRUE, force is treated as a local vector; if FALSE, as a global region vector.
 
 Continuous force. [[llApplyImpulse]] has instantaneous push.
 
@@ -27,5 +27,5 @@ default
 ## See Also
 ### Functions
 * [[llSetForceAndTorque]]
-   * [[llSetTorque]]
-   * [[llApplyImpulse]] – Instantaneous force
+* [[llSetTorque]]
+* [[llApplyImpulse]] – Instantaneous force

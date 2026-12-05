@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llSetMemoryLimit( [[integer]] limit );
 Requests that limit bytes are reserved for the script. Returns TRUE on success or FALSE on failure (has no effect in LSO).
 
-   * [[integer]] **limit** – Integer memory limit in bytes to reserve (must be less than the 64KB maximum).
+* [[integer]] **limit** – Integer memory limit in bytes to reserve (must be less than the 64KB maximum).
 
 This function's behavior is dependent upon the VM the script is using. [Mono](https://wiki.secondlife.com/wiki/#Mono) is the new VM, [LSO](https://wiki.secondlife.com/wiki/#LSO) is the old VM.
 
@@ -60,8 +60,8 @@ default
 ## See Also
 ### Functions
 * [[llScriptProfiler]]
-   * [[llGetSPMaxMemory]]
-   * [[llGetMemoryLimit]]
-   * [[llGetFreeMemory]]
-   * [[llGetUsedMemory]]
-   * [[llGetObjectDetails]]
+* [[llGetSPMaxMemory]]
+* [[llGetMemoryLimit]]
+* [[llGetFreeMemory]]
+* [[llGetUsedMemory]]
+* [[llGetObjectDetails]]

@@ -1,7 +1,7 @@
 # [Function](functions): [[vector]] llsRGB2Linear( [[vector]] color );
 Returns a linear RGB colorspace vector converted from the sRGB colorspace argument.
 
-   * [[vector]] **color** – Color vector in the sRGB colorspace to convert.
+* [[vector]] **color** – Color vector in the sRGB colorspace to convert.
 
 Lights in Second Life are specified in LSL as linear red, green blue values in the range (0.0, 1.0). Internally light calculations are performed in the sRGB colorspace.  
 

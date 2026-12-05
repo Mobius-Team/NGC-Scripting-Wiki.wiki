@@ -1,8 +1,8 @@
 # [Function](functions): llLoopSoundMaster( [[string]] sound, [[float]] volume );
 Plays the attached sound looping indefinitely at the specified volume and declares it a Sync Master, forcing slave sounds to synchronize with it.
 
-   * [[string]] **sound** – Name of a sound in the prim's inventory, or a UUID.
-   * [[float]] **volume** – Volume level to set, between 0.0 (silent) and 1.0 (loud).
+* [[string]] **sound** – Name of a sound in the prim's inventory, or a UUID.
+* [[float]] **volume** – Volume level to set, between 0.0 (silent) and 1.0 (loud).
 
 ## Caveats
 * This function is affected by the [[Sound Queueing|llSetSoundQueueing]] property of the parent prim - this means it's possible to queue a slave sound prior to starting a master, without having to use more than one prim as an emitter. (See below).
@@ -94,6 +94,6 @@ default {
 ## See Also
 ### Functions
 * [[llLoopSound]] – Plays a sound attached indefinitely.
-   * [[llLoopSoundSlave]] – Plays a sound attached indefinitely, and declares it as a sync slave.
-   * [[llPlaySoundSlave]] – Plays a sound attached once.
-   * [[llSetSoundQueueing]] – Enables the ability to queue sounds.
+* [[llLoopSoundSlave]] – Plays a sound attached indefinitely, and declares it as a sync slave.
+* [[llPlaySoundSlave]] – Plays a sound attached once.
+* [[llSetSoundQueueing]] – Enables the ability to queue sounds.

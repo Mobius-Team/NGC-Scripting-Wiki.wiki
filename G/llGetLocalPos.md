@@ -43,5 +43,5 @@ SetPositionLocalToCurrentPosition(vector local_position)
 ## See Also
 ### Functions
 * [[llGetRootPosition]] – Gets the root prims global position
-   * [[llGetPos]] – Gets the prims global position
-   * [[llSetPos]] – Sets the prims global position
+* [[llGetPos]] – Gets the prims global position
+* [[llSetPos]] – Sets the prims global position

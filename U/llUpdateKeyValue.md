@@ -2,19 +2,19 @@
 ![Exp](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Exp.png)
 Starts an asynchronous transaction to update the key k to value v inside the experience datastore. If checked is TRUE, the update fails with XP_ERROR_RETRY_UPDATE unless the existing value matches original_value.
 
-   * [[string]] **k** – Key of the key-value pair to update.
-   * [[string]] **v** – New value for the key-value pair.
-   * [[integer]] **checked** – Boolean. If TRUE, requires the existing value to match original_value to complete the update; if FALSE, creates the key if needed.
-   * [[string]] **original_value** – String value to compare against the existing value in the datastore.
+* [[string]] **k** – Key of the key-value pair to update.
+* [[string]] **v** – New value for the key-value pair.
+* [[integer]] **checked** – Boolean. If TRUE, requires the existing value to match original_value to complete the update; if FALSE, creates the key if needed.
+* [[string]] **original_value** – String value to compare against the existing value in the datastore.
 
-If **checked** is set to [TRUE](https://wiki.secondlife.com/wiki/TRUE) then the update will only happen if **original_value** matches the current value in key-value store, otherwise the [dataserver](https://wiki.secondlife.com/wiki/dataserver) will return a failure along with the error [XP_ERROR_RETRY_UPDATE](https://wiki.secondlife.com/wiki/XP_ERROR_RETRY_UPDATE). This can be used to create an in-use flag so that [Atomicity](https://en.wikipedia.org/wiki/Atomicity_(database_systems)) can be achieved.
+If **checked** is set to [[TRUE]] then the update will only happen if **original_value** matches the current value in key-value store, otherwise the [[dataserver]] will return a failure along with the error [[XP_ERROR_RETRY_UPDATE]]. This can be used to create an in-use flag so that [Atomicity](https://en.wikipedia.org/wiki/Atomicity_(database_systems)) can be achieved.
 
 As of Jan 1, 2016 maximum bytes is 1011 for key and 4095 for value for both LSO and Mono scripts.
 
-Using llUpdateKeyValue to update a key that does not exist will not generate [XP_ERROR_KEY_NOT_FOUND](https://wiki.secondlife.com/wiki/XP_ERROR_KEY_NOT_FOUND). Instead, it will generate a new key with the specified value, as if you had used [[llCreateKeyValue]].
+Using llUpdateKeyValue to update a key that does not exist will not generate [[XP_ERROR_KEY_NOT_FOUND]]. Instead, it will generate a new key with the specified value, as if you had used [[llCreateKeyValue]].
 
 ## Caveats
-   * This function requires an [[Experience|Experience-Tools]].
+* This function requires an [[Experience|Experience-Tools]].
 * It is recommended that keys do not contain commas due to [[llKeysKeyValue]] returning keys in CSV format.
 
 ## Examples

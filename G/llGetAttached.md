@@ -38,9 +38,9 @@ This snippet will make a prim invisible when attached, but visible when rezzed u
 ## See Also
 ### Functions
 * [[llAttachToAvatar]]
-   * [[llDetachFromAvatar]]
-   * [[llGetAttachedList]]
-   * [[llGetAttachedListFiltered]]
-   * [[llGetObjectDetails]] – [OBJECT_ATTACHED_POINT](https://wiki.secondlife.com/wiki/OBJECT_ATTACHED_POINT)
+* [[llDetachFromAvatar]]
+* [[llGetAttachedList]]
+* [[llGetAttachedListFiltered]]
+* [[llGetObjectDetails]] – [[OBJECT_ATTACHED_POINT]]
 ### Events
-* [attach](https://wiki.secondlife.com/wiki/attach)
+* [[attach]]

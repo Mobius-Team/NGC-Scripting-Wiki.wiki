@@ -1,8 +1,8 @@
 # [Function](functions): [[string]] llGetInventoryName( [[integer]] type, [[integer]] index );
 Returns the name of the inventory item of the specified type (INVENTORY_*) at the specified inventory index.
 
-   * [[integer]] **type** – INVENTORY_* type constant of the item.
-   * [[integer]] **index** – Index of the item of that type.
+* [[integer]] **type** – INVENTORY_* type constant of the item.
+* [[integer]] **index** – Index of the item of that type.
 
 Inventory items are sorted in alphabetical order (not chronological order).
 
@@ -39,8 +39,8 @@ The maximum number of characters for an object inventory item is currently 63 ch
 ## See Also
 ### Functions
 * [[llGetInventoryAcquireTime]] – Returns the time the item was added to the prim's inventory
-   * [[llGetInventoryNumber]] – Returns the number of items of a specific type in inventory
-   * [[llGetInventoryType]] – Tests to see if an inventory item exists and returns its type.
-   * [[llGetInventoryCreator]] – Returns the inventory item's creator
-   * [[llGetInventoryPermMask]] – Returns the inventory item's permissions
-   * [[llGetInventoryKey]] – Returns the inventory item's [UUID](https://wiki.secondlife.com/wiki/UUID) (if full perm)
+* [[llGetInventoryNumber]] – Returns the number of items of a specific type in inventory
+* [[llGetInventoryType]] – Tests to see if an inventory item exists and returns its type.
+* [[llGetInventoryCreator]] – Returns the inventory item's creator
+* [[llGetInventoryPermMask]] – Returns the inventory item's permissions
+* [[llGetInventoryKey]] – Returns the inventory item's [UUID](https://wiki.secondlife.com/wiki/UUID) (if full perm)

@@ -1,11 +1,11 @@
 # [Function](functions): [[integer]] llGetListEntryType( [[list]] src, [[integer]] index );
 Returns an integer representing the variable type (TYPE_*) of the list entry at index in the list src.
 
-   * [[list]] **src** – Source list containing the element of interest.
-   * [[integer]] **index** – Zero-based index of the entry.
+* [[list]] **src** – Source list containing the element of interest.
+* [[integer]] **index** – Zero-based index of the entry.
 
 ## Caveats
-* If a vector is stored in a list as "<7,5,0>" (as a string type, as opposed to <7,5,0> which is a vector type), its type will be returned as [TYPE_STRING](https://wiki.secondlife.com/wiki/TYPE_STRING), not [TYPE_VECTOR](https://wiki.secondlife.com/wiki/TYPE_VECTOR). The same applies for "1" being returned as a string instead of an integer, etc. There is no easy way to guess what the type should be from a string value.
+* If a vector is stored in a list as "<7,5,0>" (as a string type, as opposed to <7,5,0> which is a vector type), its type will be returned as [[TYPE_STRING]], not [[TYPE_VECTOR]]. The same applies for "1" being returned as a string instead of an integer, etc. There is no easy way to guess what the type should be from a string value.
 
 ## Examples
 ### Example 1
@@ -138,8 +138,8 @@ For a more complex and robust list (de)serializer see [TightListType](https://wi
 ## See Also
 ### Functions
 * [[llList2Float]]
-   * [[llList2Integer]]
-   * [[llList2Key]]
-   * [[llList2Rot]]
-   * [[llList2String]]
-   * [[llList2Vector]]
+* [[llList2Integer]]
+* [[llList2Key]]
+* [[llList2Rot]]
+* [[llList2String]]
+* [[llList2Vector]]

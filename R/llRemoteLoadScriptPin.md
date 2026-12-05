@@ -1,25 +1,25 @@
 # [Function](functions): llRemoteLoadScriptPin( [[key]] target, [[string]] script, [[integer]] pin, [[integer]] running, [[integer]] start_param );
 Copies the script into target, setting it running (if running is TRUE) with the start_param, provided the script owner has modify permissions on target and target's PIN matches pin (set via [[llSetRemoteScriptAccessPin]]).
 
-   * [[key]] **target** – UUID of the target prim in the same region.
-   * [[string]] **script** – Name of the script in the prim's inventory.
-   * [[integer]] **pin** – Integer PIN code (must match the PIN set on the ObjectID via [[llSetRemoteScriptAccessPin]]).
-   * [[integer]] **running** – Boolean. If TRUE, sets the copied script to run immediately; if FALSE, leaves it stopped.
-   * [[integer]] **start_param** – Integer start parameter passed to the copied script (readable via [[llGetStartParameter]]).
+* [[key]] **target** – UUID of the target prim in the same region.
+* [[string]] **script** – Name of the script in the prim's inventory.
+* [[integer]] **pin** – Integer PIN code (must match the PIN set on the ObjectID via [[llSetRemoteScriptAccessPin]]).
+* [[integer]] **running** – Boolean. If TRUE, sets the copied script to run immediately; if FALSE, leaves it stopped.
+* [[integer]] **start_param** – Integer start parameter passed to the copied script (readable via [[llGetStartParameter]]).
 
 Only works if the [script owner](https://wiki.secondlife.com/wiki/LSL_Glossary#script_owner) can modify **target**.
 
 ## Caveats
-   * This function causes the script to sleep for 3 seconds.
+* This function causes the script to sleep for 3 seconds.
 * If **name** is present in the **target** prim's inventory then it is silently replaced.
 * **start_param** only lasts until the script is reset.
 * Only the owner of an attachment can modify it while it is being worn.
    * If **target** is an attachment owned by a different user, regardless of object modify rights granted, this function will silently fail.
 * If **target** is owned by a different user and modify permission has been granted to the script owner via [Edit, delete, or take my objects](http://community.secondlife.com/t5/tkb/articleprintpage/tkb-id/English_KB@tkb/article-id/215), the script owner must be connected to the sim for this function to succeed. 
-* If **pin** fails to match, the error "Task ~Prim~ trying to illegally load script onto task ~Other_Prim~!" is shouted on [DEBUG_CHANNEL](https://wiki.secondlife.com/wiki/DEBUG_CHANNEL). "~Prim~" and "~Other_Prim~" are substituted with the applicable prim names.
-* If **target** is the script's parent (`**target** == [[llGetKey]]()`) then "Unable to add item!" is shouted on [DEBUG_CHANNEL](https://wiki.secondlife.com/wiki/DEBUG_CHANNEL).
+* If **pin** fails to match, the error "Task ~Prim~ trying to illegally load script onto task ~Other_Prim~!" is shouted on [[DEBUG_CHANNEL]]. "~Prim~" and "~Other_Prim~" are substituted with the applicable prim names.
+* If **target** is the script's parent (`target == llGetKey()`) then "Unable to add item!" is shouted on [[DEBUG_CHANNEL]].
 * If the object containing this script is deeded to a group, then script **name** needs transfer permissions; even if **target** is deeded to the same group.
-* When the script is set to run (with **running**, the running checkbox or [[llSetScriptState]]) [state_entry](https://wiki.secondlife.com/wiki/state_entry) will be queued.
+* When the script is set to run (with **running**, the running checkbox or [[llSetScriptState]]) [[state_entry]] will be queued.
 
 ## Examples
 ### Example 1
@@ -215,5 +215,5 @@ default
 ## See Also
 ### Functions
 * [[llSetRemoteScriptAccessPin]] – Used to setup a prim for remote loading
-   * [[llSetScriptState]] – Set a scripts running state
-   * [[llResetOtherScript]] – Reset another script in the prim
+* [[llSetScriptState]] – Set a scripts running state
+* [[llResetOtherScript]] – Reset another script in the prim

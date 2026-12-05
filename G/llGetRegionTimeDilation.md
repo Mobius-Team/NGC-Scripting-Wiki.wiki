@@ -5,7 +5,7 @@ Time dilation is a method the server uses to cope with simulator lag. Physics an
 
 ### Affects
 
-* Intervals of [sensor](https://wiki.secondlife.com/wiki/sensor) events queued as a result of [[llSensorRepeat]].
+* Intervals of [[sensor]] events queued as a result of [[llSensorRepeat]].
 
 It is used as the ratio between the change of script time to that of real world time.
 
@@ -46,5 +46,5 @@ default
 ## See Also
 ### Functions
 * [[llGetRegionFPS]]
-   * [[llGetTime]]
-   * [[llGetAndResetTime]]
+* [[llGetTime]]
+* [[llGetAndResetTime]]

@@ -1,7 +1,7 @@
 # [Function](functions): llLinkStopSound( [[integer]] link );
 Stops the playback of any currently playing attached sound on the linked prim link.
 
-   * [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
+* [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
 
 ## Caveats
 * There is no way to stop a specific sound.
@@ -26,8 +26,8 @@ default
 ## See Also
 ### Functions
 * [[llSound]] – This function has been deprecated, please use [[llPlaySound]] instead.
-   * [[llPlaySound]]
-   * [[llPlaySoundSlave]]
-   * [[llLoopSound]]
-   * [[llLoopSoundMaster]]
-   * [[llLoopSoundSlave]]
+* [[llPlaySound]]
+* [[llPlaySoundSlave]]
+* [[llLoopSound]]
+* [[llLoopSoundMaster]]
+* [[llLoopSoundSlave]]

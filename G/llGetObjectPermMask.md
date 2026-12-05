@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llGetObjectPermMask( [[integer]] group );
 Returns the script's object's permission flags for the specified group.
 
-   * [[integer]] **group** – MASK_* group (e.g., MASK_BASE, MASK_OWNER, MASK_GROUP, MASK_EVERYONE, or MASK_NEXT) to get.
+* [[integer]] **group** – MASK_* group (e.g., MASK_BASE, MASK_OWNER, MASK_GROUP, MASK_EVERYONE, or MASK_NEXT) to get.
 
 ## Examples
 ### Example 1

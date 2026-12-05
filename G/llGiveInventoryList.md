@@ -1,9 +1,9 @@
 # [Function](functions): llGiveInventoryList( [[key]] target, [[string]] folder, [[list]] items );
 Gives the list of inventory items to target as a new folder named folder. If target is an object, the items are passed directly into its inventory and no folder is created. The target must be an agent or an object in the same region.
 
-   * [[key]] **target** – UUID of the target agent or prim in the same region.
-   * [[string]] **folder** – Name of the destination folder to be created (ignored if the target is an object).
-   * [[list]] **items** – The names of the items in the prim's inventory to transfer.
+* [[key]] **target** – UUID of the target agent or prim in the same region.
+* [[string]] **folder** – Name of the destination folder to be created (ignored if the target is an object).
+* [[list]] **items** – The names of the items in the prim's inventory to transfer.
 
 ### target types
 
@@ -16,7 +16,7 @@ Depending upon the type of **target** this function works differently.
    * Does *not* create a folder.
 
 ## Caveats
-   * This function causes the script to sleep for 3 seconds.
+* This function causes the script to sleep for 3 seconds.
 
 ## Examples
 ### Example 1
@@ -118,6 +118,6 @@ default
 ## See Also
 ### Functions
 * [[llGiveInventory]]
-   * [[llGiveAgentInventory]]
+* [[llGiveAgentInventory]]
 ### Events
-* [changed](https://wiki.secondlife.com/wiki/changed)
+* [[changed]]

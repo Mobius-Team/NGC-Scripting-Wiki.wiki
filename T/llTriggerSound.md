@@ -1,8 +1,8 @@
 # [Function](functions): llTriggerSound( [[string]] sound, [[float]] volume );
 Plays specified sound once at volume, centered at the object's current position but not attached (does not move with the object and cannot be stopped or adjusted). Does not affect attached sounds.
 
-   * [[string]] **sound** – Name of a sound in the prim's inventory, or a UUID.
-   * [[float]] **volume** – Volume level to set, between 0.0 (silent) and 1.0 (loud).
+* [[string]] **sound** – Name of a sound in the prim's inventory, or a UUID.
+* [[float]] **volume** – Volume level to set, between 0.0 (silent) and 1.0 (loud).
 
 If the object moves the sound does not move with it.
 
@@ -34,5 +34,5 @@ default
 ## See Also
 ### Functions
 * [[llPlaySound]]
-   * [[llTriggerSoundLimited]]
-   * [[llLinkPlaySound]] – Can be used to trigger sounds in other prims in the linkset.
+* [[llTriggerSoundLimited]]
+* [[llLinkPlaySound]] – Can be used to trigger sounds in other prims in the linkset.

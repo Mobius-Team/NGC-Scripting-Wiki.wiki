@@ -17,4 +17,4 @@ default
 ## See Also
 ### Functions
 * [[llGetLinkKey]]
-   * [[llGetLinkNumber]]
+* [[llGetLinkNumber]]

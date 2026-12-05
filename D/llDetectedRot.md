@@ -1,7 +1,7 @@
 # [Function](functions): [[rotation]] llDetectedRot( [[integer]] number );
 Returns the rotation of the detected object or avatar specified by number, or \<0.0, 0.0, 0.0, 1.0> if number is not a valid offset index.
 
-   * [[integer]] **number** – Index of the detection information.
+* [[integer]] **number** – Index of the detection information.
 
 Returns <0.0, 0.0, 0.0, 1.0> if **number** is not valid sensed object.
 

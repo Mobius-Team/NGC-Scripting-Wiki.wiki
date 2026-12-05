@@ -1,20 +1,20 @@
 # [Function](functions): [[key]] llHTTPRequest( [[string]] url, [[list]] parameters, [[string]] body );
 Sends an HTTP request to the specified url containing body and configured via parameters. Raises an http_response event and returns a key query handle identifying the request.
 
-   * [[string]] **url** – Destination HTTP or HTTPS URL.
-   * [[list]] **parameters** – A list of HTTP_* configuration flags and value pairs, or an HTTPRequestParams dictionary.
-   * [[string]] **body** – String contents of the request body.
+* [[string]] **url** – Destination HTTP or HTTPS URL.
+* [[list]] **parameters** – A list of HTTP_* configuration flags and value pairs, or an HTTPRequestParams dictionary.
+* [[string]] **body** – String contents of the request body.
 
 ## Caveats
 * Spaces, control characters, and other characters that are not allowed in URLs will cause a run time error.
-* The corresponding [http_response](https://wiki.secondlife.com/wiki/http_response) event will be triggered in all scripts in the [prim](https://wiki.secondlife.com/wiki/prim), not just in the requesting script.
-* Requests must fully complete after 60 seconds, or else the response will be thrown away and the [http_response](https://wiki.secondlife.com/wiki/http_response) status code will be 499.
-* The response body is limited to 2048 bytes by default, see [HTTP_BODY_MAXLENGTH](https://wiki.secondlife.com/wiki/HTTP_BODY_MAXLENGTH) above to increase it. If the response is longer, it will be truncated.
+* The corresponding [[http_response]] event will be triggered in all scripts in the [prim](https://wiki.secondlife.com/wiki/prim), not just in the requesting script.
+* Requests must fully complete after 60 seconds, or else the response will be thrown away and the [[http_response]] status code will be 499.
+* The response body is limited to 2048 bytes by default, see [[HTTP_BODY_MAXLENGTH]] above to increase it. If the response is longer, it will be truncated.
 * The request body size (e.g., of POST and PUT requests) is limited only by available script memory. Scripts can hold at most 32k characters in a string, under [Mono](https://wiki.secondlife.com/wiki/Mono), as characters are two bytes each, so, scripts cannot upload over 32k UTF-8 characters
 * Cannot be used to load textures or images from the internet, ~~for more information see [Web Textures](https://wiki.secondlife.com/wiki/Web_Textures)~~.
 * If the accessed site is relying on the LSL script to report [L$](https://wiki.secondlife.com/wiki/L$) transactions, then it **must** check the `X-SecondLife-Shard` header to see if the script is running on the beta grid.
 * Some servers will return a `405` error if you send POST to a file that can't accept metadata, such as a text or HTML file. Make sure you use the GET method to ensure success in any environment.
-* While the HTTP status code from the server is provided to the script, redirect codes such as `302` will result in the redirect being automatically and transparently followed ONLY IF the [HTTP_METHOD](https://wiki.secondlife.com/wiki/HTTP_METHOD) is GET, with the resulting response being returned.  If the [HTTP_METHOD](https://wiki.secondlife.com/wiki/HTTP_METHOD) is anything other than GET then you'll get back an [http_response](https://wiki.secondlife.com/wiki/http_response) with a status code of `302`, but without any way to view the headers, you can't know where you were being redirected to unless that was also included in the body.
+* While the HTTP status code from the server is provided to the script, redirect codes such as `302` will result in the redirect being automatically and transparently followed ONLY IF the [[HTTP_METHOD]] is GET, with the resulting response being returned.  If the [[HTTP_METHOD]] is anything other than GET then you'll get back an [[http_response]] with a status code of `302`, but without any way to view the headers, you can't know where you were being redirected to unless that was also included in the body.
 * The following applies when making a request to a script using HTTP-In:
    * When appending a query string to a cap URL there **MUST** be a trailing slash between the cap guid and the query string token `"?"`. For example: <https://sim3015.aditi.lindenlab.com:12043/cap/a7717681-2c04-e4ac-35e3-1f01c9861322?arg=gra>(https://sim3015.aditi.lindenlab.com:12043/cap/a7717681-2c04-e4ac-35e3-1f01c9861322?arg=gra) will return a 500 HTTP status [Server Error code](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#5xx_Server_Error), but <https://sim3015.aditi.lindenlab.com:12043/cap/a7717681-2c04-e4ac-35e3-1f01c9861322/?arg=gra>(https://sim3015.aditi.lindenlab.com:12043/cap/a7717681-2c04-e4ac-35e3-1f01c9861322/?arg=gra) will succeed.
 * `X-SecondLife-Owner-Name` may return `"(Loading...)"` instead of owner name (still true, 30th of March, 2022)
@@ -33,12 +33,12 @@ The current limits are:
 
 These may change in the future if needed to prevent problems in regions.
 
-It is possible for a large collection of objects or scripts to make many calls to [[llHTTPRequest]] and reach one or more throttles.  When a script calls [[llHTTPRequest]] with a throttle blocking the request, it will return [NULL_KEY](https://wiki.secondlife.com/wiki/NULL_KEY).
+It is possible for a large collection of objects or scripts to make many calls to [[llHTTPRequest]] and reach one or more throttles.  When a script calls [[llHTTPRequest]] with a throttle blocking the request, it will return [[NULL_KEY]].
 
-The calling script must check for the [NULL_KEY](https://wiki.secondlife.com/wiki/NULL_KEY) result and react properly for the script and object to function correctly.  Some things to consider:
+The calling script must check for the [[NULL_KEY]] result and react properly for the script and object to function correctly.  Some things to consider:
 
 * Pause further requests until the throttle clears
-* Do not make any additional [[llHTTPRequest]] calls until enough time has passed for the throttle to reset.    They will fail and continue to return [NULL_KEY](https://wiki.secondlife.com/wiki/NULL_KEY) otherwise.
+* Do not make any additional [[llHTTPRequest]] calls until enough time has passed for the throttle to reset.    They will fail and continue to return [[NULL_KEY]] otherwise.
 * Once reached, the throttles will remain in effect as long as requests continue, but will clear if there is a silent period with no requests at least twice the throttle interval, in the common case 2 * 20 or 40 seconds.‎
 
 Consider how a group of objects behaves.   Developers must consider how multiple objects will interact and how that will affect clearing the throttle.‎
@@ -48,7 +48,7 @@ The [[llHTTPRequest]] throttle is most likely to be an issue with a large number
 If an object waits and still gets a failure, it may be a good idea to increase the time before the next request and/or add a small random value to the wait time. This may help prevent failures caused by large groups of objects acting nearly in unison.
 
 * Object requests are throttled at approximately 25 requests per 20 seconds. This is to support a sustained rate of one per second or a maximum burst of up to 25 every 40 seconds (twice the interval for maximum burst), smaller bursts are recommended. 
-* [NULL_KEY](https://wiki.secondlife.com/wiki/NULL_KEY) is returned if the request is throttled.
+* [[NULL_KEY]] is returned if the request is throttled.
 * See [this thread](http://forums-archive.secondlife.com/139/72/108960/1.html) and [this thread](http://forums-archive.secondlife.com/139/2c/109571/1.html) for older details.
 
 ----
@@ -181,20 +181,20 @@ $regionpos  = $regiontmp[0];
 ```
 
 ## Notes
-If for some reason while using the function [[llHTTPRequest]] or the event [http_response](https://wiki.secondlife.com/wiki/http_response) you are unable to parse a known good RSS feed or some other form of web contents, you will need to work around it outside of Second Life. This is unlikely to change in the near future since checking the headers requires more overhead at the simulator level.
+If for some reason while using the function [[llHTTPRequest]] or the event [[http_response]] you are unable to parse a known good RSS feed or some other form of web contents, you will need to work around it outside of Second Life. This is unlikely to change in the near future since checking the headers requires more overhead at the simulator level.
 
-You may find that some web servers return either a null or a nonsensical result when [[llHTTPRequest]] is used, even though the same URL in a PC web browser returns the expected result. This may be due to the fact that the [[llHTTPRequest]] User Agent string is not recognised by some web servers as it does not contain `"Mozilla"`, which would identify it as a web browser instead of, for example, a [Shoutcast](https://www.shoutcast.com/) or an RSS client. This is also true when the PHP script relies on [$_COOKIE](https://www.php.net/manual/en/reserved.variables.cookies.php). Neither can the function [[llHTTPRequest]] set a cookie nor can the event [http_request](https://wiki.secondlife.com/wiki/http_request) retrieve them.
+You may find that some web servers return either a null or a nonsensical result when [[llHTTPRequest]] is used, even though the same URL in a PC web browser returns the expected result. This may be due to the fact that the [[llHTTPRequest]] User Agent string is not recognised by some web servers as it does not contain `"Mozilla"`, which would identify it as a web browser instead of, for example, a [Shoutcast](https://www.shoutcast.com/) or an RSS client. This is also true when the PHP script relies on [$_COOKIE](https://www.php.net/manual/en/reserved.variables.cookies.php). Neither can the function [[llHTTPRequest]] set a cookie nor can the event [[http_request]] retrieve them.
 
-CGI environments may place the headers into variables by capitalizing the entire name, replacing dashes with underscores, and prefixing the name with `HTTP_`, e.g. `HTTP_X_SECONDLIFE_OBJECT_NAME`. PHP `$_SERVER` variables do this as well, and so does PHP running inside PHP-FPM (as opposed to an Apache module), which is the standard way to configure PHP on non-Apache webservers (such as [https://nginx.org/nginx ]).
+CGI environments may place the headers into variables by capitalizing the entire name, replacing dashes with underscores, and prefixing the name with `HTTP_`, e.g. `HTTP_X_SECONDLIFE_OBJECT_NAME`. PHP `$_SERVER` variables do this as well, and so does PHP running inside PHP-FPM (as opposed to an Apache module), which is the standard way to configure PHP on non-Apache webservers (such as [`nginx`](https://nginx.org/nginx)).
 
 Apache can include the headers in its logs, using the `CustomLog` and `LogFormat` directives.  See [the docs](https://httpd.apache.org/docs/2.4/mod/mod_log_config.html#formats) for details on the syntax.
 
 ## See Also
 ### Functions
 * [[llEscapeURL]]
-   * [[llHTTPResponse]]
-   * [[llUnescapeURL]]
+* [[llHTTPResponse]]
+* [[llUnescapeURL]]
 ### Events
-* [http_response](https://wiki.secondlife.com/wiki/http_response)
+* [[http_response]]
 ### Articles
 * [Simulator IP Addresses](https://wiki.secondlife.com/wiki/Simulator_IP_Addresses)

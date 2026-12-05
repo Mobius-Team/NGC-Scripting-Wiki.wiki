@@ -1,17 +1,17 @@
 # [Function](functions): llSetClickAction( [[integer]] action );
 Sets the action (a CLICK_ACTION_* flag) performed when an avatar left-clicks the prim.
 
-   * [[integer]] **action** – CLICK_ACTION_* flag representing the action to apply.
+* [[integer]] **action** – CLICK_ACTION_* flag representing the action to apply.
 
 When the cursor hovers over the prim, its image changes to reflect the action.
 
 ### Constants
 
 ## Caveats
-* When set in the root of an object the chosen CLICK_ACTION_* will be that for the children also even if they have their own [[llSetClickAction]] set (it will be over-ridden). However (in the case of [touch](https://wiki.secondlife.com/wiki/touch) for example) if the CLICK_ACTION_* is set in the root but not at all in the children (including not having [touch](https://wiki.secondlife.com/wiki/touch) [event](https://wiki.secondlife.com/wiki/event) [script](https://wiki.secondlife.com/wiki/script)s in them (this creates a default [CLICK_ACTION_TOUCH](https://wiki.secondlife.com/wiki/CLICK_ACTION_TOUCH))) the effect of the roots CLICK_ACTION_* is not *seen* but the CLICK_ACTION_* is *used* on clicking. To both use **and see** the correct cursor the CLICK_ACTION_* flags must match in the children and root.
-* If [[llSetClickAction]] is [CLICK_ACTION_PAY](https://wiki.secondlife.com/wiki/CLICK_ACTION_PAY) then you must have a [money](https://wiki.secondlife.com/wiki/money) event, or it will revert to [CLICK_ACTION_NONE](https://wiki.secondlife.com/wiki/CLICK_ACTION_NONE).
-* While this function works or attached objects (click action can be changed), the configured click action of an attachment is ignored by the viewer (with exceptions).  The viewer always* behaves as though an attached object has [CLICK_ACTION_TOUCH](https://wiki.secondlife.com/wiki/CLICK_ACTION_TOUCH) set.
-   * The only exception to the above rule is when the chosen click action is [CLICK_ACTION_DISABLED](https://wiki.secondlife.com/wiki/CLICK_ACTION_DISABLED), which will disable the cursor changing from the standard pointer arrow to the touch pointer.
+* When set in the root of an object the chosen CLICK_ACTION_* will be that for the children also even if they have their own [[llSetClickAction]] set (it will be over-ridden). However (in the case of [[touch]] for example) if the CLICK_ACTION_* is set in the root but not at all in the children (including not having [[touch]] [event](https://wiki.secondlife.com/wiki/event) [script](https://wiki.secondlife.com/wiki/script)s in them (this creates a default [[CLICK_ACTION_TOUCH]])) the effect of the roots CLICK_ACTION_* is not *seen* but the CLICK_ACTION_* is *used* on clicking. To both use **and see** the correct cursor the CLICK_ACTION_* flags must match in the children and root.
+* If [[llSetClickAction]] is [[CLICK_ACTION_PAY]] then you must have a [[money]] event, or it will revert to [[CLICK_ACTION_NONE]].
+* While this function works or attached objects (click action can be changed), the configured click action of an attachment is ignored by the viewer (with exceptions).  The viewer always* behaves as though an attached object has [[CLICK_ACTION_TOUCH]] set.
+   * The only exception to the above rule is when the chosen click action is [[CLICK_ACTION_DISABLED]], which will disable the cursor changing from the standard pointer arrow to the touch pointer.
 * [[llSetClickAction]] has to be called **before** an avatar clicks on an object. Calling it while an avatar is clicking (click & holding) will cause this function to silently fail. You *can* set the click action after an avatar touches an object, but bear in mind that there may be some delay before the given avatar's viewer will update due to ping times, etc.
 
 ## Examples
@@ -143,8 +143,8 @@ default
 ### Functions
 * [[llPassTouches]]
 ### Events
-* [touch_start](https://wiki.secondlife.com/wiki/touch_start)
-   * [touch](https://wiki.secondlife.com/wiki/touch)
-   * [touch_end](https://wiki.secondlife.com/wiki/touch_end)
+* [[touch_start]]
+* [[touch]]
+* [[touch_end]]
 ### Articles
 * Detected

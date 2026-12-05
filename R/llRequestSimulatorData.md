@@ -1,15 +1,15 @@
 # [Function](functions): [[key]] llRequestSimulatorData( [[string]] region, [[integer]] data );
 Asynchronously requests data (using a DATA_SIM_* constant) about the region. Triggers a dataserver event and returns a key query handle.
 
-   * [[string]] **region** – Case-sensitive region name.
-   * [[integer]] **data** – DATA_SIM_* flag of the requested simulator data.
+* [[string]] **region** – Case-sensitive region name.
+* [[integer]] **data** – DATA_SIM_* flag of the requested simulator data.
 
 | **data** Constant | Type | Description |
 | :--- | :--- | :--- |
 
 ## Caveats
-   * This function causes the script to sleep for 1 second.
-* There is no DATA_SIM_MAXPRIMS flag (but `[[llGetEnv]]("region_product_name")` returns the region type). [SVC-4921](https://wiki.secondlife.com/wiki/#SVC-4921)
+* This function causes the script to sleep for 1 second.
+* There is no DATA_SIM_MAXPRIMS flag (but `llGetEnv("region_product_name")` returns the region type). [SVC-4921](https://wiki.secondlife.com/wiki/#SVC-4921)
 
 ## Examples
 ### Example 1
@@ -64,7 +64,7 @@ Global Position in meters
 ## See Also
 ### Functions
 * [[llGetEnv]]
-   * [[llGetParcelDetails]]
-   * [[llGetParcelFlags]]
-   * [[llGetParcelMaxPrims]]
-   * [[llGetParcelPrimCount]]
+* [[llGetParcelDetails]]
+* [[llGetParcelFlags]]
+* [[llGetParcelMaxPrims]]
+* [[llGetParcelPrimCount]]

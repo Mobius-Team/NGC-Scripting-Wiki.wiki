@@ -1,10 +1,10 @@
 # [Function](functions): llPushObject( [[key]] target, [[vector]] impulse, [[vector]] ang_impulse, [[integer]] is_local );
 Applies physical impulse (force) and ang_impulse (rotational force) to the specified target avatar or object.
 
-   * [[key]] **target** – UUID of the target avatar or object in the same region.
-   * [[vector]] **impulse** – Linear impulse vector representing the direction and force of the push.
-   * [[vector]] **ang_impulse** – Angular impulse vector representing the rotational force.
-   * [[integer]] **is_local** – Boolean. If TRUE, forces are applied relative to the target's local axes; if FALSE, relative to region axes.
+* [[key]] **target** – UUID of the target avatar or object in the same region.
+* [[vector]] **impulse** – Linear impulse vector representing the direction and force of the push.
+* [[vector]] **ang_impulse** – Angular impulse vector representing the rotational force.
+* [[integer]] **is_local** – Boolean. If TRUE, forces are applied relative to the target's local axes; if FALSE, relative to region axes.
 
 ## Caveats
 * Only works on land where Push is not restricted or where the script is owned by the land owner.

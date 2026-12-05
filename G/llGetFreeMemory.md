@@ -39,7 +39,7 @@ The amount of free memory is updated only at the start of a server frame, meanin
 ## See Also
 ### Functions
 * [[llGetUsedMemory]]
-   * [[llScriptProfiler]] – A more advanced function for analyzing script performance, and can also measure memory usage over time.
-   * [[llSetMemoryLimit]] – Define a memory limit (lower than the maximum for the appropriate VM).
+* [[llScriptProfiler]] – A more advanced function for analyzing script performance, and can also measure memory usage over time.
+* [[llSetMemoryLimit]] – Define a memory limit (lower than the maximum for the appropriate VM).
 ### Articles
 * [Stack-Heap Collision](https://wiki.secondlife.com/wiki/LSL_Errors#Script_run-time_error:_Stack-Heap_Collision) – [LSL Error](https://wiki.secondlife.com/wiki/LSL_Errors) caused by the script running out of memory.

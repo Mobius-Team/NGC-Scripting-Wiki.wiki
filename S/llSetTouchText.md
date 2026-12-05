@@ -1,7 +1,7 @@
 # [Function](functions): llSetTouchText( [[string]] text );
 Displays the string text instead of 'Touch' in the right-click context menu.
 
-   * [[string]] **text** – Context menu text to display.
+* [[string]] **text** – Context menu text to display.
 
 This is very similar to [[llSetSitText]].
 

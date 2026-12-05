@@ -25,10 +25,10 @@ default
 ## See Also
 ### Functions
 * [[llGetOmega]]
-   * [[llGetVel]]
-   * [[llGetTorque]]
-   * [[llGetMass]]
-   * [[llGetAccel]]
-   * [[llSetForce]]
-   * [[llSetTorque]]
-   * [[llSetForceAndTorque]]
+* [[llGetVel]]
+* [[llGetTorque]]
+* [[llGetMass]]
+* [[llGetAccel]]
+* [[llSetForce]]
+* [[llSetTorque]]
+* [[llSetForceAndTorque]]

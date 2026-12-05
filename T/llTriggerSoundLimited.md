@@ -1,10 +1,10 @@
 # [Function](functions): llTriggerSoundLimited( [[string]] sound, [[float]] volume, [[vector]] top_north_east, [[vector]] bottom_south_west );
 Plays the specified sound once at volume, centered at the object but not attached, restricted to the axis-aligned bounding box defined by the coordinates top_north_east and bottom_south_west.
 
-   * [[string]] **sound** – Name of a sound in the prim's inventory, or a UUID.
-   * [[float]] **volume** – Volume level to set, between 0.0 (silent) and 1.0 (loud).
-   * [[vector]] **top_north_east** – Top-north-east boundary position vector in region coordinates.
-   * [[vector]] **bottom_south_west** – Bottom-south-west boundary position vector in region coordinates.
+* [[string]] **sound** – Name of a sound in the prim's inventory, or a UUID.
+* [[float]] **volume** – Volume level to set, between 0.0 (silent) and 1.0 (loud).
+* [[vector]] **top_north_east** – Top-north-east boundary position vector in region coordinates.
+* [[vector]] **bottom_south_west** – Bottom-south-west boundary position vector in region coordinates.
 
 If the object moves the sound does not move with it.
 
@@ -97,5 +97,5 @@ default
 ## See Also
 ### Functions
 * [[llPlaySound]]
-   * [[llTriggerSound]]
-   * [[llSetSoundRadius]]
+* [[llTriggerSound]]
+* [[llSetSoundRadius]]

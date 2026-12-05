@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llOverMyLand( [[key]] id );
 Returns TRUE if the avatar or object specified by key id is over land owned by the script owner, or FALSE otherwise.
 
-   * [[key]] **id** – UUID of the group, avatar, or object to check.
+* [[key]] **id** – UUID of the group, avatar, or object to check.
 
 On group deeded land the object containing the script must be deeded to the same group. (It is not enough to set the script to the group.)
 

@@ -2,7 +2,7 @@
 Returns a vector representing the camera's current position in region coordinates of the agent who granted PERMISSION_TRACK_CAMERA. Returns ZERO_VECTOR if permissions are not granted.
 
 ## Caveats
-   * Requires the `PERMISSION_TRACK_CAMERA` permission.
+* Requires the `PERMISSION_TRACK_CAMERA` permission.
 * Seems to act weird when the camera gets too far from the agent.
 
 ## Examples
@@ -69,6 +69,6 @@ default
 ## See Also
 ### Functions
 * llGetCameraRot
-   * llSetCameraParams
-   * llSetCameraAtOffset
-   * llSetCameraEyeOffset
+* llSetCameraParams
+* llSetCameraAtOffset
+* llSetCameraEyeOffset

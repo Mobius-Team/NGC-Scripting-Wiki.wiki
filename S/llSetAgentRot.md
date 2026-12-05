@@ -1,8 +1,8 @@
 # [Function](functions): llSetAgentRot( [[rotation]] rot, [[integer]] flags );
 Sets the rotation of the avatar to rot, controlled by flags.
 
-   * [[rotation]] **rot** – Target rotation to turn the avatar to face.
-   * [[integer]] **flags** – Flags to configure the rotation behavior.
+* [[rotation]] **rot** – Target rotation to turn the avatar to face.
+* [[integer]] **flags** – Flags to configure the rotation behavior.
 
 This function turns the avatar to face the direction indicated by **rot**.
 

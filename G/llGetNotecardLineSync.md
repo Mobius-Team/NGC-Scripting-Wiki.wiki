@@ -1,26 +1,26 @@
 # [Function](functions): [[string]] llGetNotecardLineSync( [[string]] name, [[integer]] line );
 Synchronously reads the text of line in the notecard name from the region's cache, without raising a dataserver event. Returns NAK if the notecard is not cached, or EOF if line is past the end of the notecard.
 
-   * [[string]] **name** – Name of the notecard in the prim's inventory, or a UUID.
-   * [[integer]] **line** – Index of the line to read.
+* [[string]] **name** – Name of the notecard in the prim's inventory, or a UUID.
+* [[integer]] **line** – Index of the line to read.
 
 This function returns a string containing the requested line from a notecard in prim inventory, without the need for an asynchronous dataserver event, if the notecard is cached/known in its entirety by the simulator. This speeds up acessing notecard lines tremendously, and allows for near instantaneous random access.
 
-If the notecard does not exist it returns the constant [NAK](https://wiki.secondlife.com/wiki/NAK) and will shout a message to the debug channel.  If the notecard has not been previously cached on the simulator it will return the [NAK](https://wiki.secondlife.com/wiki/NAK) constant.
+If the notecard does not exist it returns the constant [[NAK]] and will shout a message to the debug channel.  If the notecard has not been previously cached on the simulator it will return the [[NAK]] constant.
 
 Notecards are cached into a fixed-size buffer, with the oldest (least-recently read) notecard getting removed first. It is not safe to assume a notecard has been previously cached. Data for a previously cached notecard may be dropped from the cache at any time, especially on a busy server.
 
-Returns [EOF](https://wiki.secondlife.com/wiki/EOF) if **line** is past the end of the notecard.
+Returns [[EOF]] if **line** is past the end of the notecard.
 
 ## Caveats
-* If notecard contains embedded inventory items (such as textures and landmarks), [EOF](https://wiki.secondlife.com/wiki/EOF) will be returned, regardless of the line requested.
+* If notecard contains embedded inventory items (such as textures and landmarks), [[EOF]] will be returned, regardless of the line requested.
 * If the requested line is longer than 1024 bytes (*not* characters), [[llGetNotecardLineSync]] will only return the first 1024 *bytes* of the line.
    * To check that the returned line has not been truncated, use the example snippet on [[llStringToBase64]] to check the number of bytes returned by [[llGetNotecardLineSync]]. If the string is exactly 1024 bytes, it *may* have been truncated.
       * Do not use [[llStringLength]] for this, because strings in LSL support multi-byte characters (UTF-8 for LSL-2, UTF-16 for Mono).
-* A [dataserver](https://wiki.secondlife.com/wiki/dataserver) event does **not** get raised. Therefore, other scripts in the linkset are unaware of the processed notecard lines.
-* Since this function does not idle the script while waiting for a [dataserver](https://wiki.secondlife.com/wiki/dataserver) event, garbage collection will not run while loading an entire notecard by calling llGetNotecardLineSync in a loop. For large notecards, you can quickly run out of free memory, even if you overwrite each line as you read it.
-   * This does not occur with [[llGetNotecardLine]], which runs garbage collection while waiting for the [dataserver](https://wiki.secondlife.com/wiki/dataserver) event.
-   * This can be mitigated using [timer](https://wiki.secondlife.com/wiki/timer)s (any length will do), but not [[llSleep]], which also blocks garbage collection.
+* A [[dataserver]] event does **not** get raised. Therefore, other scripts in the linkset are unaware of the processed notecard lines.
+* Since this function does not idle the script while waiting for a [[dataserver]] event, garbage collection will not run while loading an entire notecard by calling llGetNotecardLineSync in a loop. For large notecards, you can quickly run out of free memory, even if you overwrite each line as you read it.
+   * This does not occur with [[llGetNotecardLine]], which runs garbage collection while waiting for the [[dataserver]] event.
+   * This can be mitigated using [[timer]]s (any length will do), but not [[llSleep]], which also blocks garbage collection.
 
 ## Examples
 ### Example 1
@@ -64,7 +64,7 @@ default
 }
 ```
 ### Example 2
-Following example to call a normal [dataserver](https://wiki.secondlife.com/wiki/dataserver) notecard read using [[llGetNotecardLine]] if llGetNotecardlineSync fails with a NAK.  Keep in mind to clear any lists you are reading data into when using the following example to keep from corrupting the integrity of the list data.
+Following example to call a normal [[dataserver]] notecard read using [[llGetNotecardLine]] if llGetNotecardlineSync fails with a NAK.  Keep in mind to clear any lists you are reading data into when using the following example to keep from corrupting the integrity of the list data.
 
 ```LSL
 // llGetNotecardLineSync example with fall back to the old dataserver read
@@ -175,4 +175,4 @@ default {
 ## See Also
 ### Functions
 * [[llGetNumberOfNotecardLines]]
-   * [[llGetNotecardLine]]
+* [[llGetNotecardLine]]

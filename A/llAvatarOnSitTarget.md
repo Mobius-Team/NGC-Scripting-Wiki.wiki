@@ -114,10 +114,10 @@ state sitting
 ## See Also
 ### Functions
 * [[llAvatarOnLinkSitTarget]]
-   * [[llSitTarget]]
-   * [[llLinkSitTarget]]
-   * [[llGetLinkKey]]
+* [[llSitTarget]]
+* [[llLinkSitTarget]]
+* [[llGetLinkKey]]
 ### Events
-* [changed](https://wiki.secondlife.com/wiki/changed)
+* [[changed]]
 ### Articles
-* [CHANGED_LINK](https://wiki.secondlife.com/wiki/CHANGED_LINK)
+* [[CHANGED_LINK]]

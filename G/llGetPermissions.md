@@ -60,6 +60,6 @@ default
 ## See Also
 ### Functions
 * [[llGetPermissionsKey]] – Get the avatar who granted permissions.
-   * [[llRequestPermissions]] – Request permissions
+* [[llRequestPermissions]] – Request permissions
 ### Events
-* [run_time_permissions](https://wiki.secondlife.com/wiki/run_time_permissions) – Permission receiver event
+* [[run_time_permissions]] – Permission receiver event

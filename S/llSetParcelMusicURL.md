@@ -1,12 +1,12 @@
 # [Function](functions): llSetParcelMusicURL( [[string]] url );
 Sets the streaming audio (music) URL for the parcel containing the object. The object owner must match the landowner or land group.
 
-   * [[string]] **url** – Streaming audio URL string.
+* [[string]] **url** – Streaming audio URL string.
 
 The object owner must also be the land owner. If the land is deeded to a group the object will need to be deeded to the same group for this function to work.
 
 ## Caveats
-   * This function causes the script to sleep for 2 seconds.
+* This function causes the script to sleep for 2 seconds.
 
 ## Examples
 ### Example 1

@@ -1,14 +1,14 @@
 # [Function](functions): llMapDestination( [[string]] simname, [[vector]] pos, [[vector]] look_at );
 Opens the world map for the avatar touching or wearing the object, centered on simname with pos highlighted. Only works for attached scripts or during touch events. Note: look_at currently has no effect.
 
-   * [[string]] **simname** – Name of the target simulator region.
-   * [[vector]] **pos** – Position vector in region coordinates to highlight.
-   * [[vector]] **look_at** – Position in local coordinates (currently unused/ignored).
+* [[string]] **simname** – Name of the target simulator region.
+* [[vector]] **pos** – Position vector in region coordinates to highlight.
+* [[vector]] **look_at** – Position in local coordinates (currently unused/ignored).
 
 (NOTE: **look_at** currently does nothing)
 
 ## Caveats
-   * This function causes the script to sleep for 1 second.
+* This function causes the script to sleep for 1 second.
 * if **simname** is omitted or invalid, the map will open centered on object, but **pos** will not be highlighted. Since this function requests the client to perform a task, there is no way for script to know if it has failed.
 
 ## Examples
@@ -54,4 +54,4 @@ default
 ## See Also
 ### Functions
 * [[llRequestInventoryData]]
-   * [[llMapBeacon]]
+* [[llMapBeacon]]

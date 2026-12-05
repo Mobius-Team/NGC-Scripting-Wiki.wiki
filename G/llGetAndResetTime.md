@@ -28,5 +28,5 @@ default
 ## See Also
 ### Functions
 * [[llResetTime]]
-   * [[llGetTime]]
-   * [[llGetRegionTimeDilation]]
+* [[llGetTime]]
+* [[llGetRegionTimeDilation]]

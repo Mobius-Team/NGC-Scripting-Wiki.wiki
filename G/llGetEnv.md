@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llGetEnv( [[string]] name );
 Returns a string containing the requested regional data specified by name.
 
-   * [[string]] **name** – Name of the regional data to request (unrecognized strings return an empty string).
+* [[string]] **name** – Name of the regional data to request (unrecognized strings return an empty string).
 
 Note that the value returned is a string, you may need to cast it to an integer for use in calculations.
 
@@ -69,7 +69,7 @@ Note that the value returned is a string, you may need to cast it to an integer 
    * Get the range for shouted chat in the region.
    * *| Type to typecast to:* Yes
 * "region_rating"
-   * Get the maturity rating of the region.  Same as [DATA_SIM_RATING](https://wiki.secondlife.com/wiki/DATA_SIM_RATING) from [[llRequestSimulatorData]].
+   * Get the maturity rating of the region.  Same as [[DATA_SIM_RATING]] from [[llRequestSimulatorData]].
    * *| Type to typecast to:* No
 * "grid"
    * Get the [grid](https://wiki.secondlife.com/wiki/Land#Grid) the region is running on.
@@ -128,5 +128,5 @@ default
 ## See Also
 ### Functions
 * [[llRequestSimulatorData]]
-   * [[llGetSimulatorHostname]]
-   * [[llGetRegionFlags]]
+* [[llGetSimulatorHostname]]
+* [[llGetRegionFlags]]

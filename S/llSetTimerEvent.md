@@ -1,7 +1,7 @@
 # [Function](functions): llSetTimerEvent( [[float]] sec );
 Sets a timer to trigger a timer event periodically every sec seconds. Passing 0.0 stops further timer events.
 
-   * [[float]] **sec** – Interval in seconds between timer events (0.0 to disable).
+* [[float]] **sec** – Interval in seconds between timer events (0.0 to disable).
 
 ## Caveats
 * The time between timer events can be longer, this is caused by:
@@ -11,7 +11,7 @@ Sets a timer to trigger a timer event periodically every sec seconds. Passing 0.
 * The timer persists across state changes, but gets removed when the script is reset. So if you change to a state that has a timer() event, with the timer still running, it will fire in the new state.
 * Setting a new timer replaces the old timer and resets the timer clock.
    * If you repeatedly call this function at some interval less than **sec** the timer event will never fire.
-* The [timer](https://wiki.secondlife.com/wiki/timer) event is not an interrupt, it will not pause the execution of the currently running event to execute the timer. The current event must finish executing before the timer executes.
+* The [[timer]] event is not an interrupt, it will not pause the execution of the currently running event to execute the timer. The current event must finish executing before the timer executes.
 
 ## Examples
 ### Example 1
@@ -123,7 +123,7 @@ default
 ## See Also
 ### Functions
 * [[llSensorRepeat]]
-   * [[llGetRegionTimeDilation]]
-   * [[llGetTime]]
+* [[llGetRegionTimeDilation]]
+* [[llGetTime]]
 ### Events
-* [timer](https://wiki.secondlife.com/wiki/timer)
+* [[timer]]

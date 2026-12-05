@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llGetAgentLanguage( [[key]] avatar );
 Returns a string representing the language code of the preferred interface language set by the avatar.
 
-   * [[key]] **avatar** – UUID of the avatar in the same region.
+* [[key]] **avatar** – UUID of the avatar in the same region.
 
 * If the viewer is set to "System Default" the possible return may not be in this list. See [List of ISO 639-1 codes](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) for reference.
    * The value can also be modified by directly editing the settings.xml file or with debug settings. So the value returned by llGetAgentLanguage may not be an ISO 639-1 value at all.

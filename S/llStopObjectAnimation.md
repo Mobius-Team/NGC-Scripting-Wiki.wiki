@@ -1,7 +1,7 @@
 # [Function](functions): llStopObjectAnimation( [[string]] anim );
 Stops the specified animation anim (inventory, built-in, or UUID) on the rigged mesh object associated with the current script.
 
-   * [[string]] **anim** – Name of the animation in the prim's inventory, the UUID of the animation, or the built-in animation name.
+* [[string]] **anim** – Name of the animation in the prim's inventory, the UUID of the animation, or the built-in animation name.
 
 ## Examples
 ### Example 1
@@ -33,4 +33,4 @@ Animated objects work by associating a skeleton with a linkset containing one or
 ## See Also
 ### Functions
 * [[llStartObjectAnimation]] – Start playing an animation in the current object
-   * [[llGetObjectAnimationNames]] – List currently playing animations in the current object
+* [[llGetObjectAnimationNames]] – List currently playing animations in the current object

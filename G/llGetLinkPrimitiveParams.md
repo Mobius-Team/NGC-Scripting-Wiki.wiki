@@ -1,13 +1,13 @@
 # [Function](functions): [[list]] llGetLinkPrimitiveParams( [[integer]] link, [[list]] params );
 Returns a list of primitive parameters requested in params for the linked prim specified by link (equivalent to [[llGetPrimitiveParams]]).
 
-   * [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag to retrieve parameters from.
-   * [[list]] **params** – A list of PRIM_* flags specifying the attributes to retrieve.
+* [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag to retrieve parameters from.
+* [[list]] **params** – A list of PRIM_* flags specifying the attributes to retrieve.
 
 ## Caveats
-* [PRIM_LINK_TARGET](https://wiki.secondlife.com/wiki/PRIM_LINK_TARGET) is a special parameter which can be inserted to perform actions on multiple prims on the linkset with one call.
+* [[PRIM_LINK_TARGET]] is a special parameter which can be inserted to perform actions on multiple prims on the linkset with one call.
    * Passing 0 (zero) as the link number in the formal link parameter on a linked object will return an empty list.
-* The legacy value of [PRIM_TYPE](https://wiki.secondlife.com/wiki/PRIM_TYPE), 1 (which is often referred to as PRIM_TYPE_LEGACY), is not supported by this function as a flag.
+* The legacy value of [[PRIM_TYPE]], 1 (which is often referred to as PRIM_TYPE_LEGACY), is not supported by this function as a flag.
 
 ## Examples
 ### Example 1
@@ -146,6 +146,6 @@ list GetLinkPrimitiveParams(integer link, list input)
 ## See Also
 ### Functions
 * [[llSetPrimitiveParams]] – Set many primitive parameters
-   * [[llSetLinkPrimitiveParams]] – Set parameters on other prims in linkset
-   * [[llSetLinkPrimitiveParamsFast]] – Set parameters on other prims in linkset without sleep
-   * [[llGetObjectDetails]]
+* [[llSetLinkPrimitiveParams]] – Set parameters on other prims in linkset
+* [[llSetLinkPrimitiveParamsFast]] – Set parameters on other prims in linkset without sleep
+* [[llGetObjectDetails]]

@@ -1,15 +1,15 @@
 # [Function](functions): llTeleportAgentGlobalCoords( [[key]] agent, [[vector]] global_coordinates, [[vector]] region_coordinates, [[vector]] look_at );
 Teleports the owning agent (who must grant PERMISSION_TELEPORT) to region_coordinates within a target region specified by global_coordinates. Upon landing, the agent faces the direction look_at. Can only teleport the owner.
 
-   * [[key]] **agent** – UUID of the owning avatar to teleport.
-   * [[vector]] **global_coordinates** – Global coordinates vector of the target region (obtained via [[llRequestSimulatorData]]).
-   * [[vector]] **region_coordinates** – Target coordinates vector within the destination region.
-   * [[vector]] **look_at** – Position vector within the region (or unit direction vector if out of region) that the agent faces upon landing.
+* [[key]] **agent** – UUID of the owning avatar to teleport.
+* [[vector]] **global_coordinates** – Global coordinates vector of the target region (obtained via [[llRequestSimulatorData]]).
+* [[vector]] **region_coordinates** – Target coordinates vector within the destination region.
+* [[vector]] **look_at** – Position vector within the region (or unit direction vector if out of region) that the agent faces upon landing.
 
 The combination of [[llRequestSimulatorData]] and [[llTeleportAgentGlobalCoords]] allows agents to be teleported to regions by region name.
 
 ## Caveats
-   * Requires the `PERMISSION_TELEPORT` permission.
+* Requires the `PERMISSION_TELEPORT` permission.
 * **This function can only teleport the owner of the object** (unless part of an [Experience](https://wiki.secondlife.com/wiki/Category:Experience_Tools)).
 * Teleports are throttled
 * This function cannot be used in a script in an object attached using [[llAttachToAvatarTemp]].
@@ -184,4 +184,4 @@ default
 ## See Also
 ### Functions
 * [[llRequestSimulatorData]] – Useful for requesting simulator position
-   * [[llTeleportAgent]] – Teleporting agents to a landmark or position in the region.
+* [[llTeleportAgent]] – Teleporting agents to a landmark or position in the region.

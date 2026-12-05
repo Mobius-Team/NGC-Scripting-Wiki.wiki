@@ -2,15 +2,15 @@
 ![Exp](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Exp.png)
 Starts an asynchronous transaction to create a key-value pair (k and v) associated with the script's experience. Returns a key query handle for the dataserver event. Fails with XP_ERROR_STORAGE_EXCEPTION if the key already exists.
 
-   * [[string]] **k** – Unique key name for the key-value pair.
-   * [[string]] **v** – Value for the key-value pair (maximum 2047 characters, or 4095 characters if using Mono).
+* [[string]] **k** – Unique key name for the key-value pair.
+* [[string]] **v** – Value for the key-value pair (maximum 2047 characters, or 4095 characters if using Mono).
 
-If the key already exists the [dataserver](https://wiki.secondlife.com/wiki/dataserver) will return a failure along with the error [XP_ERROR_STORAGE_EXCEPTION](https://wiki.secondlife.com/wiki/XP_ERROR_STORAGE_EXCEPTION).
+If the key already exists the [[dataserver]] will return a failure along with the error [[XP_ERROR_STORAGE_EXCEPTION]].
 
 As of Jan 1, 2016 maximum bytes is 1011 for key and 4095 for value for both LSO and Mono scripts.
 
 ## Caveats
-   * This function requires an [[Experience|Experience-Tools]].
+* This function requires an [[Experience|Experience-Tools]].
 * It is recommended that keys do not contain commas due to [[llKeysKeyValue]] returning keys in CSV format.
 
 ## Examples

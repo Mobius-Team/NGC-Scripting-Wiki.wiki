@@ -39,4 +39,4 @@ default
 ## See Also
 ### Functions
 * [[llGetSimulatorHostname]] – Gets the hostname of the server
-   * [[llGetRegionTimeDilation]] – Gets the region time dilation
+* [[llGetRegionTimeDilation]] – Gets the region time dilation

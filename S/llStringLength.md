@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llStringLength( [[string]] str );
 Returns the number of unicode codepoints in the string.
 
-   * [[string]] **str** – String to measure.
+* [[string]] **str** – String to measure.
 
 ## Caveats
 * The index of the last character is not equal to the string length.

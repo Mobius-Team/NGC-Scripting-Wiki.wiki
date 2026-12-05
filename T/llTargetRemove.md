@@ -1,7 +1,7 @@
 # [Function](functions): llTargetRemove( [[integer]] handle );
 Removes the positional target specified by the integer handle registered with [[llTarget]].
 
-   * [[integer]] **handle** – Integer target handle returned by [[llTarget]] to remove.
+* [[integer]] **handle** – Integer target handle returned by [[llTarget]] to remove.
 
 ## Examples
 ### Example 1
@@ -40,8 +40,8 @@ default
 ## See Also
 ### Functions
 * [[llTarget]]
-   * [[llRotTarget]]
-   * [[llRotTargetRemove]]
+* [[llRotTarget]]
+* [[llRotTargetRemove]]
 ### Events
-* [at_target](https://wiki.secondlife.com/wiki/at_target)
-   * [not_at_target](https://wiki.secondlife.com/wiki/not_at_target)
+* [[at_target]]
+* [[not_at_target]]

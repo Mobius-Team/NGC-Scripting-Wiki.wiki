@@ -1,7 +1,7 @@
 # [Function](functions): [[vector]] llGetTextureOffset( [[integer]] face );
 Returns a vector containing the texture offsets of face in the X (horizontal U) and Y (vertical V) components (Z is unused).
 
-   * [[integer]] **face** – Face number or ALL_SIDES.
+* [[integer]] **face** – Face number or ALL_SIDES.
 
 ## Examples
 ### Example 1
@@ -32,4 +32,4 @@ float v = offsetVec.y;
 ## See Also
 ### Functions
 * [[llOffsetTexture]]
-   * [[llGetNumberOfSides]]
+* [[llGetNumberOfSides]]

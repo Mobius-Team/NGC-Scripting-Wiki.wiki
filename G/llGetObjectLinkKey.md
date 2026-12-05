@@ -1,12 +1,12 @@
 # [Function](functions): [[key]] llGetObjectLinkKey( [[key]] object_id, [[integer]] link );
 Returns the key (UUID) of the linked child prim specified by link within the linkset identified by object_id.
 
-   * [[key]] **object_id** – UUID of the target prim or linkset.
-   * [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag of the prim to retrieve.
+* [[key]] **object_id** – UUID of the target prim or linkset.
+* [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag of the prim to retrieve.
 
 ## Examples
 ### Example 1
-Drag this script on to linked and unlinked prims, with avatars sitting or not, to see how llGetLinkKey relates to [[llGetKey]], [[llGetLinkNumber]], [[llGetNumberOfPrims]], [LINK_ROOT](https://wiki.secondlife.com/wiki/LINK_ROOT), etc.
+Drag this script on to linked and unlinked prims, with avatars sitting or not, to see how llGetLinkKey relates to [[llGetKey]], [[llGetLinkNumber]], [[llGetNumberOfPrims]], [[LINK_ROOT]], etc.
 
 ```LSL
 // Return the name of a link num else the empty string.
@@ -73,4 +73,4 @@ default
 ## See Also
 ### Functions
 * [[llGetKey]]
-   * [[llGetLinkName]]
+* [[llGetLinkName]]

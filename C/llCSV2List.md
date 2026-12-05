@@ -1,7 +1,7 @@
 # [Function](functions): [[list]] llCSV2List( [[string]] src );
 Parses the comma-separated string src and returns it as a list.
 
-   * [[string]] **src** – String of comma-separated values to parse.
+* [[string]] **src** – String of comma-separated values to parse.
 
 ### Vectors & Rotations
 
@@ -17,12 +17,12 @@ The function makes no assumptions about what the list entry types should be, all
 
 | Target | Code | Description |
 | :--- | :--- | :--- |
-| [[integer]] | `(integer)[[llList2String]](mlist, mint)` | [[llList2Integer]] does not support the hex format |
-| [[float]] | `(float)[[llList2String]](mlist, mint)` | [[llList2Float]] does not support the scientific or hexadecimal notations |
-| [[string]] | `[[llList2String]](mlist, mint)` | Always Safe |
-| [[key]] | `[[llList2Key]](mlist, mint)` | Always Safe |
-| [[vector]] | `(vector)[[llList2String]](mlist, mint)` | [[llList2Vector]] will return a zero vector |
-| [[rotation]] | `(rotation)[[llList2String]](mlist, mint)` | [[llList2Rot]] will return a zero rotation |
+| [[integer]] | `(integer)llList2String(mlist, mint)` | [[llList2Integer]] does not support the hex format |
+| [[float]] | `(float)llList2String(mlist, mint)` | [[llList2Float]] does not support the scientific or hexadecimal notations |
+| [[string]] | `llList2String(mlist, mint)` | Always Safe |
+| [[key]] | `llList2Key(mlist, mint)` | Always Safe |
+| [[vector]] | `(vector)llList2String(mlist, mint)` | [[llList2Vector]] will return a zero vector |
+| [[rotation]] | `(rotation)llList2String(mlist, mint)` | [[llList2Rot]] will return a zero rotation |
 
 ### Whitespace
 
@@ -70,8 +70,8 @@ To use separators other than commas (especially if you can't predict when a user
 ## See Also
 ### Functions
 * [[llList2CSV]]
-   * [[llDumpList2String]]
-   * [[llParseString2List]]
-   * [[llParseStringKeepNulls]]
+* [[llDumpList2String]]
+* [[llParseString2List]]
+* [[llParseStringKeepNulls]]
 ### Articles
 * [Typecast](https://wiki.secondlife.com/wiki/Typecast)

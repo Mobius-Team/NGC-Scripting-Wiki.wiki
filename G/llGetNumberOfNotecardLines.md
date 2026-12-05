@@ -1,10 +1,10 @@
 # [Function](functions): [[key]] llGetNumberOfNotecardLines( [[string]] name );
 Asynchronously requests the number of lines in the notecard name. Returns a key query handle for the dataserver event.
 
-   * [[string]] **name** – Name of the notecard in the prim's inventory, or a UUID.
+* [[string]] **name** – Name of the notecard in the prim's inventory, or a UUID.
 
 ## Caveats
-   * This function causes the script to sleep for 0.1 seconds.
+* This function causes the script to sleep for 0.1 seconds.
 * If notecard contains embedded inventory items (such as textures and landmarks), invalid data will be returned.
 
 ## Examples
@@ -111,4 +111,4 @@ default
 ### Functions
 * [[llGetNotecardLine]]
 ### Events
-* [dataserver](https://wiki.secondlife.com/wiki/dataserver)
+* [[dataserver]]

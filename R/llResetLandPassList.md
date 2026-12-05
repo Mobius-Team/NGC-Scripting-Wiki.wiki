@@ -2,7 +2,7 @@
 Removes all residents from the land parcel's access/pass list.
 
 ## Caveats
-   * This function causes the script to sleep for 0.1 seconds.
+* This function causes the script to sleep for 0.1 seconds.
 
 ## Examples
 ### Example 1
@@ -100,7 +100,7 @@ default
 ## See Also
 ### Functions
 * [[llAddToLandBanList]]
-   * [[llAddToLandPassList]]
-   * [[llRemoveFromLandBanList]]
-   * [[llRemoveFromLandPassList]]
-   * [[llResetLandBanList]]
+* [[llAddToLandPassList]]
+* [[llRemoveFromLandBanList]]
+* [[llRemoveFromLandPassList]]
+* [[llResetLandBanList]]

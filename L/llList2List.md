@@ -1,9 +1,9 @@
 # [Function](functions): [[list]] llList2List( [[list]] src, [[integer]] start_index, [[integer]] end_index );
 Returns a new list containing the subset of entries from src within the inclusive range specified by the start and end indices. Negative indices count backward from the end.
 
-   * [[list]] **src** – Source list to slice.
-   * [[integer]] **start_index** – Zero-based start index (inclusive).
-   * [[integer]] **end_index** – Zero-based end index (inclusive).
+* [[list]] **src** – Source list to slice.
+* [[integer]] **start_index** – Zero-based start index (inclusive).
+* [[integer]] **end_index** – Zero-based end index (inclusive).
 
 ## Examples
 ### Example 1
@@ -44,6 +44,6 @@ default
 ## See Also
 ### Functions
 * [[llList2ListStrided]] – Similar function for strided lists.
-   * [[llDeleteSubList]]
-   * [[llListInsertList]]
-   * [[llListReplaceList]]
+* [[llDeleteSubList]]
+* [[llListInsertList]]
+* [[llListReplaceList]]

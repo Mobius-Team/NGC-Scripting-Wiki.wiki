@@ -1,8 +1,8 @@
 # [Function](functions): [[integer]] llRotTarget( [[rotation]] rot, [[float]] error );
 Registers the rotation rot with a leeway tolerance error (in radians) as a target, triggering at_rot_target and not_at_rot_target events. Returns an integer handle to unregister the target via [[llRotTargetRemove]].
 
-   * [[rotation]] **rot** – Target rotation to track.
-   * [[float]] **error** – Tolerance angle in radians defining when the target rotation is considered reached.
+* [[rotation]] **rot** – Target rotation to track.
+* [[float]] **error** – Tolerance angle in radians defining when the target rotation is considered reached.
 
 A similar function exists for positions: [[llTarget]]
 
@@ -65,8 +65,8 @@ state rotatestate
 ## See Also
 ### Functions
 * [[llRotTargetRemove]] – Cancel a target rotation
-   * [[llTarget]] – Register a target position
-   * [[llTargetRemove]] – Cancel a target position
+* [[llTarget]] – Register a target position
+* [[llTargetRemove]] – Cancel a target position
 ### Events
-* [at_rot_target](https://wiki.secondlife.com/wiki/at_rot_target) [not_at_rot_target](https://wiki.secondlife.com/wiki/not_at_rot_target) – rotational target events
-   * [at_target](https://wiki.secondlife.com/wiki/at_target) [not_at_target](https://wiki.secondlife.com/wiki/not_at_target) – positional target events
+* [[at_rot_target]] [[not_at_rot_target]] – rotational target events
+* [[at_target]] [[not_at_target]] – positional target events

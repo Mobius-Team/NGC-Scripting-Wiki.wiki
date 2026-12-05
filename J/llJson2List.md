@@ -1,7 +1,7 @@
 # [Function](functions): [[list]] llJson2List( [[string]] src );
 Parses the JSON string src and returns a list representing its top-level elements.
 
-   * [[string]] **src** – JSON string to parse.
+* [[string]] **src** – JSON string to parse.
 
 See [Json_usage_in_LSL](https://wiki.secondlife.com/wiki/Json_usage_in_LSL)
 * If the json represents a single item (number, string, true, false or null) then a list with 1 item will be returned.
@@ -37,8 +37,8 @@ default
 ## See Also
 ### Functions
 * [[llList2Json]]
-   * [[llJsonGetValue]]
-   * [[llJsonSetValue]]
-   * [[llJsonValueType]]
+* [[llJsonGetValue]]
+* [[llJsonSetValue]]
+* [[llJsonValueType]]
 ### Articles
 * [Typecast](https://wiki.secondlife.com/wiki/Typecast)

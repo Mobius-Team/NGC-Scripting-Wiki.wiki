@@ -41,4 +41,4 @@ default
 ## See Also
 ### Functions
 * [[llGetPos]]
-   * [[llGetGeometricCenter]]
+* [[llGetGeometricCenter]]

@@ -1,22 +1,22 @@
 # [Function](functions): [[key]] llRezObjectWithParams( [[string]] item, [[list]] options );
 Instantiates the named inventory object (defaulting to the rezzing prim's position unless REZ_POS is specified) using the initial set of parameters specified in options. Returns the key of the rezzed object, or a blank key on failure.
 
-   * [[string]] **item** – Name of the object in the prim's inventory to rez.
-   * [[list]] **options** – A list of REZ_* options to configure the rezzed object's attributes.
+* [[string]] **item** – Name of the object in the prim's inventory to rez.
+* [[list]] **options** – A list of REZ_* options to configure the rezzed object's attributes.
 
 ## Caveats
-   * This function causes the script to sleep for 0.1 seconds.
+* This function causes the script to sleep for 0.1 seconds.
 * Silently fails to rez **inventory** if REZ_POS is too far from the geometric center of the object trying to rez **inventory** (generally 10 meters; see [[llRezObject]]).
-* When scripting attachments meant to rez objects, remember that when used in the root of an ([attached](https://wiki.secondlife.com/wiki/attach)) [attachment](https://wiki.secondlife.com/wiki/attachment) `[[llGetPos]]` doesn't return the position of the attachment but instead returns the position of the avatar's bounding box geometric center. Read [[llGetPos]] and [[llParticleSystem Caveats|llParticleSystem]] for more information.
+* When scripting attachments meant to rez objects, remember that when used in the root of an ([[attached|attach]]) [attachment](https://wiki.secondlife.com/wiki/attachment) `llGetPos` doesn't return the position of the attachment but instead returns the position of the avatar's bounding box geometric center. Read [[llGetPos]] and [[llParticleSystem Caveats|llParticleSystem]] for more information.
 * If the object is unattached and the owner of the object does not have copy permission  on **inventory**, the object will no longer be present in inventory after it is rezzed (so another attempt to rez (the same object) will fail); if the owner does have copy permission, then a copy is rezzed, and the original **inventory** remains in inventory.
-* If the object is attached and the owner of the object does not have copy permission  on **inventory**, an error is shouted on [DEBUG_CHANNEL](https://wiki.secondlife.com/wiki/DEBUG_CHANNEL): "Cannot rez no copy objects from an attached object."
+* If the object is attached and the owner of the object does not have copy permission  on **inventory**, an error is shouted on [[DEBUG_CHANNEL]]: "Cannot rez no copy objects from an attached object."
 * Silently fails if you don't have offline building rights on the land. To have the right, your objects needs to *either*: 
    * Be on land you own yourself.
    * Be on land where anyone is allowed to build, e.g. a sandbox. 
    * Be deeded to the group that owns the land.
    * Be set to the same group that owns the land and the land have the parcel flag 'allow group to build' set.
    * The group role "Always allow 'Create Objects'" will only work to override this when you are online, in the region, or have a child agent in the region. See [SVC-3145](https://wiki.secondlife.com/wiki/#SVC-3145) in the Issues subsection of Deep Notes for more information.
-* See [object_rez](https://wiki.secondlife.com/wiki/object_rez) for examples on how to establish communications between the rezzing object and the new prim.
+* See [[object_rez]] for examples on how to establish communications between the rezzing object and the new prim.
 
 ## Examples
 ### Example 1
@@ -113,12 +113,12 @@ default
 ## See Also
 ### Functions
 * [[llRezAtRoot]] – Rezzes the object at the requested position
-   * [[llRezObject]] – Rezzes the object at the requested position
-   * [[llGetStartString]]
-   * [[llGetStartParameter]]
-   * [[llGodLikeRezObject]]
-   * [[llGetParcelFlags]] – Test if the parcel allows this script to rez
+* [[llRezObject]] – Rezzes the object at the requested position
+* [[llGetStartString]]
+* [[llGetStartParameter]]
+* [[llGodLikeRezObject]]
+* [[llGetParcelFlags]] – Test if the parcel allows this script to rez
 ### Events
-* [object_rez](https://wiki.secondlife.com/wiki/object_rez) – triggered when this object rezzes an object from inventory
+* [[object_rez]] – triggered when this object rezzes an object from inventory
 ### Constants
-* [PRIM_TEMP_ON_REZ](https://wiki.secondlife.com/wiki/PRIM_TEMP_ON_REZ)
+* [[PRIM_TEMP_ON_REZ]]

@@ -1,7 +1,7 @@
 # [Function](functions): [[key]] llGetInventoryKey( [[string]] item );
 Returns the key (UUID) of the specified inventory item.
 
-   * [[string]] **item** – Name of the item in the prim's inventory.
+* [[string]] **item** – Name of the item in the prim's inventory.
 
 If **name** is not [[copy, mod, trans|llGetInventoryPermMask]] then the return is `NULL_KEY`.
 
@@ -11,7 +11,7 @@ Use [[llGetInventoryType]] instead of this function to verify the existence of i
 * Inventory items are records that usually *point* to assets, but they are not the actual assets.
    * Multiple inventory items can point to the same asset and return the same key.
    * Some newly created inventory entries get default keys until they are edited and saved:
-      * Newly created notecard entries use [NULL_KEY](https://wiki.secondlife.com/wiki/NULL_KEY) at present, until they are edited and saved.
+      * Newly created notecard entries use [[NULL_KEY]] at present, until they are edited and saved.
       * Newly created script entries point to the "[Hello Avatar](https://wiki.secondlife.com/wiki/Hello_Avatar)" script ("d0d40b7c-e32b-3bcb-3346-2be8470093c0" at this writing, not a guaranteed default) until they are edited and saved.
       * Most other inventory entries are given unique asset keys at creation time.
    * When an asset is "edited" a new asset key is assigned to the edit. The inventory item used to open the asset for editing is updated with the new asset key.
@@ -105,8 +105,8 @@ llOwnerSay("myAnim's UUID is " + llList2String(llGetAnimationList(llGetPermissio
 ## See Also
 ### Functions
 * [[llGetInventoryAcquireTime]] – Returns the time the item was added to the prim's inventory
-   * [[llGetInventoryName]] – Returns the inventory item's name
-   * [[llGetInventoryType]] – Tests to see if an inventory item exists and returns its type
-   * [[llGetInventoryNumber]] – Returns the number of items of a specific type in inventory
-   * [[llGetInventoryPermMask]] – Returns the inventory item's permissions
-   * [[llGetInventoryCreator]] – Returns the inventory item's creator
+* [[llGetInventoryName]] – Returns the inventory item's name
+* [[llGetInventoryType]] – Tests to see if an inventory item exists and returns its type
+* [[llGetInventoryNumber]] – Returns the number of items of a specific type in inventory
+* [[llGetInventoryPermMask]] – Returns the inventory item's permissions
+* [[llGetInventoryCreator]] – Returns the inventory item's creator

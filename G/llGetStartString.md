@@ -28,6 +28,6 @@ default
 ## See Also
 ### Functions
 * [[llRezObjectWithParams]]
-   * [[llGetStartParameter]]
+* [[llGetStartParameter]]
 ### Events
-* [on_rez](https://wiki.secondlife.com/wiki/on_rez)
+* [[on_rez]]

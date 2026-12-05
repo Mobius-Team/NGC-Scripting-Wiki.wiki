@@ -37,6 +37,6 @@ In an attached object, returns region rotation of avatar NOT of the object's roo
 ## See Also
 ### Functions
 * [[llGetRot]]
-   * [[llGetLocalRot]]
-   * [[llGetPrimitiveParams]]
-   * [[llGetLinkPrimitiveParams]]
+* [[llGetLocalRot]]
+* [[llGetPrimitiveParams]]
+* [[llGetLinkPrimitiveParams]]

@@ -1,14 +1,14 @@
 # [Function](functions): llSetScale( [[vector]] size );
 Sets the physical scale (dimensions) of the prim containing the script to size.
 
-   * [[vector]] **size** – Target size vector.
+* [[vector]] **size** – Target size vector.
 
 The components of **size** (**x**, **y** & **z**) each need to be in the range [0.01, 64.0], if they are out of the range they are rounded to the nearest endpoint.
 
 ## Caveats
 * This function only changes the size of the *prim* that the script is in. **Not** the entire object.
 * If the prim is part of a link set, rescaling will fail if the new size is too large or small to satisfy the [linkability rules](https://wiki.secondlife.com/wiki/Linkability_Rules).
-* Does not work on [physical](https://wiki.secondlife.com/wiki/STATUS_PHYSICS) prims.
+* Does not work on [[physical|STATUS_PHYSICS]] prims.
 
 ## Examples
 ### Example 1
@@ -40,6 +40,6 @@ For a flexible curtain or door script using llSetScale(), see <http://wiki.secon
 ## See Also
 ### Functions
 * [[llGetScale]] – Gets the prims size
-   * [[llScaleByFactor]] – Uniformly rescale a linkset
-   * [[llSetPrimitiveParams]] – Sets prims attributes
-   * [[llGetPrimitiveParams]] – Gets prims attributes
+* [[llScaleByFactor]] – Uniformly rescale a linkset
+* [[llSetPrimitiveParams]] – Sets prims attributes
+* [[llGetPrimitiveParams]] – Gets prims attributes

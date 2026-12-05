@@ -4,9 +4,9 @@ Detaches the object containing the script from the avatar. Requires the PERMISSI
 The detached object is no longer present in the sim. There is no lsl equivilent of the "Drop" command that moves an attachment onto the ground. Use [[llRezObject]] if you need similar behavior
 
 ## Caveats
-   * Requires the `PERMISSION_ATTACH` permission.
+* Requires the `PERMISSION_ATTACH` permission.
 * Only works in the root prim of the attachment; calling it from a script in a child prim will cause it to fail silently.
-* If the attachment was attached using [[llAttachToAvatarTemp]], the [attach](https://wiki.secondlife.com/wiki/attach)() [event](https://wiki.secondlife.com/wiki/event) will *not* be called because the object will be destroyed before the event gets processed.
+* If the attachment was attached using [[llAttachToAvatarTemp]], the [[attach]]() [event](https://wiki.secondlife.com/wiki/event) will *not* be called because the object will be destroyed before the event gets processed.
 
 ## Examples
 ### Example 1
@@ -43,6 +43,6 @@ There is no way to delete an attachment with a script or to drop it to the groun
 ## See Also
 ### Functions
 * [[llAttachToAvatar]]
-   * [[llGetAttached]]
+* [[llGetAttached]]
 ### Events
-* [attach](https://wiki.secondlife.com/wiki/attach)
+* [[attach]]

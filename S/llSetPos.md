@@ -1,7 +1,7 @@
 # [Function](functions): llSetPos( [[vector]] pos );
 Moves the non-physical object or prim toward the vector pos (up to 10m). If called in a child prim, pos is treated as root-relative; if called from the root prim, the entire object is moved.
 
-   * [[vector]] **pos** – Position vector to move to (in region coordinates, or local coordinates if in a child prim).
+* [[vector]] **pos** – Position vector to move to (in region coordinates, or local coordinates if in a child prim).
 
 This function is available for nonphysical root prims and all child prims. It has no effect on the root prim if the object is physical.
 
@@ -18,7 +18,7 @@ This function is available for nonphysical root prims and all child prims. It ha
 Movement is capped to 10m per call for unattached root prims.
 
 ## Caveats
-   * This function causes the script to sleep for 0.2 seconds.
+* This function causes the script to sleep for 0.2 seconds.
 * Because of the intermixing of local and regional coordinates with this function, when a prims position is wanted it is best to use [[llGetLocalPos]].
 * This function does not work in the root prim of physical objects. Use a physical function like [[llMoveToTarget]] instead.
 * If you have explicitally set your object as "static obstacle" for pathfinding , the function will fail with the error in the debug channel:
@@ -54,11 +54,11 @@ llSetLocalPos(vector offset)
 ```
 
 ## Notes
-Multiple movement commands can be chained together with [[llSetPrimitiveParams]] and [PRIM_POSITION](https://wiki.secondlife.com/wiki/PRIM_POSITION). The advantage of doing this is that the script only sleeps once per function call instead of once per movement.
+Multiple movement commands can be chained together with [[llSetPrimitiveParams]] and [[PRIM_POSITION]]. The advantage of doing this is that the script only sleeps once per function call instead of once per movement.
 
 ## See Also
 ### Functions
 * [[llSetRegionPos]] – Sets position of object to any position within the region.
-   * [[llGetLocalPos]] – Returns the prim's local position if it is attached or non-root (otherwise it returns the global position)
-   * [[llGetRootPosition]] – Gets the root prims position
-   * [[llGetPos]] – Returns the prim's global position, even if it is attached or non-root
+* [[llGetLocalPos]] – Returns the prim's local position if it is attached or non-root (otherwise it returns the global position)
+* [[llGetRootPosition]] – Gets the root prims position
+* [[llGetPos]] – Returns the prim's global position, even if it is attached or non-root

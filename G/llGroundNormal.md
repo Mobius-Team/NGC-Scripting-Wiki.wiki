@@ -1,7 +1,7 @@
 # [Function](functions): [[vector]] llGroundNormal( [[vector]] offset );
 Returns a vector representing the ground surface normal vector directly below the current position offset by the vector offset.
 
-   * [[vector]] **offset** – Offset relative to the prim's position, expressed in local coordinates.
+* [[vector]] **offset** – Offset relative to the prim's position, expressed in local coordinates.
 
 This function is defined as:
 
@@ -19,5 +19,5 @@ vector llGroundNormal(vector offset)
 ## See Also
 ### Functions
 * [[llGround]] – Gets the ground height
-   * [[llGroundContour]] – Gets the ground contour
-   * [[llGroundSlope]] – Gets the ground slope
+* [[llGroundContour]] – Gets the ground contour
+* [[llGroundSlope]] – Gets the ground slope

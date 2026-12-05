@@ -2,7 +2,7 @@
 Returns a float representing the camera's current field of view (FOV) in radians of the agent who granted PERMISSION_TRACK_CAMERA. Returns 0.0 if permissions are not granted.
 
 ## Caveats
-   * Requires the `PERMISSION_TRACK_CAMERA` permission.
+* Requires the `PERMISSION_TRACK_CAMERA` permission.
 Returns zero when permissions have not been granted.
 
 ## Examples
@@ -44,8 +44,8 @@ default
 ## See Also
 ### Functions
 * llGetCameraAspect
-   * llGetCameraPos
-   * llGetCameraRot
-   * llSetCameraParams
-   * llSetCameraAtOffset
-   * llSetCameraEyeOffset
+* llGetCameraPos
+* llGetCameraRot
+* llSetCameraParams
+* llSetCameraAtOffset
+* llSetCameraEyeOffset

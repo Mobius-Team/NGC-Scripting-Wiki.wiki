@@ -1,14 +1,14 @@
 # [Function](functions): llScaleTexture( [[float]] u, [[float]] v, [[integer]] face );
 Sets the diffuse texture horizontal u and vertical v scales (repeats) on the specified face of the prim. Setting face to ALL_SIDES updates all sides. Negative scale values flip the texture.
 
-   * [[float]] **u** – Horizontal (U) texture repeats scale value, in the interval [-100.0, 100.0].
-   * [[float]] **v** – Vertical (V) texture repeats scale value, in the interval [-100.0, 100.0].
-   * [[integer]] **face** – Face number or ALL_SIDES.
+* [[float]] **u** – Horizontal (U) texture repeats scale value, in the interval [-100.0, 100.0].
+* [[float]] **v** – Vertical (V) texture repeats scale value, in the interval [-100.0, 100.0].
+* [[integer]] **face** – Face number or ALL_SIDES.
 
 In the default texture mapping mode the scale units are in texture repeats per face. In the planar texture mapping mode the scale units are in texture repeats per half meter. This is in contrast to the in-world editing tool, in which the planar texture scaling units are repeats per meter.
 
 ## Caveats
-   * This function causes the script to sleep for 0.2 seconds.
+* This function causes the script to sleep for 0.2 seconds.
 
 ## Examples
 ### Example 1

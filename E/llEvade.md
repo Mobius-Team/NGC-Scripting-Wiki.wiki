@@ -1,8 +1,8 @@
 # [Function](functions): llEvade( [[key]] target, [[list]] options );
 Directs a pathfinding character to evade target, attempting to hide from its pursuer if a hiding spot is available (i.e., no line of sight from the character's head to the pursuer's head, and no direct path on the navmesh).
 
-   * [[key]] **target** – UUID of the group, avatar, or object to evade.
-   * [[list]] **options** – No options currently available (should be empty list).
+* [[key]] **target** – UUID of the group, avatar, or object to evade.
+* [[list]] **options** – No options currently available (should be empty list).
 
 ## Caveats
 * Must use [[llCreateCharacter]] or script will shout an error "You must call llCreateCharacter before llEvade.".
@@ -61,4 +61,4 @@ default
 * [[llUpdateCharacter]]
 * [[llWanderWithin]]
 ### Events
-* [path_update](https://wiki.secondlife.com/wiki/path_update)
+* [[path_update]]

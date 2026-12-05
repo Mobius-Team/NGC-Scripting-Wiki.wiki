@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llGetListLength( [[list]] src );
 Returns an integer representing the total number of elements in the list src.
 
-   * [[list]] **src** – List to measure.
+* [[list]] **src** – List to measure.
 
 ## Examples
 ### Example 1
@@ -64,5 +64,5 @@ integer fneg_len_in = ([] != in);
 
 ## See Also
 ### Functions
-* [[llListStatistics]] – [LIST_STAT_NUM_COUNT](https://wiki.secondlife.com/wiki/LIST_STAT_NUM_COUNT) – Returns the number of [[integer]]s and [[float]]s in the list
-   * [[llStringLength]] – Returns the number of characters in a string.
+* [[llListStatistics]] – [[LIST_STAT_NUM_COUNT]] – Returns the number of [[integer]]s and [[float]]s in the list
+* [[llStringLength]] – Returns the number of characters in a string.

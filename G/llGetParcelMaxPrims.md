@@ -1,8 +1,8 @@
 # [Function](functions): [[integer]] llGetParcelMaxPrims( [[vector]] pos, [[integer]] sim_wide );
 Returns an integer representing the maximum combined land impact (prim limit) allowed for objects on the parcel at pos, determined either for the single parcel or sim-wide based on sim_wide.
 
-   * [[vector]] **pos** – Position vector in region coordinates (the Z component is ignored).
-   * [[integer]] **sim_wide** – Boolean. If TRUE, returns the combined land impact limit for all parcels owned by the parcel owner in the region; if FALSE, returns only the limit for the specified parcel.
+* [[vector]] **pos** – Position vector in region coordinates (the Z component is ignored).
+* [[integer]] **sim_wide** – Boolean. If TRUE, returns the combined land impact limit for all parcels owned by the parcel owner in the region; if FALSE, returns only the limit for the specified parcel.
 
 If **sim_wide** is...
 * then the return is the maximum land impact supported by the parcel.

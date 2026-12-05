@@ -10,7 +10,7 @@ On script reset...
 * Listeners are removed.
 * The event queue is cleared.
 * The [default](https://wiki.secondlife.com/wiki/default) state is set as the active state.
-   * If it has a [state_entry](https://wiki.secondlife.com/wiki/state_entry) event, then it is queued.
+   * If it has a [[state_entry]] event, then it is queued.
 
 ## Examples
 ### Example 1

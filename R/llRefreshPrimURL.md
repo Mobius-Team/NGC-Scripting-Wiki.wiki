@@ -5,5 +5,5 @@ Legacy function intended to reload the web page displayed on the prim's faces (c
 This functions currently does nothing.
 
 ## Caveats
-   * This function causes the script to sleep for 20 seconds.
-   * This function is deprecated; use [[llSetPrimMediaParams]] instead.
+* This function causes the script to sleep for 20 seconds.
+* This function is deprecated; use [[llSetPrimMediaParams]] instead.

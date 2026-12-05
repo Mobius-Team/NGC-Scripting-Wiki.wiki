@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llSetGroundTexture( [[list]] changes );
 Changes the painted terrain textures on the region based on changes. The script owner must have estate management rights. Returns an integer status.
 
-   * [[list]] **changes** – A list of terrain detail properties and values to change.
+* [[list]] **changes** – A list of terrain detail properties and values to change.
 
 ## Caveats
 * This function must be executed from a script in an object owned by the region owner or an estate manager.

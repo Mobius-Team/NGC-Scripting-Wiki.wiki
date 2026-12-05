@@ -1,10 +1,10 @@
 # [Function](functions): [[string]] llGetAnimationOverride( [[string]] anim_state );
 Returns a string representing the name of the animation currently overriding the specified anim_state. Requires the PERMISSION_OVERRIDE_ANIMATIONS or PERMISSION_TRIGGER_ANIMATION runtime permission.
 
-   * [[string]] **anim_state** – Animation state string to query.
+* [[string]] **anim_state** – Animation state string to query.
 
 ## Caveats
-   * Requires the `PERMISSION_OVERRIDE_ANIMATIONS` or `PERMISSION_TRIGGER_ANIMATION` permission.
+* Requires the `PERMISSION_OVERRIDE_ANIMATIONS` or `PERMISSION_TRIGGER_ANIMATION` permission.
 
 ## Examples
 ### Example 1
@@ -58,6 +58,6 @@ default
 ## See Also
 ### Functions
 * [[llSetAnimationOverride]]
-   * [[llResetAnimationOverride]]
+* [[llResetAnimationOverride]]
 ### Articles
 * [Internal_Animations](https://wiki.secondlife.com/wiki/Internal_Animations) – lists internal Animations always available

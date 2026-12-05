@@ -1,7 +1,7 @@
 # [Function](functions): [[list]] llGetAttachedList( [[key]] avatar );
 Returns a list of object keys (UUIDs) worn by the specified avatar, in the order they were attached. HUDs are not included because they are neither public nor visible. Returns a list containing an error message string on failure.
 
-   * [[key]] **avatar** – UUID of the avatar in the same region.
+* [[key]] **avatar** – UUID of the avatar in the same region.
 
 By design HUD attachment keys are not reported by this function.
 
@@ -38,10 +38,10 @@ default
 ## See Also
 ### Functions
 * [[llGetAttached]]
-   * [[llGetAttachedListFiltered]]
-   * [[llAttachToAvatar]]
-   * [[llDetachFromAvatar]]
-   * [[llAttachToAvatar]]
-   * [[llGetObjectDetails]] – [OBJECT_ATTACHED_POINT](https://wiki.secondlife.com/wiki/OBJECT_ATTACHED_POINT)
+* [[llGetAttachedListFiltered]]
+* [[llAttachToAvatar]]
+* [[llDetachFromAvatar]]
+* [[llAttachToAvatar]]
+* [[llGetObjectDetails]] – [[OBJECT_ATTACHED_POINT]]
 ### Events
-* [attach](https://wiki.secondlife.com/wiki/attach)
+* [[attach]]

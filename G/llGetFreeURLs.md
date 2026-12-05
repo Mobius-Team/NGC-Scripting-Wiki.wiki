@@ -80,9 +80,9 @@ URLs are a finite region resource and should be released when no longer needed.
 ## See Also
 ### Functions
 * [[llRequestURL]]
-   * [[llRequestSecureURL]]
-   * [[llReleaseURL]]
-   * [[llHTTPResponse]]
-   * [[llGetHTTPHeader]]
+* [[llRequestSecureURL]]
+* [[llReleaseURL]]
+* [[llHTTPResponse]]
+* [[llGetHTTPHeader]]
 ### Articles
 * [LSL http server](https://wiki.secondlife.com/wiki/LSL_http_server)

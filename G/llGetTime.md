@@ -94,5 +94,5 @@ while (llGetTime() < time);
 ## See Also
 ### Functions
 * [[llResetTime]]
-   * [[llGetAndResetTime]]
-   * [[llGetRegionTimeDilation]]
+* [[llGetAndResetTime]]
+* [[llGetRegionTimeDilation]]

@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llToUpper( [[string]] src );
 Returns an uppercase copy of the string src. Converts all unicode characters, not just ASCII.
 
-   * [[string]] **src** – Source string to convert.
+* [[string]] **src** – Source string to convert.
 
 The opposite is [[llToLower]].
 

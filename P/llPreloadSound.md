@@ -1,10 +1,10 @@
 # [Function](functions): llPreloadSound( [[string]] sound );
 Causes nearby viewers in range to preload the specified sound from the object's inventory to prevent playback delays.
 
-   * [[string]] **sound** – Name of the sound in the prim's inventory, or a UUID.
+* [[string]] **sound** – Name of the sound in the prim's inventory, or a UUID.
 
 ## Caveats
-   * This function causes the script to sleep for 1 second.
+* This function causes the script to sleep for 1 second.
 
 ## Examples
 ### Example 1

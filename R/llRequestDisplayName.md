@@ -1,7 +1,7 @@
 # [Function](functions): [[key]] llRequestDisplayName( [[key]] id );
 Asynchronously requests the display name of the agent specified by id, triggering a dataserver event with the results. The agent does not need to be online or in the region. Returns a key query handle.
 
-   * [[key]] **id** – UUID of the avatar to query.
+* [[key]] **id** – UUID of the avatar to query.
 
 ## Caveats
 * If the request fails for any reason, there will be no error notice or dataserver event. You may use a timer to check for stale requests.
@@ -38,6 +38,6 @@ default
 ## See Also
 ### Functions
 * [[llGetDisplayName]]
-   * [[llRequestUsername]]
+* [[llRequestUsername]]
 ### Events
-* [dataserver](https://wiki.secondlife.com/wiki/dataserver)
+* [[dataserver]]

@@ -1,7 +1,7 @@
 # [Function](functions): [[key]] llAvatarOnLinkSitTarget( [[integer]] link );
 Returns the UUID of the avatar seated on the specified link's sit target, or NULL_KEY if no avatar is sitting there.
 
-   * [[integer]] **link** – Index of the prim in the linkset (1 for root, >1 for children), or a LINK_* flag.
+* [[integer]] **link** – Index of the prim in the linkset (1 for root, >1 for children), or a LINK_* flag.
 
 If the prim lacks a [[sit target|llLinkSitTarget]] or there is no avatar sitting on the prim, then `NULL_KEY` is returned.
 
@@ -58,9 +58,9 @@ If an object has multiple seats (each seat has a script that sets a sit target w
 ## See Also
 ### Functions
 * [[llAvatarOnSitTarget]]
-   * [[llLinkSitTarget]]
-   * [[llGetLinkKey]]
+* [[llLinkSitTarget]]
+* [[llGetLinkKey]]
 ### Events
-* [changed](https://wiki.secondlife.com/wiki/changed)
+* [[changed]]
 ### Articles
-* [CHANGED_LINK](https://wiki.secondlife.com/wiki/CHANGED_LINK)
+* [[CHANGED_LINK]]

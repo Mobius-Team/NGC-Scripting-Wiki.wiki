@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llRound( [[float]] val );
 Returns val rounded to the nearest integer. Halfway values are rounded toward infinity.
 
-   * [[float]] **val** – Number to round.
+* [[float]] **val** – Number to round.
 
 If the absolute value of the tenths position is 4 or less, **val** is rounded off; otherwise, **val** is rounded towards positive infinity.
 
@@ -42,4 +42,4 @@ default
 ## See Also
 ### Functions
 * [[llCeil]] – Rounds the float to an integer towards positive infinity
-   * [[llFloor]] – Rounds the float to an integer towards negative infinity
+* [[llFloor]] – Rounds the float to an integer towards negative infinity

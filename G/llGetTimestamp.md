@@ -61,11 +61,11 @@ default
 ## See Also
 ### Functions
 * [[llGetDate]] – Same format but without the time.
-   * [[llGetUnixTime]] – Time in seconds since the epoch.
-   * [[llGetTime]] – Elapsed script-time.
+* [[llGetUnixTime]] – Time in seconds since the epoch.
+* [[llGetTime]] – Elapsed script-time.
 ### Articles
 * [ISO 8601](http://www.cl.cam.ac.uk/~mgk25/iso-time.html)
-   * [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
-   * [Code Racer](https://wiki.secondlife.com/wiki/Code_Racer) – - useful benchmarks within 100 trials
-   * [Efficiency Tester](https://wiki.secondlife.com/wiki/Efficiency_Tester) – - more accurate benchmarks within 10,000 trials
-   * [LSL_Script_Efficiency](https://wiki.secondlife.com/wiki/LSL_Script_Efficiency) – - in-depth discussion of the Efficiency Tester
+* [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+* [Code Racer](https://wiki.secondlife.com/wiki/Code_Racer) – - useful benchmarks within 100 trials
+* [Efficiency Tester](https://wiki.secondlife.com/wiki/Efficiency_Tester) – - more accurate benchmarks within 10,000 trials
+* [LSL_Script_Efficiency](https://wiki.secondlife.com/wiki/LSL_Script_Efficiency) – - in-depth discussion of the Efficiency Tester

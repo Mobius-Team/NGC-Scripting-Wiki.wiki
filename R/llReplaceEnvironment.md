@@ -1,11 +1,11 @@
 # [Function](functions): [[integer]] llReplaceEnvironment( [[vector]] position, [[string]] environment, [[integer]] track_no, [[integer]] day_length, [[integer]] day_offset );
 Replaces the environment on the parcel containing position (or the entire region if position is \<-1.0, -1.0, -1.0>) for the specified track_no. Modifies day_length and day_offset if specified. Requires edit permissions on the parcel or estate management rights.
 
-   * [[vector]] **position** – Position vector of the target parcel (the Z component is ignored; use \<-1.0, -1.0, -1.0> for the entire region).
-   * [[string]] **environment** – Name of an environmental setting in inventory, or its asset UUID (or empty string/NULL_KEY to clear).
-   * [[integer]] **track_no** – The elevation track to change (0: water, 1: ground, 2: 1000m, 3: 2000m, 4: 3000m, -1: all tracks).
-   * [[integer]] **day_length** – Day cycle length in seconds (-1 to leave unchanged).
-   * [[integer]] **day_offset** – Day cycle offset in seconds from UTC (-1 to leave unchanged).
+* [[vector]] **position** – Position vector of the target parcel (the Z component is ignored; use \<-1.0, -1.0, -1.0> for the entire region).
+* [[string]] **environment** – Name of an environmental setting in inventory, or its asset UUID (or empty string/NULL_KEY to clear).
+* [[integer]] **track_no** – The elevation track to change (0: water, 1: ground, 2: 1000m, 3: 2000m, 4: 3000m, -1: all tracks).
+* [[integer]] **day_length** – Day cycle length in seconds (-1 to leave unchanged).
+* [[integer]] **day_offset** – Day cycle offset in seconds from UTC (-1 to leave unchanged).
 
 * ENV_OK
    * 1
@@ -53,6 +53,6 @@ default
 ## See Also
 ### Functions
 * [[llGetEnvironment]]
-   * [[llSetAgentEnvironment]]
-   * [[llSetEnvironment]]
-   * [[llReplaceAgentEnvironment]]
+* [[llSetAgentEnvironment]]
+* [[llSetEnvironment]]
+* [[llReplaceAgentEnvironment]]

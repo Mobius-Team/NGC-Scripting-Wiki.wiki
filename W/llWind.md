@@ -1,7 +1,7 @@
 # [Function](functions): [[vector]] llWind( [[vector]] offset );
 Returns a vector representing the wind velocity at the prim's position offset by the vector offset.
 
-   * [[vector]] **offset** – Offset relative to the prim's position, expressed in local coordinates.
+* [[vector]] **offset** – Offset relative to the prim's position, expressed in local coordinates.
 
 ## Examples
 ### Example 1
@@ -45,4 +45,4 @@ default
 * [[llCloud]]
 ### Articles
 * Weather – SL Weather information
-   * [Moderated in-world wind](https://wiki.secondlife.com/wiki/User:Dora_Gustafson/moderated_world_wind)
+* [Moderated in-world wind](https://wiki.secondlife.com/wiki/User:Dora_Gustafson/moderated_world_wind)

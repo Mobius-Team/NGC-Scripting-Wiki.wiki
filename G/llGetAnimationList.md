@@ -1,7 +1,7 @@
 # [Function](functions): [[list]] llGetAnimationList( [[key]] avatar );
 Returns a list of keys (UUIDs) representing all active animations currently playing on the specified avatar.
 
-   * [[key]] **avatar** – UUID of the avatar in the same region.
+* [[key]] **avatar** – UUID of the avatar in the same region.
 
 ## Caveats
 * There is no internal mechanism to get the name of the animations playing.
@@ -67,6 +67,6 @@ default
 ## See Also
 ### Functions
 * [[llGetAgentInfo]] – Gets the avatar info
-   * [[llGetAnimation]] – Get the avatar's base animation state
-   * [[llStartAnimation]] – Start an animation on an avatar
-   * [[llStopAnimation]] – Stop an animation playing on an avatar
+* [[llGetAnimation]] – Get the avatar's base animation state
+* [[llStartAnimation]] – Start an animation on an avatar
+* [[llStopAnimation]] – Stop an animation playing on an avatar

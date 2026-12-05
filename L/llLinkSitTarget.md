@@ -1,16 +1,16 @@
 # [Function](functions): llLinkSitTarget( [[integer]] link, [[vector]] offset, [[rotation]] rot );
 Sets the sit target position (offset) and orientation (rot) for the linked prim link, relative to the prim's own position and rotation. Clear by setting offset to \<0.0, 0.0, 0.0>.
 
-   * [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
-   * [[vector]] **offset** – Offset position vector in local prim coordinates.
-   * [[rotation]] **rot** – Rotation relative to the prim's rotation.
+* [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
+* [[vector]] **offset** – Offset position vector in local prim coordinates.
+* [[rotation]] **rot** – Rotation relative to the prim's rotation.
 
 llLinkSitTarget sets the position for the Agent Target (Develop -> Avatar -> Display Agent Target in the version 3.x viewer, Develop -> Character -> View Agent Target in older viewers). The position of the target is based on **rot** and the **offset**.
 
-If **offset** == [`<0.0, 0.0, 0.0>`](https://wiki.secondlife.com/wiki/ZERO_VECTOR) then the sit target is removed.
+If **offset** == [[`<0.0, 0.0, 0.0>`|ZERO_VECTOR]] then the sit target is removed.
 
 ## Caveats
-* **link** needs to be [LINK_THIS](https://wiki.secondlife.com/wiki/LINK_THIS) for an unlinked prim. Specifying [LINK_ROOT](https://wiki.secondlife.com/wiki/LINK_ROOT) ([[integer]] value 1) will not work.
+* **link** needs to be [[LINK_THIS]] for an unlinked prim. Specifying [[LINK_ROOT]] ([[integer]] value 1) will not work.
 * Once a sit target is removed [[llAvatarOnLinkSitTarget]] will only return .
 * Removing or deactivating the script that sets the sit target will not remove the prim's sit target.
    * Sit target is a prim property and not dependent on a script for its continued existence. 
@@ -35,9 +35,9 @@ llLinkSitTarget(linkNum, ZERO_VECTOR, ZERO_ROTATION);
 ## See Also
 ### Functions
 * [[llSitTarget]]
-   * [[llSetSitText]]
-   * [[llAvatarOnSitTarget]]
-   * [[llAvatarOnLinkSitTarget]]
-   * [[llUnSit]]
+* [[llSetSitText]]
+* [[llAvatarOnSitTarget]]
+* [[llAvatarOnLinkSitTarget]]
+* [[llUnSit]]
 ### Events
-* [changed](https://wiki.secondlife.com/wiki/changed)
+* [[changed]]

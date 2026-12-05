@@ -1,7 +1,7 @@
 # [Function](functions): llUnSit( [[key]] id );
 Forces the agent specified by id to stand up if they are sitting on the object containing the script, or are currently over land owned by the object's owner.
 
-   * [[key]] **id** – UUID of the avatar to unsit.
+* [[key]] **id** – UUID of the avatar to unsit.
 
 ## Examples
 ### Example 1
@@ -68,6 +68,6 @@ default
 ## See Also
 ### Functions
 * [[llAvatarOnSitTarget]]
-   * [[llSitTarget]]
+* [[llSitTarget]]
 ### Events
-* [changed](https://wiki.secondlife.com/wiki/changed)
+* [[changed]]

@@ -1,7 +1,7 @@
 # [Function](functions): [[vector]] llRot2Up( [[rotation]] q );
 Returns the unit vector pointing toward positive Z (up) in the coordinate space of rotation q. Equivalent to \<0, 0, 1> * q.
 
-   * [[rotation]] **q** – Rotation to convert.
+* [[rotation]] **q** – Rotation to convert.
 
 Mathematically equivalent to:
 
@@ -38,6 +38,6 @@ Can be useful to identify the orientation of the local horizontal-plane of the p
 ## See Also
 ### Functions
 * [[llRot2Left]]
-   * [[llRot2Fwd]]
-   * [[llRot2Axis]]
-   * [[llRot2Angle]]
+* [[llRot2Fwd]]
+* [[llRot2Axis]]
+* [[llRot2Angle]]

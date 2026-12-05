@@ -40,7 +40,7 @@ vector local_vel = llGetVel() / llGetRot()
 ## See Also
 ### Functions
 * [[llGetAccel]]
-   * [[llGetOmega]]
-   * [[llGetForce]] – Gets the objects force
-   * [[llGetTorque]]
-   * [[llGetMass]]
+* [[llGetOmega]]
+* [[llGetForce]] – Gets the objects force
+* [[llGetTorque]]
+* [[llGetMass]]

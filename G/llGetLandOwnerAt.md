@@ -1,7 +1,7 @@
 # [Function](functions): [[key]] llGetLandOwnerAt( [[vector]] pos );
 Returns the key (UUID) of the land owner at the vector pos, or NULL_KEY if the land is public.
 
-   * [[vector]] **pos** – Position vector in region coordinates.
+* [[vector]] **pos** – Position vector in region coordinates.
 
 If the land is in public domain `NULL_KEY` is returned. This land can be claimed by anyone with available tier. Land on the Preview grid is divvied out this way. Land on the main grid never enters public domain and is instead auctioned off by LL.
 

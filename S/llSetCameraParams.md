@@ -1,7 +1,7 @@
 # [Function](functions): llSetCameraParams( [[list]] rules );
 Sets multiple camera parameters simultaneously using the list of rules. Requires the PERMISSION_CONTROL_CAMERA runtime permission.
 
-   * [[list]] **rules** – A strided list of rules and data pairs configuring the camera.
+* [[list]] **rules** – A strided list of rules and data pairs configuring the camera.
 
 | Rule |   | Parameter | Default | Value Range | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -21,11 +21,11 @@ Sets multiple camera parameters simultaneously using the list of rules. Requires
 | `CAMERA_POSITION_THRESHOLD` |   | [[float]] meters | 1.0 | 0 to 4 | Sets the radius of a sphere around the camera's ideal position within which it is not affected by target motion. |
 
 ## Caveats
-   * Requires the `PERMISSION_CONTROL_CAMERA` permission.
-* Camera control currently (server 1.38) only supported for attachments and objects on which you are sitting. An attempt otherwise will result in an error being shouted on [DEBUG_CHANNEL](https://wiki.secondlife.com/wiki/DEBUG_CHANNEL).
+* Requires the `PERMISSION_CONTROL_CAMERA` permission.
+* Camera control currently (server 1.38) only supported for attachments and objects on which you are sitting. An attempt otherwise will result in an error being shouted on [[DEBUG_CHANNEL]].
 * Scripted camera parameters are overriden for agents who are in [Free Camera mode](https://wiki.secondlife.com/wiki/Flycam) *(Alt + Click)*. **No error is returned if this is the case**; however when the agent returns to regular camera mode, their camera will go to the scripted camera position.
-* When [CAMERA_FOCUS](https://wiki.secondlife.com/wiki/CAMERA_FOCUS) is not defined, it is advised that [CAMERA_FOCUS_THRESHOLD](https://wiki.secondlife.com/wiki/CAMERA_FOCUS_THRESHOLD) is set to 0.0 - this is because when left at it's default value, it may prevent the camera from focusing on the correct point, instead focusing just to the side of the intended point.
-* A [CAMERA_FOCUS_OFFSET](https://wiki.secondlife.com/wiki/CAMERA_FOCUS_OFFSET) of [ZERO_VECTOR](https://wiki.secondlife.com/wiki/ZERO_VECTOR) will always look at the same position as returned by llGetPos() for the avatar
+* When [[CAMERA_FOCUS]] is not defined, it is advised that [[CAMERA_FOCUS_THRESHOLD]] is set to 0.0 - this is because when left at it's default value, it may prevent the camera from focusing on the correct point, instead focusing just to the side of the intended point.
+* A [[CAMERA_FOCUS_OFFSET]] of [[ZERO_VECTOR]] will always look at the same position as returned by llGetPos() for the avatar
    * When seated, this is also the position of "Avatar Center" when hover height is 0
    * When standing, this has a shape-dependent z-offset from "Avatar Center". (currently investigating [Tapple Gao](https://wiki.secondlife.com/wiki/User:Tapple_Gao) ([talk](https://wiki.secondlife.com/wiki/User_talk:Tapple_Gao)))
 * Cannot be used to control the camera in Mouselook.
@@ -89,10 +89,10 @@ Note that in this second example Focus and Position are NOT locked and not even 
 ## See Also
 ### Functions
 * [[llClearCameraParams]]
-   * [[llGetCameraPos]]
-   * [[llGetCameraRot]]
-   * [[llSetLinkCamera]]
-   * [[llSetCameraEyeOffset]]
-   * [[llSetCameraAtOffset]]
+* [[llGetCameraPos]]
+* [[llGetCameraRot]]
+* [[llSetLinkCamera]]
+* [[llSetCameraEyeOffset]]
+* [[llSetCameraAtOffset]]
 ### Articles
 * [FollowCam](https://wiki.secondlife.com/wiki/FollowCam)

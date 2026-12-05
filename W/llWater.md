@@ -1,7 +1,7 @@
 # [Function](functions): [[float]] llWater( [[vector]] offset );
 Returns a float representing the water height directly below the prim's position offset by the vector offset.
 
-   * [[vector]] **offset** – Offset relative to the prim's position, expressed in local coordinates.
+* [[vector]] **offset** – Offset relative to the prim's position, expressed in local coordinates.
 
 Water height is constant across each entire sim and is typically 20 meters but not always.
 
@@ -32,5 +32,5 @@ default
 ## See Also
 ### Functions
 * [[llGround]] – Gets the ground height
-   * [[llWind]] – Gets the wind velocity
-   * [[llCloud]] – Gets the cloud density
+* [[llWind]] – Gets the wind velocity
+* [[llCloud]] – Gets the cloud density

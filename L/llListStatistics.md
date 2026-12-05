@@ -1,8 +1,8 @@
 # [Function](functions): [[float]] llListStatistics( [[integer]] operation, [[list]] src );
 Returns the numeric result of the statistical aggregate function operation (a LIST_STAT_* constant) on the numeric list src.
 
-   * [[integer]] **operation** – LIST_STAT_* constant of the statistical operation to perform.
-   * [[list]] **src** – List of numbers to analyze.
+* [[integer]] **operation** – LIST_STAT_* constant of the statistical operation to perform.
+* [[list]] **src** – List of numbers to analyze.
 
 If a list entry type is not a float or an integer it is silently ignored.
 
@@ -94,7 +94,7 @@ default
 ```
 
 ## Notes
-Given that this operation ignores any non-numbers in a list, it can be used to tell you, in a mixed list, how many of the elements in a list are numbers (when used with the [LIST_STAT_NUM_COUNT](https://wiki.secondlife.com/wiki/LIST_STAT_NUM_COUNT) parameter.)
+Given that this operation ignores any non-numbers in a list, it can be used to tell you, in a mixed list, how many of the elements in a list are numbers (when used with the [[LIST_STAT_NUM_COUNT]] parameter.)
 
 ## See Also
 ### Functions

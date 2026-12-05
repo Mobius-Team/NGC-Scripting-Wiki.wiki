@@ -16,5 +16,5 @@ default
 ## See Also
 ### Functions
 * [[llSetScale]] – Sets the prims size
-   * [[llSetPrimitiveParams]] – Sets prims attributes
-   * [[llGetPrimitiveParams]] – Gets prims attributes
+* [[llSetPrimitiveParams]] – Sets prims attributes
+* [[llGetPrimitiveParams]] – Gets prims attributes

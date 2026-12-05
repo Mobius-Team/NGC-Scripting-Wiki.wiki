@@ -1,7 +1,7 @@
 # [Function](functions): llReleaseURL( [[string]] url );
 Releases the specified url (previously obtained via [[llRequestURL]]), rendering it no longer usable.
 
-   * [[string]] **url** – URL string to release.
+* [[string]] **url** – URL string to release.
 
 ## Caveats
 * URLs are automatically released and invalidated in certain situations. In the following situations, there is no need to call llReleaseURL. But you will have to request a new one afterwards
@@ -110,9 +110,9 @@ default
 ## See Also
 ### Functions
 * [[llRequestURL]]
-   * [[llRequestSecureURL]]
-   * [[llGetFreeURLs]]
-   * [[llHTTPResponse]]
-   * [[llGetHTTPHeader]]
+* [[llRequestSecureURL]]
+* [[llGetFreeURLs]]
+* [[llHTTPResponse]]
+* [[llGetHTTPHeader]]
 ### Articles
 * [LSL http server](https://wiki.secondlife.com/wiki/LSL_http_server)

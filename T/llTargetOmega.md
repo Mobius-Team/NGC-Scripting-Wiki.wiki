@@ -1,16 +1,16 @@
 # [Function](functions): llTargetOmega( [[vector]] axis, [[float]] spinrate, [[float]] gain );
 Applies a smooth client-side rotation around the local axis at a rate equal to spinrate multiplied by the magnitude of axis (in radians per second) with a force defined by gain. Set spinrate to 0.0 to cancel.
 
-   * [[vector]] **axis** – Local axis vector around which the object rotates.
-   * [[float]] **spinrate** – Rotation rate multiplier in radians per second.
-   * [[float]] **gain** – A float modulating the rotational strength (disables the rotation if set to 0.0).
+* [[vector]] **axis** – Local axis vector around which the object rotates.
+* [[float]] **spinrate** – Rotation rate multiplier in radians per second.
+* [[float]] **gain** – A float modulating the rotational strength (disables the rotation if set to 0.0).
 
 ### Physics
 
 * If the [object](https://wiki.secondlife.com/wiki/object) is [physical](https://wiki.secondlife.com/wiki/physical) and the [script](https://wiki.secondlife.com/wiki/script) is [attached](https://wiki.secondlife.com/wiki/Attachment) to the [root prim](https://wiki.secondlife.com/wiki/Link#Root_Prim), then the physical representation is updated regularly. The [[rotation]] experienced by the [user](https://wiki.secondlife.com/wiki/user) **can** be detected or queried by script.
 * If the object is physical and the script attached to the root prim, the axis of rotation is given by the parameter **axis** and contains the center of mass [[llGetCenterOfMass]]. The **axis** parameter gives the direction of the axis of rotation. If the center of the object is not the center of mass, the center of the object "orbits" around the center of mass.
 * If the object is physical and the script attached to a child prim: the same, but it's the center of mass of the *child* prim which will be used.
-* If the object is not physical or the script is attached to a child prim, then the effect is entirely client-side. Only a script within the object itself can detect this by reading the [PRIM_OMEGA](https://wiki.secondlife.com/wiki/PRIM_OMEGA) parameters.
+* If the object is not physical or the script is attached to a child prim, then the effect is entirely client-side. Only a script within the object itself can detect this by reading the [[PRIM_OMEGA]] parameters.
 * If the object is not physical and the script is attached to a root prim, the axis of rotation is given by the parameter **axis** and contains the center of the object (center of root prim).
 * If the object is not physical and the script is attached to a child prim: the same, but in this case, it will use the center of the child prim.
 
@@ -98,13 +98,13 @@ default
 
 ## Notes
 * Use [[llVecNorm]] on **axis** so that **spinrate** actually represents the rate of rotation.
-* Set the gain to zero to disable and remove the rotation behavior, e.g. `llTargetOmega([ZERO_VECTOR](https://wiki.secondlife.com/wiki/ZERO_VECTOR), 0, 0)`;
+* Set the gain to zero to disable and remove the rotation behavior, e.g. `llTargetOmega(ZERO_VECTOR, 0, 0)`;
    * When rotating stops, the object will keep its final orientation, which is only a client side effect. The final orientation observed by other viewers will be different, and new viewers (after omega has been stopped) will see the object in its real (pre-omega) orientation.
    * A **spinrate** of 0 with a non-zero **gain** causes the object to try to stop all spin, rather than simply clearing a previous `llTargetOmega()` call.  
-* If there are other forces applied to a prim together with `llTargetOmega()` (like using [[llSetForce]] to make the object float), use `llTargetOmega(-[[llGetOmega]](), 0., 1.)` to cancel spin. Note that the **gain** must be non-zero, but not necessarily 1.
+* If there are other forces applied to a prim together with `llTargetOmega()` (like using [[llSetForce]] to make the object float), use `llTargetOmega(-llGetOmega(), 0., 1.)` to cancel spin. Note that the **gain** must be non-zero, but not necessarily 1.
 
 ## See Also
 ### Functions
 * [[llRot2Fwd]] – Gets the orientation of the local x-axis relative to Viewer_coordinate_frames#Global
-   * [[llRot2Left]] – Gets the orientation of the local y-axis relative to Viewer coordinate frames#Global
-   * [[llRot2Up]] – Gets the orientation of the local z-axis relative to Viewer_coordinate_frames#Global
+* [[llRot2Left]] – Gets the orientation of the local y-axis relative to Viewer coordinate frames#Global
+* [[llRot2Up]] – Gets the orientation of the local z-axis relative to Viewer_coordinate_frames#Global

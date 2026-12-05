@@ -1,9 +1,9 @@
 # [Function](functions): [[rotation]] llAxes2Rot( [[vector]] fwd, [[vector]] left, [[vector]] up );
 Returns the rotation defined by the coordinate axes fwd, left, and up.
 
-   * [[vector]] **fwd** – Forward/back directional vector of the rotation.
-   * [[vector]] **left** – Left/right directional vector of the rotation.
-   * [[vector]] **up** – Up/down directional vector of the rotation.
+* [[vector]] **fwd** – Forward/back directional vector of the rotation.
+* [[vector]] **left** – Left/right directional vector of the rotation.
+* [[vector]] **up** – Up/down directional vector of the rotation.
 
 All three vectors must be mutually orthogonal unit vectors.
 

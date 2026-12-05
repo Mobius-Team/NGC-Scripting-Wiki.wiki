@@ -4,9 +4,9 @@ Returns a vector representing the physical torque force currently acting on the 
 ## See Also
 ### Functions
 * [[llSetTorque]] – Sets the objects torque
-   * [[llSetForce]] – Sets the objects force
-   * [[llGetForce]] – Gets the objects force
-   * [[llGetOmega]]
-   * [[llGetVel]]
-   * [[llGetMass]]
-   * [[llGetAccel]]
+* [[llSetForce]] – Sets the objects force
+* [[llGetForce]] – Gets the objects force
+* [[llGetOmega]]
+* [[llGetVel]]
+* [[llGetMass]]
+* [[llGetAccel]]

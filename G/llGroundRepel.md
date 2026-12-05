@@ -1,9 +1,9 @@
 # [Function](functions): llGroundRepel( [[float]] height, [[integer]] water, [[float]] tau );
 Critically damps the object's vertical motion to height (using critical damping timescale tau) if it is within height * 0.5 of the terrain (or water level if water is TRUE). Only works on physics-enabled objects; do not use with vehicles.
 
-   * [[float]] **height** – Target distance in meters above the ground or water.
-   * [[integer]] **water** – Boolean. If TRUE, damp relative to the higher of land and water; if FALSE, damp relative to land only.
-   * [[float]] **tau** – Timescale in seconds to critically damp the movement.
+* [[float]] **height** – Target distance in meters above the ground or water.
+* [[integer]] **water** – Boolean. If TRUE, damp relative to the higher of land and water; if FALSE, damp relative to land only.
+* [[float]] **tau** – Timescale in seconds to critically damp the movement.
 
 Does not pull the object down if it is stuck higher than that, unlike the similar [[llSetHoverHeight]].
 

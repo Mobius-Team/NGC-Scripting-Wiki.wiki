@@ -1,9 +1,9 @@
 # [Function](functions): llSetHoverHeight( [[float]] height, [[integer]] water, [[float]] tau );
 Critically damps the physical object's vertical movement to hover at height (above ground, or above water if water is TRUE) in tau seconds. Do not use with vehicles; call [[llStopHover]] to cancel.
 
-   * [[float]] **height** – Distance to hover above the ground or water.
-   * [[integer]] **water** – Boolean. If TRUE, hovers above water too; if FALSE, water is ignored.
-   * [[float]] **tau** – Timescale in seconds to critically damp the movement.
+* [[float]] **height** – Distance to hover above the ground or water.
+* [[integer]] **water** – Boolean. If TRUE, hovers above water too; if FALSE, water is ignored.
+* [[float]] **tau** – Timescale in seconds to critically damp the movement.
 
 Do not use with vehicles.
 
@@ -47,11 +47,11 @@ default {
 ```
 
 ## Notes
-* It is possible to assign **height** a negative value. If **water** is [TRUE](https://wiki.secondlife.com/wiki/TRUE), this will make the object hover below the water level.
-* Unless [[volume detect|llVolumeDetect]] is enabled, negative **height** values when **water** is [FALSE](https://wiki.secondlife.com/wiki/FALSE) will not move the object below the ground level and may cause it to be dragged down the local incline to the nearest low point. Enabling [[volume detect|llVolumeDetect]] will cause negative **height** settings to move the object below the ground level.
+* It is possible to assign **height** a negative value. If **water** is [[TRUE]], this will make the object hover below the water level.
+* Unless [[volume detect|llVolumeDetect]] is enabled, negative **height** values when **water** is [[FALSE]] will not move the object below the ground level and may cause it to be dragged down the local incline to the nearest low point. Enabling [[volume detect|llVolumeDetect]] will cause negative **height** settings to move the object below the ground level.
 * Assigning **height** a value of zero will have the same effect as [[llStopHover]].
 
 ## See Also
 ### Functions
 * [[llGroundRepel]] – Same as llSetHoverHeight but does not hover all the time
-   * [[llStopHover]] – To stop hovering
+* [[llStopHover]] – To stop hovering

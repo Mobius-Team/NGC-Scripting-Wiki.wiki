@@ -1,9 +1,9 @@
 # [Function](functions): [[integer]] llOpenFloater( [[string]] floater_name, [[string]] url, [[list]] params );
 Opens the specified viewer floater_name loaded with url and configured via params. Returns an integer error code, or 0 if successful.
 
-   * [[string]] **floater_name** – Identifier string of the viewer floater to open.
-   * [[string]] **url** – URL to load within the opened floater.
-   * [[list]] **params** – Options or parameters to apply to the opened floater.
+* [[string]] **floater_name** – Identifier string of the viewer floater to open.
+* [[string]] **url** – URL to load within the opened floater.
+* [[list]] **params** – Options or parameters to apply to the opened floater.
 
 The llOpenFloater function will send a request to the viewer requesting that it open a new floater with the provided title on the viewer.  This function must be called from a script running within an attachment.  The script must also have been compiled as part of a Linden owned experience. 
 

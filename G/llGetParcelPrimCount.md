@@ -1,9 +1,9 @@
 # [Function](functions): [[integer]] llGetParcelPrimCount( [[vector]] pos, [[integer]] category, [[integer]] sim_wide );
 Returns an integer representing the total land impact of objects on the parcel at pos in the specified category. If sim_wide is TRUE, returns combined usage for all regional parcels owned by the parcel owner; if FALSE, returns usage for only the specified parcel.
 
-   * [[vector]] **pos** – Position vector in region coordinates (the Z component is ignored).
-   * [[integer]] **category** – PARCEL_COUNT_* category flag.
-   * [[integer]] **sim_wide** – Boolean. If TRUE, searches all parcels in the region owned by the targeted parcel's owner; if FALSE, searches only the specified parcel.
+* [[vector]] **pos** – Position vector in region coordinates (the Z component is ignored).
+* [[integer]] **category** – PARCEL_COUNT_* category flag.
+* [[integer]] **sim_wide** – Boolean. If TRUE, searches all parcels in the region owned by the targeted parcel's owner; if FALSE, searches only the specified parcel.
 
 If **sim_wide** is...
 * then the return is the combined object land impact used on all parcels in the sim owned by the specified parcel's owner of the category requested.

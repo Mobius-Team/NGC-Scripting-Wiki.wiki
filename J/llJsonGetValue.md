@@ -1,12 +1,12 @@
 # [Function](functions): [[string]] llJsonGetValue( [[string]] json, [[list]] specifiers );
 Parses the JSON string json and returns the value found by traversing the specified path of specifiers as a string.
 
-   * [[string]] **json** – JSON string to query.
-   * [[list]] **specifiers** – A list of key names or array indices specifying the path to the desired value.
+* [[string]] **json** – JSON string to query.
+* [[list]] **specifiers** – A list of key names or array indices specifying the path to the desired value.
 
 See [Json usage in LSL](https://wiki.secondlife.com/wiki/Json_usage_in_LSL)
 
-When the input is invalid or no result can be found this function returns [JSON_INVALID](https://wiki.secondlife.com/wiki/JSON_INVALID). If the result is `null` the function returns [JSON_NULL](https://wiki.secondlife.com/wiki/JSON_NULL).
+When the input is invalid or no result can be found this function returns [[JSON_INVALID]]. If the result is `null` the function returns [[JSON_NULL]].
 
 ## Caveats
 * Manual definition of JSON syntax within LSL does not always parse in the expected way, so be careful to avoid using syntax characters anywhere other than where needed (for example, inside a string.); alternately escape the syntax character and use [[llUnescapeURL]] on the retrieved string to convert it back - See [#bugs](https://wiki.secondlife.com/wiki/#bugs).
@@ -64,8 +64,8 @@ See also [[llJsonValueType]] for examples where the value type is checked before
 ## See Also
 ### Functions
 * [[llList2Json]]
-   * [[llJson2List]]
-   * [[llJsonSetValue]]
-   * [[llJsonValueType]]
+* [[llJson2List]]
+* [[llJsonSetValue]]
+* [[llJsonValueType]]
 ### Articles
 * [Typecast](https://wiki.secondlife.com/wiki/Typecast)

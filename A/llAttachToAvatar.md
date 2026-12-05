@@ -1,12 +1,12 @@
 # [Function](functions): llAttachToAvatar( [[integer]] attach_point );
 Attaches the object to the avatar who has granted the PERMISSION_ATTACH permission. Takes the object into the user's inventory and attaches it at attach_point.
 
-   * [[integer]] **attach_point** – ATTACH_* constant or integer value representing the target attachment point.
+* [[integer]] **attach_point** – ATTACH_* constant or integer value representing the target attachment point.
 
 If **attach_point** is zero, then the object attaches to the attach point it was most recently attached to.
 
 ## Caveats
-   * Requires the `PERMISSION_ATTACH` permission.
+* Requires the `PERMISSION_ATTACH` permission.
 * Attach points can be occupied by multiple attachments.
    * This was not always the case, previously if **attach_point** was occupied, the existing object was detached and the new attachment took it's place. 
 * Objects attached to the head (and any attachment position within the head) will not be visible in First Person view (aka [Mouselook](https://wiki.secondlife.com/wiki/Mouselook)) if "show attachments in mouselook" is disable.
@@ -54,7 +54,7 @@ default
 ## See Also
 ### Functions
 * [[llAttachToAvatarTemp]] – Attach an object to any avatar but only temporarily
-   * [[llDetachFromAvatar]] – Detaches the object from the avatar
-   * [[llGetAttached]] – Gets the attach point number (that the object is attached to)
+* [[llDetachFromAvatar]] – Detaches the object from the avatar
+* [[llGetAttached]] – Gets the attach point number (that the object is attached to)
 ### Events
-* [attach](https://wiki.secondlife.com/wiki/attach)
+* [[attach]]

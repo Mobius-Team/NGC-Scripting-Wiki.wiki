@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llGetLinkName( [[integer]] link );
 Returns a string containing the name of the linked prim specified by link.
 
-   * [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
+* [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
 
 ## Caveats
 * If **link** is out of bounds, NULL_KEY is returned.
@@ -60,10 +60,10 @@ integer getLinkWithName(string name) {
 ## See Also
 ### Functions
 * [[llGetLinkKey]] – Gets the instance UUID of the link
-   * [[llGetObjectName]] – Get the prims name
-   * [[llSetObjectName]] – Set the prims name
-   * [[llGetObjectDesc]] – Get the prims description
-   * [[llSetObjectDesc]] – Set the prims description
-   * [[llGetObjectDetails]]
+* [[llGetObjectName]] – Get the prims name
+* [[llSetObjectName]] – Set the prims name
+* [[llGetObjectDesc]] – Get the prims description
+* [[llSetObjectDesc]] – Set the prims description
+* [[llGetObjectDetails]]
 ### Articles
 * [Prim Attribute Overloading](https://wiki.secondlife.com/wiki/Prim_Attribute_Overloading)

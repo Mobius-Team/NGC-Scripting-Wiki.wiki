@@ -21,5 +21,5 @@ default
 ## See Also
 ### Functions
 * [[llGetAgentList]]
-   * [[llGetRegionFPS]]
-   * [[llGetRegionTimeDilation]]
+* [[llGetRegionFPS]]
+* [[llGetRegionTimeDilation]]

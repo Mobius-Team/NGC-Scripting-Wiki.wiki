@@ -1,7 +1,7 @@
 # [Function](functions): llSetSoundQueueing( [[integer]] queue );
 Sets whether attached sounds wait for the current sound to end before playing (enables queuing if queue is TRUE, disables if FALSE). The queue is one level deep.
 
-   * [[integer]] **queue** – Boolean. If TRUE, sound queuing is enabled; if FALSE, it is disabled.
+* [[integer]] **queue** – Boolean. If TRUE, sound queuing is enabled; if FALSE, it is disabled.
 
 ## Caveats
 * The sound queue is only 1 level deep - this means that beside the sound that is currently playing, there can only be 1 sound in reserve. The sound queue is first-come, first-serve.* [SVC-4260](https://wiki.secondlife.com/wiki/#SVC-4260)
@@ -40,6 +40,6 @@ default
 ## See Also
 ### Functions
 * [[llLoopSound]]
-   * [[llLoopSoundSlave]] – Plays a looped sound attached, synced with the master.
-   * [[llPlaySoundSlave]] – Plays a sound once attached, synced with the master.
-   * [[llAdjustSoundVolume]] – Adjusts the volume of playing sound(s).
+* [[llLoopSoundSlave]] – Plays a looped sound attached, synced with the master.
+* [[llPlaySoundSlave]] – Plays a sound once attached, synced with the master.
+* [[llAdjustSoundVolume]] – Adjusts the volume of playing sound(s).

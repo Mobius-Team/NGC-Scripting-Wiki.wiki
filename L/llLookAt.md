@@ -1,9 +1,9 @@
 # [Function](functions): llLookAt( [[vector]] target, [[float]] strength, [[float]] damping );
 Causes the object to orient its positive Z-axis (up axis) toward the target vector, keeping its positive X-axis (forward axis) below the horizon. Tracks target until [[llStopLookAt]] is called or strength is set to 0.0.
 
-   * [[vector]] **target** – Target position vector in region coordinates to look at.
-   * [[float]] **strength** – Force of rotation (0.0 cancels the tracking; values around half the object's mass are typical).
-   * [[float]] **damping** – Timescale in seconds to critically damp the orientation.
+* [[vector]] **target** – Target position vector in region coordinates to look at.
+* [[float]] **strength** – Force of rotation (0.0 cancels the tracking; values around half the object's mass are typical).
+* [[float]] **damping** – Timescale in seconds to critically damp the orientation.
 
 Strength is an inverse value meaning lower values cause the object to turn faster. Damping smooths the objects movements out preventing jitter or sharp movements. Object size, mass, and shape do not effect the function other than a large physical object that is resting on or colliding with other objects might not be able to turn correctly or fully.
 
@@ -101,4 +101,4 @@ default
 ## See Also
 ### Functions
 * [[llRotLookAt]]
-   * [[llStopLookAt]]
+* [[llStopLookAt]]

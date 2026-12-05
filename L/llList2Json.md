@@ -1,25 +1,25 @@
 # [Function](functions): [[string]] llList2Json( [[string]] type, [[list]] values );
 Converts the list values into a JSON string of the specified type (either a JSON_ARRAY or a JSON_OBJECT). Returns JSON_INVALID if an error is encountered.
 
-   * [[string]] **type** – JSON target type (JSON_ARRAY or JSON_OBJECT).
-   * [[list]] **values** – List of values to serialize.
+* [[string]] **type** – JSON target type (JSON_ARRAY or JSON_OBJECT).
+* [[list]] **values** – List of values to serialize.
 
 See [Json_usage_in_LSL](https://wiki.secondlife.com/wiki/Json_usage_in_LSL)
-* If type is [JSON_OBJECT](https://wiki.secondlife.com/wiki/JSON_OBJECT) the list must be a strided list of key, value pairs and a string representing a json object will be returned.
-* If type is [JSON_ARRAY](https://wiki.secondlife.com/wiki/JSON_ARRAY) then a string representing a json array will be returned.
-* If type is any other string then [JSON_INVALID](https://wiki.secondlife.com/wiki/JSON_INVALID) will be returned.
+* If type is [[JSON_OBJECT]] the list must be a strided list of key, value pairs and a string representing a json object will be returned.
+* If type is [[JSON_ARRAY]] then a string representing a json array will be returned.
+* If type is any other string then [[JSON_INVALID]] will be returned.
 * Json types from the input list are inferred from the LSL data type
-   * [[integer]] and [[float]] types are encoded as [JSON_NUMBER](https://wiki.secondlife.com/wiki/JSON_NUMBER)
-   * "true" and "false" are encoded as [JSON_TRUE](https://wiki.secondlife.com/wiki/JSON_TRUE) and [JSON_FALSE](https://wiki.secondlife.com/wiki/JSON_FALSE), respectively
-   * "null" is encoded as [JSON_NULL](https://wiki.secondlife.com/wiki/JSON_NULL)
-   * properly-formatted json strings in the input are kept as-is (will either be [JSON_STRING](https://wiki.secondlife.com/wiki/JSON_STRING), [JSON_OBJECT](https://wiki.secondlife.com/wiki/JSON_OBJECT), or [JSON_ARRAY](https://wiki.secondlife.com/wiki/JSON_ARRAY)) 
-   * all other strings encoded as [JSON_STRING](https://wiki.secondlife.com/wiki/JSON_STRING). Strings are trimmed of whitespace at the beginning and end, as if passed thru [[llStringTrim]]
+   * [[integer]] and [[float]] types are encoded as [[JSON_NUMBER]]
+   * "true" and "false" are encoded as [[JSON_TRUE]] and [[JSON_FALSE]], respectively
+   * "null" is encoded as [[JSON_NULL]]
+   * properly-formatted json strings in the input are kept as-is (will either be [[JSON_STRING]], [[JSON_OBJECT]], or [[JSON_ARRAY]]) 
+   * all other strings encoded as [[JSON_STRING]]. Strings are trimmed of whitespace at the beginning and end, as if passed thru [[llStringTrim]]
    * Note in particular that strings containing valid JSON numbers are converted to JSON strings, not left as JSON numbers (BUG-6284). This differs to the treatment that [[llJsonSetValue]] gives to strings that contain JSON numbers, which leaves them as numbers.
 
 To convert a json formatted string into a list use [[llJson2List]].
 
 ## Caveats
-* Note that string **values** items are interpreted as JSON, not LSL strings. Quotation marks, if required, must be added explicitly. For example, `[[llJson2List]]([[llList2Json]]([JSON_ARRAY](https://wiki.secondlife.com/wiki/JSON_ARRAY), ["bacon", "true", "false", "null"]))` returns the LSL list `["bacon", [JSON_TRUE](https://wiki.secondlife.com/wiki/JSON_TRUE), [JSON_FALSE](https://wiki.secondlife.com/wiki/JSON_FALSE), [JSON_NULL](https://wiki.secondlife.com/wiki/JSON_NULL)]`, while `[[llJson2List]]([[llList2Json]]([JSON_ARRAY](https://wiki.secondlife.com/wiki/JSON_ARRAY), ["\"bacon\"", "\"true\"", "\"false\"", "\"null\""]))` returns the LSL list `["bacon", "true", "false", "null"]`
+* Note that string **values** items are interpreted as JSON, not LSL strings. Quotation marks, if required, must be added explicitly. For example, `llJson2List(llList2Json(JSON_ARRAY, ["bacon", "true", "false", "null"]))` returns the LSL list `["bacon", JSON_TRUE, JSON_FALSE, JSON_NULL]`, while `llJson2List(llList2Json(JSON_ARRAY, ["\"bacon\"", "\"true\"", "\"false\"", "\"null\""]))` returns the LSL list `["bacon", "true", "false", "null"]`
 * llJson2List does not order the JSON alphabetically, like [[llJsonSetValue]] does!
 
 ```LSL
@@ -78,12 +78,12 @@ string CSV2Json(string csv)
 ## See Also
 ### Functions
 * [[llJson2List]]
-   * [[llJsonGetValue]]
-   * [[llJsonSetValue]]
-   * [[llJsonValueType]]
+* [[llJsonGetValue]]
+* [[llJsonSetValue]]
+* [[llJsonValueType]]
 ### Constants
-* [JSON_ARRAY](https://wiki.secondlife.com/wiki/JSON_ARRAY)
-   * [JSON_OBJECT](https://wiki.secondlife.com/wiki/JSON_OBJECT)
-   * [JSON_INVALID](https://wiki.secondlife.com/wiki/JSON_INVALID)
+* [[JSON_ARRAY]]
+* [[JSON_OBJECT]]
+* [[JSON_INVALID]]
 ### Articles
 * [Typecast](https://wiki.secondlife.com/wiki/Typecast)

@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llGetInventoryAcquireTime( [[string]] item );
 Returns the time when the item was placed in the prim's inventory, as a UTC timestamp string of the form "YYYY-MM-DDThh:mm:ssZ"
 
-   * [[string]] **item** – Name of the item in the prim's inventory.
+* [[string]] **item** – Name of the item in the prim's inventory.
 
 ## Caveats
 * This function currently returns an ISO timestamp that is missing milliseconds. It is recommended that you code your applications in preparation of millisecond support being added at a later date.
@@ -33,9 +33,9 @@ default
 ## See Also
 ### Functions
 * [[llGetTimestamp]] – Returns the current timestamp using the same format
-   * [[llGetInventoryCreator]] – Returns the inventory item's creator
-   * [[llGetInventoryName]] – Returns the inventory item's name
-   * [[llGetInventoryType]] – Tests to see if an inventory item exists and returns its type
-   * [[llGetInventoryNumber]] – Returns the number of items of a specific type in inventory
-   * [[llGetInventoryPermMask]] – Returns the inventory item's permissions
-   * [[llGetInventoryKey]] – Returns the inventory item's [UUID](https://wiki.secondlife.com/wiki/UUID) (if full perm)
+* [[llGetInventoryCreator]] – Returns the inventory item's creator
+* [[llGetInventoryName]] – Returns the inventory item's name
+* [[llGetInventoryType]] – Tests to see if an inventory item exists and returns its type
+* [[llGetInventoryNumber]] – Returns the number of items of a specific type in inventory
+* [[llGetInventoryPermMask]] – Returns the inventory item's permissions
+* [[llGetInventoryKey]] – Returns the inventory item's [UUID](https://wiki.secondlife.com/wiki/UUID) (if full perm)

@@ -1,13 +1,13 @@
 # [Function](functions): [[key]] llRequestInventoryData( [[string]] item );
 Asynchronously requests data for the named inventory item, triggering a dataserver event. Currently, only landmark items are supported (which return local region coordinates). Returns a key query handle.
 
-   * [[string]] **item** – Name of the item in the prim's inventory.
+* [[string]] **item** – Name of the item in the prim's inventory.
 
-| **name**'s Inventory Type | \| [dataserver](https://wiki.secondlife.com/wiki/dataserver) | \| Description |
+| **name**'s Inventory Type | \| [[dataserver]] | \| Description |
 | :--- | :--- | :--- |
 
 ## Caveats
-   * This function causes the script to sleep for 1 second.
+* This function causes the script to sleep for 1 second.
 * This function only returns data for landmark items in inventory.  Other item types are not supported.
 * The vector returned from landmarks is the distance in meters of the landmark's location relative to <0,0,0> in the region in which the script is running.
    * For a landmark pointing to a location in the current region, that's the same as a region coordinate; however, when used with a landmark pointing to a different region the vector's x and y values can be quite large (and/or negative).
@@ -128,8 +128,8 @@ default
 ## See Also
 ### Functions
 * [[llMapDestination]]
-   * [Linden_Lab_Official:Map_API_Reference#Region_name_from_global_coordinates](https://wiki.secondlife.com/wiki/Linden_Lab_Official:Map_API_Reference#Region_name_from_global_coordinates)
+* [Linden_Lab_Official:Map_API_Reference#Region_name_from_global_coordinates](https://wiki.secondlife.com/wiki/Linden_Lab_Official:Map_API_Reference#Region_name_from_global_coordinates)
 ### Events
-* [dataserver](https://wiki.secondlife.com/wiki/dataserver)
+* [[dataserver]]
 ### Articles
 * [landmark2slurl](https://wiki.secondlife.com/wiki/landmark2slurl)

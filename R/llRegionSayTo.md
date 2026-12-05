@@ -1,9 +1,9 @@
 # [Function](functions): llRegionSayTo( [[key]] target, [[integer]] channel, [[string]] msg );
 Sends the message msg on Channel privately to the targeted agent or object (if within the region). If target is an agent and channel is non-zero, the message can also be heard by any attachments worn by the avatar.
 
-   * [[key]] **target** – UUID of the target agent or prim in the same region.
-   * [[integer]] **channel** – Chat channel (any 32-bit signed integer value) to chat the message on.
-   * [[string]] **msg** – Text message string to send.
+* [[key]] **target** – UUID of the target agent or prim in the same region.
+* [[integer]] **channel** – Chat channel (any 32-bit signed integer value) to chat the message on.
+* [[string]] **msg** – Text message string to send.
 
 ## Caveats
 * Text is spoken directly to the [object](https://wiki.secondlife.com/wiki/object) or [avatar](https://wiki.secondlife.com/wiki/avatar) within the same [region](https://wiki.secondlife.com/wiki/region) as the [script](https://wiki.secondlife.com/wiki/script).
@@ -11,10 +11,10 @@ Sends the message msg on Channel privately to the targeted agent or object (if w
 * **msg** can be a maximum of 1024 bytes. This can convey 1024 ASCII characters, or 256-512 multibyte UTF-8 characters such as `á` (2 bytes), `ℋ` (3 bytes) or `🧡` (4 bytes).
 * A [prim](https://wiki.secondlife.com/wiki/prim) cannot hear itself, to prevent problems with recursion. Use [[llMessageLinked]] instead for intra-prim messaging.
 * Sending text on **DEBUG_CHANNEL** is not supported.
-* Text sent to an avatar's [ID](https://wiki.secondlife.com/wiki/UUID) on channel [zero](https://wiki.secondlife.com/wiki/PUBLIC_CHANNEL) will be sent to the receiver's viewer.
+* Text sent to an avatar's [ID](https://wiki.secondlife.com/wiki/UUID) on channel [[zero|PUBLIC_CHANNEL]] will be sent to the receiver's viewer.
 * Text sent to an avatar's ID on non-zero channels can be heard (I.e., *received*) by any attachment on the avatar.
 * A quick series of messages sent by [[llRegionSayTo]] cannot be relied on to arrive at their destination in the same order as sent.
-* There is a per-destination throttle of 200 messages sent over 10 seconds on channel [zero](https://wiki.secondlife.com/wiki/PUBLIC_CHANNEL).   Thereafter, there is also a per-sending-object throttle of 100 messages on channel zero over 300 seconds (5 minutes).  This throttle is relevant only after the first throttle is activated.  Messages sent on channels other than zero do not trigger the throttle but, once it is triggered, the block applies to *all* channels. The block is region-wide and applies to all objects with the same [owner](https://wiki.secondlife.com/wiki/Category:LSL_Owner). The block apparently lasts until the region is restarted.
+* There is a per-destination throttle of 200 messages sent over 10 seconds on channel [[zero|PUBLIC_CHANNEL]].   Thereafter, there is also a per-sending-object throttle of 100 messages on channel zero over 300 seconds (5 minutes).  This throttle is relevant only after the first throttle is activated.  Messages sent on channels other than zero do not trigger the throttle but, once it is triggered, the block applies to *all* channels. The block is region-wide and applies to all objects with the same [owner](https://wiki.secondlife.com/wiki/Category:LSL_Owner). The block apparently lasts until the region is restarted.
 
 ## Examples
 ### Example 1
@@ -51,16 +51,16 @@ Therefore, [[llRegionSayTo]]() is unsuitable for (say) verbose script debugging,
 ### Functions
 |-
 ||| style="width:9em;" |
-   * [[llListen]] – Ask for [listen](https://wiki.secondlife.com/wiki/listen) events
-   * [[llInstantMessage]] – Sends chat to a specific avatar, inside or outside the current region.
-   * [[llOwnerSay]] – Sends chat to the owner only to avoid spamming the [PUBLIC_CHANNEL](https://wiki.secondlife.com/wiki/PUBLIC_CHANNEL)
-   * [[llRegionSay]] – Sends chat region wide
-   * [[llSay]] – Sends chat limited to 20 meters
-   * [[llShout]] – Sends chat limited to 100 meters
-   * [[llWhisper]] – Sends chat limited to 10 meters
+* [[llListen]] – Ask for [[listen]] events
+* [[llInstantMessage]] – Sends chat to a specific avatar, inside or outside the current region.
+* [[llOwnerSay]] – Sends chat to the owner only to avoid spamming the [[PUBLIC_CHANNEL]]
+* [[llRegionSay]] – Sends chat region wide
+* [[llSay]] – Sends chat limited to 20 meters
+* [[llShout]] – Sends chat limited to 100 meters
+* [[llWhisper]] – Sends chat limited to 10 meters
 ### Events
 |-
 ||| style="width:9em;" |
-   * [listen](https://wiki.secondlife.com/wiki/listen) – Receives chat
+* [[listen]] – Receives chat
 ### Articles
 * [Hello Avatar](https://wiki.secondlife.com/wiki/Hello_Avatar)

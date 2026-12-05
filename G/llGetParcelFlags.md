@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llGetParcelFlags( [[vector]] pos );
 Returns an integer bitfield of parcel flags (PARCEL_FLAG_*) for the parcel at the position pos.
 
-   * [[vector]] **pos** – Position vector in region coordinates (the Z component is ignored).
+* [[vector]] **pos** – Position vector in region coordinates (the Z component is ignored).
 
 Both **x** and **y** components of **pos** are clamped to the range [0.0, 256.0], the **z** component is ignored.
 
@@ -45,4 +45,4 @@ integer canRunScriptsAt(vector pos) {
 ## See Also
 ### Functions
 * [[llGetParcelDetails]]
-   * [[llGetRegionFlags]]
+* [[llGetRegionFlags]]

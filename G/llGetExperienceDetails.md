@@ -2,12 +2,12 @@
 ![Exp](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Exp.png)
 Returns a list of details for the specified experience_id, formatted as [string experience_name, key owner_id, key experience_id, integer state, string state_message, key group_id].
 
-   * [[key]] **experience_id** – UUID of the experience to query (can be NULL_KEY to retrieve details for the script's own experience).
+* [[key]] **experience_id** – UUID of the experience to query (can be NULL_KEY to retrieve details for the script's own experience).
 
-If **experience_id** is [NULL_KEY](https://wiki.secondlife.com/wiki/NULL_KEY), then information about the script's experience is returned. In this situation, if the script isn't associated with an experience, an empty list is returned.
+If **experience_id** is [[NULL_KEY]], then information about the script's experience is returned. In this situation, if the script isn't associated with an experience, an empty list is returned.
 
 ## Caveats
-   * This function requires an [[Experience|Experience-Tools]].
+* This function requires an [[Experience|Experience-Tools]].
 
 ## Examples
 ### Example 1

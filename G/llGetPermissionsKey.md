@@ -57,6 +57,6 @@ default
 ## See Also
 ### Functions
 * [[llGetPermissions]]
-   * [[llRequestPermissions]]
+* [[llRequestPermissions]]
 ### Events
-* [run_time_permissions](https://wiki.secondlife.com/wiki/run_time_permissions)
+* [[run_time_permissions]]

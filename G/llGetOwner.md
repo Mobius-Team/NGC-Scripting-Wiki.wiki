@@ -5,7 +5,7 @@ Returns the key (UUID) of the object's current owner.
 * When the owner of an object changes, code that depends on this function's return value will not automatically update for the new owner or be automatically re-evaluated.
    * This requires the reregistration of [[listens|llListen]] and  [[requesting of permissions|llRequestPermissions]] from the new owner as needed.
       * This is not limited to listens and permissions but anything that caches the return value, it is up to the programmer to work around this limitation.
-   * Detection of owner change can be achieved with the [changed](https://wiki.secondlife.com/wiki/changed) event in conjunction with the [CHANGED_OWNER](https://wiki.secondlife.com/wiki/CHANGED_OWNER) flag (see the second example) or by storing the old value and periodically (e.g. in [on_rez](https://wiki.secondlife.com/wiki/on_rez)) checking if it has changed. Both techniques are valid though the latter will not detect the sale of the object if it is sold with "sell original" in-world and not picked up.
+   * Detection of owner change can be achieved with the [[changed]] event in conjunction with the [[CHANGED_OWNER]] flag (see the second example) or by storing the old value and periodically (e.g. in [[on_rez]]) checking if it has changed. Both techniques are valid though the latter will not detect the sale of the object if it is sold with "sell original" in-world and not picked up.
 * When the object is deeded to a group, the UUID returned is that of the group.
 
 ## Examples
@@ -37,7 +37,7 @@ To retrieve the owners name while the owner is in the region use [[llKey2Name]],
 
 The one problem many coders come up against is that previously-activated events referring to the owner don't automatically change when the owner changes.  The most often-seen result is a listen registered to owner will continue to listen to the PREVIOUS owner rather than the CURRENT owner.  It is often confused as a bug in [[llGetOwner]] or [[llListen]] it is not in fact a bug but part of the design.  There are several ways of working around this problem.  The easy solution is to reset the script when owner changes or it is rezzed. The easy solution is not always the right solution.
 
-There are two ways to detect if the owner has changed, the most reliable is to use the [changed](https://wiki.secondlife.com/wiki/changed) event.
+There are two ways to detect if the owner has changed, the most reliable is to use the [[changed]] event.
 
 ```LSL
 changed(integer change)
@@ -58,7 +58,7 @@ on_rez(integer start_param)
 
 Resetting the script is not appropriate if the script needs to keep it's data when it's ownership is transfered or if script startup is slow, in these situations listens will need to be re-keyed to the new owner along with any other owner specific code, like who the script is supposed to be animating.
 
-The [on_rez](https://wiki.secondlife.com/wiki/on_rez) and [changed](https://wiki.secondlife.com/wiki/changed) events can be harnessed to reinitialize owner specific code every time the object is rezzed or changes owner.
+The [[on_rez]] and [[changed]] events can be harnessed to reinitialize owner specific code every time the object is rezzed or changes owner.
 
 ```LSL
 integer listen_handle;
@@ -127,5 +127,5 @@ integer isOwner(key id, integer groupAdmin) {
 ## See Also
 ### Functions
 * [[llGetCreator]]
-   * [[llGetOwnerKey]]
-   * [[llDetectedOwner]]
+* [[llGetOwnerKey]]
+* [[llDetectedOwner]]

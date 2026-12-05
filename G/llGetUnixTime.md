@@ -33,5 +33,5 @@ default
 ## See Also
 ### Functions
 * [[llGetTimestamp]] – Human Readable UTC Date and time
-   * [[llGetDate]] – Human Readable UTC Date
-   * [[llGetTime]] – Elapsed script-time.
+* [[llGetDate]] – Human Readable UTC Date
+* [[llGetTime]] – Elapsed script-time.

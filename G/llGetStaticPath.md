@@ -1,14 +1,14 @@
 # [Function](functions): [[list]] llGetStaticPath( [[vector]] start_pos, [[vector]] end_pos, [[float]] radius, [[list]] params );
 Returns a list of position vectors representing pathfinding waypoints between start and end on the static navmesh for a character of the specified radius. Ignores movable obstacles and can be used in any region regardless of dynamic pathfinding status.
 
-   * [[vector]] **start_pos** – Starting position vector.
-   * [[vector]] **end_pos** – Target end position vector.
-   * [[float]] **radius** – Radius of the character path, between 0.125m and 5.0m.
-   * [[list]] **params** – A list specifying the CHARACTER_TYPE parameter (defaults to CHARACTER_TYPE_NONE).
+* [[vector]] **start_pos** – Starting position vector.
+* [[vector]] **end_pos** – Target end position vector.
+* [[float]] **radius** – Radius of the character path, between 0.125m and 5.0m.
+* [[list]] **params** – A list specifying the CHARACTER_TYPE parameter (defaults to CHARACTER_TYPE_NONE).
 
 The list also always contains an integer in the last element, which is a status code indicating the outcome of the path query:
 * If llGetStaticPath() finds a path, it will return waypoint vectors and will return a status code of 0, for success
-* If llGetStaticPath() cannot find a path for some reason, it only returns the status code, indicating the sort of error. The error codes correspond to the constants in [path_update](https://wiki.secondlife.com/wiki/path_update) (e.g. PU_FAILURE_INVALID_START is returned if the start vector is not near the nav mesh)
+* If llGetStaticPath() cannot find a path for some reason, it only returns the status code, indicating the sort of error. The error codes correspond to the constants in [[path_update]] (e.g. PU_FAILURE_INVALID_START is returned if the start vector is not near the nav mesh)
 
 ### Return constants
 
@@ -86,4 +86,4 @@ default
 ### Functions
 * [[llCreateCharacter]]
 ### Events
-* [path_update](https://wiki.secondlife.com/wiki/path_update)
+* [[path_update]]

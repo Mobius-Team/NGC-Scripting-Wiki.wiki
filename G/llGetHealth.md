@@ -1,7 +1,7 @@
 # [Function](functions): [[float]] llGetHealth( [[key]] id );
 Returns a float representing the current health of the avatar or object specified by id.
 
-   * [[key]] **id** – UUID of the agent or object to query.
+* [[key]] **id** – UUID of the agent or object to query.
 
 Returns the current health value for an avatar or object in the region.
 
@@ -11,7 +11,7 @@ Returns the current health value for an avatar or object in the region.
 ## See Also
 ### Functions
 * [[llGetObjectDetails]]
-   * [[llSetPrimitiveParams]]
-   * [[llSetLinkPrimitiveParams]]
-   * [[llGetPrimitiveParams]]
-   * [[llGetLinkPrimitiveParams]]
+* [[llSetPrimitiveParams]]
+* [[llSetLinkPrimitiveParams]]
+* [[llGetPrimitiveParams]]
+* [[llGetLinkPrimitiveParams]]

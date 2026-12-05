@@ -1,11 +1,11 @@
 # [Function](functions): [[integer]] llListFindStrided( [[list]] src, [[list]] test, [[integer]] start_index, [[integer]] end_index, [[integer]] stride );
 Returns the integer index of the first instance of list test in the strided list src within the range from start to end (stepping through by stride). Returns -1 if not found.
 
-   * [[list]] **src** – List to search within.
-   * [[list]] **test** – List elements to search for.
-   * [[integer]] **start_index** – Zero-based start index of the range to search.
-   * [[integer]] **end_index** – Zero-based end index of the range to search.
-   * [[integer]] **stride** – Number of entries per stride in the list.
+* [[list]] **src** – List to search within.
+* [[list]] **test** – List elements to search for.
+* [[integer]] **start_index** – Zero-based start index of the range to search.
+* [[integer]] **end_index** – Zero-based end index of the range to search.
+* [[integer]] **stride** – Number of entries per stride in the list.
 
 If **test** matching range and stride conditions is not found in **src**, -1 (in LSL) or nil (in SLua) is returned.
 

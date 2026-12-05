@@ -1,7 +1,7 @@
 # [Function](functions): [[float]] llGetSimStats( [[integer]] stat_type );
 Returns a float containing the value of the requested region statistic specified by stat_type.
 
-   * [[integer]] **stat_type** – SIM_STAT_* flag of the statistic to retrieve.
+* [[integer]] **stat_type** – SIM_STAT_* flag of the statistic to retrieve.
 
 ## Examples
 ### Example 1

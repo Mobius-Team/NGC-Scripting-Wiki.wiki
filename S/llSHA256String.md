@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llSHA256String( [[string]] src );
 Returns a string of 64 hex characters representing the SHA-256 security hash of src.
 
-   * [[string]] **src** – Source string to hash.
+* [[string]] **src** – Source string to hash.
 
 LSL strings are stored in the UTF-8 format.
 
@@ -23,6 +23,6 @@ $ echo -n 'Hello, Avatar!' | openssl sha256
 ## See Also
 ### Functions
 * [[llMD5String]]
-   * [[llSHA1String]]
+* [[llSHA1String]]
 ### Articles
 * [SHA-2](https://wiki.secondlife.com/wiki/SHA-2)

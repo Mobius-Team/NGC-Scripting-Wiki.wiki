@@ -1,10 +1,10 @@
 # [Function](functions): [[string]] llReplaceSubString( [[string]] src, [[string]] pattern, [[string]] replacement_pattern, [[integer]] count );
 Returns a copy of src with count occurrences of pattern replaced by replacement_pattern. Setting count to 0 replaces all occurrences; positive counts process left-to-right, while negative counts process right-to-left.
 
-   * [[string]] **src** – Original source string to search.
-   * [[string]] **pattern** – Substring pattern to find and replace.
-   * [[string]] **replacement_pattern** – New substring that replaces the pattern.
-   * [[integer]] **count** – Maximum number of replacements to make (0 for all, positive for left-to-right, negative for right-to-left).
+* [[string]] **src** – Original source string to search.
+* [[string]] **pattern** – Substring pattern to find and replace.
+* [[string]] **replacement_pattern** – New substring that replaces the pattern.
+* [[integer]] **count** – Maximum number of replacements to make (0 for all, positive for left-to-right, negative for right-to-left).
 
 If **count** = 0, all matching substrings are replaced.  If **count** > 0, substrings are replaced starting from the left/beginning of **src**.   If **count** < 0, substrings are replaced starting from the right/end of **src**.
 
@@ -52,6 +52,6 @@ default
 ## See Also
 ### Functions
 * [[llGetSubString]]
-   * [[llDeleteSubString]]
-   * [[llInsertString]]
-   * [[llDeleteSubList]]
+* [[llDeleteSubString]]
+* [[llInsertString]]
+* [[llDeleteSubList]]

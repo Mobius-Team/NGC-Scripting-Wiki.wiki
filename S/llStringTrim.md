@@ -1,8 +1,8 @@
 # [Function](functions): [[string]] llStringTrim( [[string]] src, [[integer]] type );
 Returns a copy of the string src with leading, trailing, or both types of whitespace (including spaces, tabs, and line feeds) eliminated, according to the specified trim type.
 
-   * [[string]] **src** – String to trim.
-   * [[integer]] **type** – Trim type flag (STRING_TRIM_HEAD, STRING_TRIM_TAIL, or STRING_TRIM).
+* [[string]] **src** – String to trim.
+* [[integer]] **type** – Trim type flag (STRING_TRIM_HEAD, STRING_TRIM_TAIL, or STRING_TRIM).
 
 | \| Constant |   | Description |
 | :--- | :--- | :--- |

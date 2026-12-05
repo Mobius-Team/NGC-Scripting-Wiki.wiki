@@ -1,7 +1,7 @@
 # [Function](functions): [[list]] llGetParcelPrimOwners( [[vector]] pos );
 Returns a list of up to 100 strides (formatted as [key owner, integer land_impact]) representing owners of objects on the parcel at pos, sorted by owner key. Requires owner-like permissions for the parcel and the script owner's presence in the region.
 
-   * [[vector]] **pos** – Position vector in region coordinates.
+* [[vector]] **pos** – Position vector in region coordinates.
 
 ### Ownership
 
@@ -19,7 +19,7 @@ Returns a list of up to 100 strides (formatted as [key owner, integer land_impac
 Requires owner-like permissions for the parcel.
 
 ## Caveats
-   * This function causes the script to sleep for 2 seconds.
+* This function causes the script to sleep for 2 seconds.
 * Function WILL NOT work on group owned land if the owner of the object where this function resides is not currently online and connected to the sim (although now seems to be working for land owner on privately owned land even when the owner is not around).
    * These limitation can be overcome by [deed](https://wiki.secondlife.com/wiki/deed)ing the object to a group the object owner is one of the owners of.  
    * Remember to take a copy before deeding because you cannot undeed something.

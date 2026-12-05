@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llBase64ToInteger( [[string]] str );
 Returns an integer representing the Base64-decoded big-endian value of str. Returns zero if str is longer than 8 characters; the return value is unpredictable if str contains fewer than 6 characters.
 
-   * [[string]] **str** – Base64-encoded string to decode.
+* [[string]] **str** – Base64-encoded string to decode.
 
 ## Caveats
 * If **str** contains fewer than 6 characters, any incomplete least-significant bytes of the integer are set to 0.

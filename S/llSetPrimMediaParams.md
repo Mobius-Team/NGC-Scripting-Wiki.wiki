@@ -1,11 +1,11 @@
 # [Function](functions): [[integer]] llSetPrimMediaParams( [[integer]] face, [[list]] params );
 Sets the media parameters specified by params on the designated face of the prim. Returns an integer STATUS_* flag detailing success or failure.
 
-   * [[integer]] **face** – Face number (side) of the prim.
-   * [[list]] **params** – A set of property-value pairs (in no particular order) specifying media parameters.
+* [[integer]] **face** – Face number (side) of the prim.
+* [[list]] **params** – A set of property-value pairs (in no particular order) specifying media parameters.
 
 ## Caveats
-   * This function causes the script to sleep for 1 second.
+* This function causes the script to sleep for 1 second.
 * If prim-media is not already on this object, add it.
 * Params not specified are unchanged, or if new media is added set to the default specified.
 * Both width and height must be specified together to work, and they narrow the texture space while inversely widening the aperture.
@@ -41,7 +41,7 @@ ref: [original source](https://wiki.secondlife.com/wiki/How_to_Align_a_Shared_Me
 ## See Also
 ### Functions
 * [[llSetLinkMedia]]
-   * [[llGetPrimMediaParams]]
-   * [[llClearPrimMedia]]
+* [[llGetPrimMediaParams]]
+* [[llClearPrimMedia]]
 ### Articles
 * [/Tricks](https://wiki.secondlife.com/wiki//Tricks)

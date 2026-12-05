@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llGetScriptState( [[string]] script );
 Returns a boolean integer indicating whether the specified script in the prim's inventory is running (returns TRUE if running, FALSE otherwise).
 
-   * [[string]] **script** – Name of the script in the prim's inventory.
+* [[string]] **script** – Name of the script in the prim's inventory.
 
 ## Examples
 ### Example 1
@@ -73,4 +73,4 @@ default
 ## See Also
 ### Functions
 * [[llSetScriptState]]
-   * [[llResetOtherScript]]
+* [[llResetOtherScript]]

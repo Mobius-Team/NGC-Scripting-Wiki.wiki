@@ -25,5 +25,5 @@ default
 ## See Also
 ### Functions
 * [[llGetEnv]] – for region settings that don't fit in a flag
-   * [[llGetParcelFlags]]
-   * [[llRequestSimulatorData]]
+* [[llGetParcelFlags]]
+* [[llRequestSimulatorData]]

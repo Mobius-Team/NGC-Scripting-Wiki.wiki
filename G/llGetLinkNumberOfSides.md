@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llGetLinkNumberOfSides( [[integer]] link );
 Returns an integer representing the number of sides (faces) of the linked prim specified by link.
 
-   * [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
+* [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
 
 See Face for more information about faces and the conditions that control the number of faces a prim will have.
 
@@ -22,5 +22,5 @@ default
 ## See Also
 ### Functions
 * [[llGetNumberOfSides]]
-   * [[llSetLinkColor]]
-   * [[llSetLinkTexture]]
+* [[llSetLinkColor]]
+* [[llSetLinkTexture]]

@@ -1,9 +1,9 @@
 # [Function](functions): llFleeFrom( [[vector]] position, [[float]] distance, [[list]] options );
 Directs a pathfinding character to keep the specified distance from the target position vector (within the region or adjacent regions).
 
-   * [[vector]] **position** – Position vector in region coordinates from which to flee.
-   * [[float]] **distance** – Distance in meters to keep from the position.
-   * [[list]] **options** – No options currently available (should be empty list).
+* [[vector]] **position** – Position vector in region coordinates from which to flee.
+* [[float]] **distance** – Distance in meters to keep from the position.
+* [[list]] **options** – No options currently available (should be empty list).
 
 ## Caveats
 * Must use llCreateCharacter or script won't compile.
@@ -63,4 +63,4 @@ llFleeFrom(<0.0, 512.0, 0.0>, 20.0, []);
 * [[llUpdateCharacter]]
 * [[llWanderWithin]]
 ### Events
-* [path_update](https://wiki.secondlife.com/wiki/path_update)
+* [[path_update]]

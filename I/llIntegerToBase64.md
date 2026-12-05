@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llIntegerToBase64( [[integer]] number );
 Returns an 8-character Base64 string representing the big-endian encoded value of number.
 
-   * [[integer]] **number** – Integer number to encode.
+* [[integer]] **number** – Integer number to encode.
 
 ## Examples
 ### Example 1
@@ -35,5 +35,5 @@ If you are looking for full Unicode translation, not just ASCII7 see: [Combined_
 ## See Also
 ### Functions
 * [[llBase64ToInteger]]
-   * [[llBase64ToString]]
-   * [[llStringToBase64]]
+* [[llBase64ToString]]
+* [[llStringToBase64]]

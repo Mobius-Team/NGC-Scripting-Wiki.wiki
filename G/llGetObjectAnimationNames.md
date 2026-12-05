@@ -67,4 +67,4 @@ Animated objects work by associating a skeleton with a linkset containing one or
 ## See Also
 ### Functions
 * [[llStartObjectAnimation]] – Start playing an animation in the current object
-   * [[llStopObjectAnimation]] – Stop playing an animation in the current object
+* [[llStopObjectAnimation]] – Stop playing an animation in the current object

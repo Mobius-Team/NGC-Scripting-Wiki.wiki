@@ -2,11 +2,11 @@
 Asynchronously requests one HTTP URL for use by this script, triggering an http_request event. Returns a key query handle.
 
 ## Caveats
-* HTTP-in is not on the usual [HTTP](https://wiki.secondlife.com/wiki/HTTP) port number; the URL it provided in the [http_request](https://wiki.secondlife.com/wiki/http_request) event includes the correct port number.
+* HTTP-in is not on the usual [HTTP](https://wiki.secondlife.com/wiki/HTTP) port number; the URL it provided in the [[http_request]] event includes the correct port number.
 * Your script (and any client that uses it) should not "validate" the provided URL; in particular, do not assume that it maps to any particular address, or is in any particular domain. These will change during the uplift of Second Life to the cloud, and may be more dynamic following that uplift (Occurred *ca.* 2020.).
 * Use of this function is [throttled](https://wiki.secondlife.com/wiki/Limits). Although it has no forced sleep time, too many requests (5-ish) in a short period will cause all further requests to be denied until the script stops requesting URLs for at least 1 second. Using an [[llSleep]] of 0.6 seconds or greater between each request will prevent you from being throttled.
-* When a region is (re)started all [HTTP server](https://wiki.secondlife.com/wiki/http_request) URLs are automatically released and invalidated.
-   * Use [CHANGED_REGION_START](https://wiki.secondlife.com/wiki/CHANGED_REGION_START) to detect this so new URL can be requested.
+* When a region is (re)started all [[HTTP server|http_request]] URLs are automatically released and invalidated.
+   * Use [[CHANGED_REGION_START]] to detect this so new URL can be requested.
 * The number of available URLs is a limited resource, that is to say, a script can only have so many open URLs. See [LSL http_server#Resource Limitations](https://wiki.secondlife.com/wiki/LSL_http_server#Resource_Limitations) for details.
 * When abandoning a URL, release it with [[llReleaseURL]], to avoid leaks. Resetting the script, or deleting the prim, will also suffice to release URLs.
 * Unlike [[listeners|llListen]], URLs persist across state changes
@@ -111,12 +111,15 @@ default
 This script will, as you can see, use all URLs available on your land because it does not remove the old URLs before requesting a new one.
 Just store the old URL in a global variable and release it with [[llReleaseURL]].
 
+## Notes
+> Another comment on resilient programming: getting a global resource, an HTTP listener in this case, should always be considered an operation that can fail for transitory reasons (as well as permanent ones). In this case, LSL folds retryable and permanent errors into the same error status and there's no opportunity for a script writer to distinguish the two cases. But a reasonable way to handle this is sleeping with limited retries before failing hard in the LSL code.
+
 ## See Also
 ### Functions
 * [[llRequestSecureURL]]
-   * [[llGetFreeURLs]]
-   * [[llReleaseURL]]
-   * [[llHTTPResponse]]
-   * [[llGetHTTPHeader]]
+* [[llGetFreeURLs]]
+* [[llReleaseURL]]
+* [[llHTTPResponse]]
+* [[llGetHTTPHeader]]
 ### Articles
 * [LSL http server](https://wiki.secondlife.com/wiki/LSL_http_server)

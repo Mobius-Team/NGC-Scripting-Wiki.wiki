@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llGetObjectPrimCount( [[key]] prim );
 Returns an integer representing the total number of prims in the object containing the specified prim.
 
-   * [[key]] **prim** – UUID of the prim in the same region.
+* [[key]] **prim** – UUID of the prim in the same region.
 
 Avatars sitting on the object are not counted. Zero is returned if **prim**: (A) is not found, (B) is part of an attachment, or (C) is not a prim.
 
@@ -35,4 +35,4 @@ default
 ## See Also
 ### Functions
 * [[llGetNumberOfPrims]] – Returns the number of prims in the current object.
-   * [[llGetObjectLinkKey]] – Returns the key of the link in the linkset an object.
+* [[llGetObjectLinkKey]] – Returns the key of the link in the linkset an object.

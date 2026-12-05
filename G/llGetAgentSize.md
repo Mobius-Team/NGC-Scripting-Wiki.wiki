@@ -1,7 +1,7 @@
 # [Function](functions): [[vector]] llGetAgentSize( [[key]] avatar );
 Returns a vector representing the estimated bounding box size of the specified avatar, or ZERO_VECTOR if they are not in the same region.
 
-   * [[key]] **avatar** – UUID of the avatar in the same region.
+* [[key]] **avatar** – UUID of the avatar in the same region.
 
 `ZERO_VECTOR` is returned if **avatar** is not in the region or if it is not an avatar.
 
@@ -64,8 +64,8 @@ if (agentSize.z == 1.9) {
 ## See Also
 ### Functions
 * [[llGetObjectDetails]]
-   * [[llGetBoundingBox]]
-   * [[llGetAgentInfo]]
-   * [[llRequestAgentData]]
+* [[llGetBoundingBox]]
+* [[llGetAgentInfo]]
+* [[llRequestAgentData]]
 ### Articles
 * [Avatar body size](https://wiki.secondlife.com/wiki/Avatar_body_size)

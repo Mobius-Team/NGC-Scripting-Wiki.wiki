@@ -36,4 +36,4 @@ default {
 ## See Also
 ### Functions
 * [[llGroundRepel]]
-   * [[llSetHoverHeight]]
+* [[llSetHoverHeight]]

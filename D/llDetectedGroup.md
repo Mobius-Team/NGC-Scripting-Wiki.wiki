@@ -1,9 +1,9 @@
 # [Function](functions): [[integer]] llDetectedGroup( [[integer]] number );
 Returns TRUE if the detected object or avatar specified by number has the same active group as the prim containing the script. Returns FALSE if the group is not active or if they are not in the group.
 
-   * [[integer]] **number** – Index of the detection information.
+* [[integer]] **number** – Index of the detection information.
 
-Returns [FALSE](https://wiki.secondlife.com/wiki/FALSE) if **number** is out of range.
+Returns [[FALSE]] if **number** is out of range.
 
 ## Caveats
 * There is no way to detect if the prim is in the same group as one of the agent's inactive groups.

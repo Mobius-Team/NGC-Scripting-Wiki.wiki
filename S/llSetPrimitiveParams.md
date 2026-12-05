@@ -2,31 +2,31 @@
 ![Deprecated](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Deprecated.png)
 Deprecated (use [[llSetLinkPrimitiveParamsFast]] instead). Sets the prim's attributes according to rules.
 
-   * [[list]] **rules** – A list of PRIM_* rules and data to apply.
+* [[list]] **rules** – A list of PRIM_* rules and data to apply.
 
 ## Caveats
-   * This function causes the script to sleep for 0.2 seconds.
-   * This function is deprecated; use [[llSetLinkPrimitiveParamsFast]] instead.
-* [PRIM_SIZE](https://wiki.secondlife.com/wiki/PRIM_SIZE) has similar constraints to [[llSetScale]] and fails silently on physical prims/links. One workaround is to set items to non-physical before changing their size, then changing them back to physical; this can be accomplished in a single [[llSetLinkPrimitiveParamsFast]] command using [PRIM_LINK_TARGET](https://wiki.secondlife.com/wiki/PRIM_LINK_TARGET).
-* [PRIM_PHANTOM](https://wiki.secondlife.com/wiki/PRIM_PHANTOM), [PRIM_PHYSICS](https://wiki.secondlife.com/wiki/PRIM_PHYSICS) and [PRIM_TEMP_ON_REZ](https://wiki.secondlife.com/wiki/PRIM_TEMP_ON_REZ) applies to the entire object ([linkset](https://wiki.secondlife.com/wiki/Link#Link_Set)).
+* This function causes the script to sleep for 0.2 seconds.
+* This function is deprecated; use [[llSetLinkPrimitiveParamsFast]] instead.
+* [[PRIM_SIZE]] has similar constraints to [[llSetScale]] and fails silently on physical prims/links. One workaround is to set items to non-physical before changing their size, then changing them back to physical; this can be accomplished in a single [[llSetLinkPrimitiveParamsFast]] command using [[PRIM_LINK_TARGET]].
+* [[PRIM_PHANTOM]], [[PRIM_PHYSICS]] and [[PRIM_TEMP_ON_REZ]] applies to the entire object ([linkset](https://wiki.secondlife.com/wiki/Link#Link_Set)).
 * Values may drift, become truncated or be range-limited. Some limits are applied by the client during deserialization and before rendering, others are applied by the simulator before storing the values.
    * When testing [[vector]]s and [[rotation]]s use [[llVecDist]] and [[llAngleBetween]] (respectively) to perform fuzzy tests.
-* [PRIM_LINK_TARGET](https://wiki.secondlife.com/wiki/PRIM_LINK_TARGET) is a special parameter which can be inserted to perform actions on multiple prims on the [linkset](https://wiki.secondlife.com/wiki/Link#Link_Set) with one call.
-* Scripts written before September 2004 that use [PRIM_TYPE](https://wiki.secondlife.com/wiki/PRIM_TYPE) depend on PRIM_TYPE to have the value 1; if these scripts are recompiled, the new value of PRIM_TYPE will be used, causing errors at runtime.
+* [[PRIM_LINK_TARGET]] is a special parameter which can be inserted to perform actions on multiple prims on the [linkset](https://wiki.secondlife.com/wiki/Link#Link_Set) with one call.
+* Scripts written before September 2004 that use [[PRIM_TYPE]] depend on PRIM_TYPE to have the value 1; if these scripts are recompiled, the new value of PRIM_TYPE will be used, causing errors at runtime.
    * To fix this, replace the PRIM_TYPE flag with the value 1 or update to the newer PRIM_TYPE syntax.
-* [PRIM_ROTATION](https://wiki.secondlife.com/wiki/PRIM_ROTATION) is bugged in child prims. See [[Useful Snippets|llSetPrimitiveParams]] for a workaround, or the linked SVC-93 issue below.
+* [[PRIM_ROTATION]] is bugged in child prims. See [[Useful Snippets|llSetPrimitiveParams]] for a workaround, or the linked SVC-93 issue below.
 * This function will return an error if given data of the wrong type. This is problematic when providing data from user input or notecard. To remedy this, see [List Cast](https://wiki.secondlife.com/wiki/list_cast) function.
-* Applying an operation to [LINK_SET](https://wiki.secondlife.com/wiki/LINK_SET) will apply it first to the root prim, then to each child prim.
+* Applying an operation to [[LINK_SET]] will apply it first to the root prim, then to each child prim.
 * The sim will clamp attributes before storing them.
 * The client will clamp attributes before rendering.
 * **Some prim properties are reset** by this function
    * A flexible prim will become not flexible
    * A sliced prim will become unsliced
   In order to preserve properties they must be saved and explicitly set in the function call
-When wanting to change the alpha value of a face, please consider using [[llSetLinkAlpha]](integer link, float alpha, integer face); instead of [[llSetLinkPrimitiveParamsFast]](integer link, [ [PRIM_COLOR](https://wiki.secondlife.com/wiki/PRIM_COLOR), integer face, vector color, float alpha ]);, that way you don't have to mess with the color settings. Also don't expect [[llSetLinkPrimitiveParamsFast]] being faster than [[llSetText]] when setting a float text property within a loop like at "% loading" status bars. Measurements showed llSetText being 3-4 times faster. That also might applies for similar functions.
-* Attempting to change [PRIM_TYPE](https://wiki.secondlife.com/wiki/PRIM_TYPE) of a [mesh](https://wiki.secondlife.com/wiki/mesh) object has no effect.
-   * Keeping the PRIM_TYPE as [PRIM_TYPE_SCULPT](https://wiki.secondlife.com/wiki/PRIM_TYPE_SCULPT) and trying to set a different sculpt map or sculpt flags on a mesh also does nothing. Additionally, a script residing inside a mesh type prim cannot change the sculpt parameters of *any* prim in the linkset.
-* The caveats described at [[|llSetClickAction|llSetClickAction]] all apply to [PRIM_CLICK_ACTION](https://wiki.secondlife.com/wiki/PRIM_CLICK_ACTION).
+When wanting to change the alpha value of a face, please consider using [[llSetLinkAlpha]](integer link, float alpha, integer face); instead of [[llSetLinkPrimitiveParamsFast]](integer link, [ [[PRIM_COLOR]], integer face, vector color, float alpha ]);, that way you don't have to mess with the color settings. Also don't expect [[llSetLinkPrimitiveParamsFast]] being faster than [[llSetText]] when setting a float text property within a loop like at "% loading" status bars. Measurements showed llSetText being 3-4 times faster. That also might applies for similar functions.
+* Attempting to change [[PRIM_TYPE]] of a [mesh](https://wiki.secondlife.com/wiki/mesh) object has no effect.
+   * Keeping the PRIM_TYPE as [[PRIM_TYPE_SCULPT]] and trying to set a different sculpt map or sculpt flags on a mesh also does nothing. Additionally, a script residing inside a mesh type prim cannot change the sculpt parameters of *any* prim in the linkset.
+* The caveats described at [[|llSetClickAction|llSetClickAction]] all apply to [[PRIM_CLICK_ACTION]].
 
 ## Examples
 A simple script to light up a prim in a [linkset](https://wiki.secondlife.com/wiki/Link#Link_Set) when touched, and unlight the others using llSetLinkPrimitiveParams, when script is installed in the root prim of the linkset.
@@ -83,9 +83,9 @@ default
 }
 ```
 
-You can use one function call instead of two when making use of [PRIM_LINK_TARGET](https://wiki.secondlife.com/wiki/PRIM_LINK_TARGET).
+You can use one function call instead of two when making use of [[PRIM_LINK_TARGET]].
 
-**Preferred method using [PRIM_LINK_TARGET](https://wiki.secondlife.com/wiki/PRIM_LINK_TARGET)**
+**Preferred method using [[PRIM_LINK_TARGET]]**
 
 ```LSL
 //  color the root prim red and the first linked-prim green
@@ -215,7 +215,7 @@ default
 ## Notes
 The old PRIM_TYPE interface (labeled PRIM_TYPE_LEGACY), while technically retired, can still be used.
 
-### [PRIM_POSITION](https://wiki.secondlife.com/wiki/PRIM_POSITION)
+### [[PRIM_POSITION]]
 
 ```LSL
 //-- PRIM_ROTATION workaround for child prims (works in unattached objects only)
@@ -234,13 +234,13 @@ llSetLinkPrimitiveParamsFast(linknumber, [
 ## See Also
 ### Functions
 * [[llGetPrimitiveParams]] – Get many primitive parameters
-   * [[llSetLinkPrimitiveParams]] – Set parameters on other prims in linkset
-   * [[llGetLinkPrimitiveParams]] – Get many primitive parameters of other prims in likset
-   * [[llSetLinkPrimitiveParamsFast]] – Set parameters on other prims in linkset without sleep
-   * [[llSetAlpha]] – Simpler way to set alpha (transparency) without (re-)setting color.
-   * [[llSetTexture]] – Simpler way to set texture
-   * [[llSetColor]] – Simpler way to set color
-   * [[llSetScale]] – Simpler way to set scale
-   * [[llSetStatus]] – Simpler way to set physics and phantom
+* [[llSetLinkPrimitiveParams]] – Set parameters on other prims in linkset
+* [[llGetLinkPrimitiveParams]] – Get many primitive parameters of other prims in likset
+* [[llSetLinkPrimitiveParamsFast]] – Set parameters on other prims in linkset without sleep
+* [[llSetAlpha]] – Simpler way to set alpha (transparency) without (re-)setting color.
+* [[llSetTexture]] – Simpler way to set texture
+* [[llSetColor]] – Simpler way to set color
+* [[llSetScale]] – Simpler way to set scale
+* [[llSetStatus]] – Simpler way to set physics and phantom
 ### Articles
 * [Internal Textures](https://wiki.secondlife.com/wiki/Internal_Textures)

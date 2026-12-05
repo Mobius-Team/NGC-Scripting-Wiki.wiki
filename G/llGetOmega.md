@@ -25,8 +25,8 @@ default
 ## See Also
 ### Functions
 * [[llGetAccel]]
-   * [[llGetVel]]
-   * [[llGetForce]] – Gets the objects force
-   * [[llGetTorque]]
-   * [[llGetMass]]
-   * [[llTargetOmega]] – Rotates the object around axis
+* [[llGetVel]]
+* [[llGetForce]] – Gets the objects force
+* [[llGetTorque]]
+* [[llGetMass]]
+* [[llTargetOmega]] – Rotates the object around axis

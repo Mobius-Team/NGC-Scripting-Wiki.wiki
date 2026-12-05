@@ -1,7 +1,7 @@
 # [Function](functions): [[key]] llName2Key( [[string]] name );
 Requests the key (UUID) of the avatar name in the current region. Returns NULL_KEY if no matching agent is present. Formats are 'First Last' or 'first.last' (assumes 'Resident' if last name is omitted; case-insensitive).
 
-   * [[string]] **name** – Name of the avatar (e.g., 'First Last' or 'first.last').
+* [[string]] **name** – Name of the avatar (e.g., 'First Last' or 'first.last').
 
 ## Caveats
 * This function does not operate on historical names. For historical name lookup use [[llRequestUserKey]].

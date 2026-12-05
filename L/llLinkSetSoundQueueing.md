@@ -1,8 +1,8 @@
 # [Function](functions): llLinkSetSoundQueueing( [[integer]] link, [[integer]] queue );
 Enables or disables sound queuing on the linked prim link. When set to TRUE, sounds will queue and play in sequence.
 
-   * [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
-   * [[integer]] **queue** – Boolean. If TRUE, sound queuing is enabled; if FALSE, it is disabled.
+* [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
+* [[integer]] **queue** – Boolean. If TRUE, sound queuing is enabled; if FALSE, it is disabled.
 
 ## Caveats
 * The sound queue is only 1 level deep - this means that beside the sound that is currently playing, there can only be 1 sound in reserve. The sound queue is first-come, first-serve.* [SVC-4260](https://wiki.secondlife.com/wiki/#SVC-4260)
@@ -41,6 +41,6 @@ default
 ## See Also
 ### Functions
 * [[llLoopSound]]
-   * [[llLoopSoundSlave]] – Plays a looped sound attached, synced with the master.
-   * [[llPlaySoundSlave]] – Plays a sound once attached, synced with the master.
-   * [[llAdjustSoundVolume]] – Adjusts the volume of playing sound(s).
+* [[llLoopSoundSlave]] – Plays a looped sound attached, synced with the master.
+* [[llPlaySoundSlave]] – Plays a sound once attached, synced with the master.
+* [[llAdjustSoundVolume]] – Adjusts the volume of playing sound(s).

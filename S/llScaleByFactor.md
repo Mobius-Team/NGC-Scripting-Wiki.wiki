@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llScaleByFactor( [[float]] scaling_factor );
 Attempts to uniformly resize the entire object by scaling_factor, maintaining size-position ratios of the prims. Fails if the linkset is physical, a pathfinding character, in keyframed motion, would exceed prim scale/linkability limits, or would overflow parcel capacity.
 
-   * [[float]] **scaling_factor** – Multiplier scale factor to apply to the prim sizes and their local positions.
+* [[float]] **scaling_factor** – Multiplier scale factor to apply to the prim sizes and their local positions.
 
 ## Caveats
 * Due to floating point precision issues (often, sqrt(x*x) != x), avoid rescaling by the values returned by [[llGetMinScaleFactor]] and [[llGetMaxScaleFactor]].  To guarantee successful rescaling, use values slightly within the limits returned by those functions.
@@ -43,5 +43,5 @@ default
 ## See Also
 ### Functions
 * [[llScaleByFactor]]
-   * [[llGetMaxScaleFactor]]
-   * [[llGetMinScaleFactor]]
+* [[llGetMaxScaleFactor]]
+* [[llGetMinScaleFactor]]

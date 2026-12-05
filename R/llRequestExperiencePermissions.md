@@ -2,25 +2,25 @@
 ![Exp](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Exp.png)
 Requests permission from the specified agent to participate in the experience. These permissions are persistent and apply grid-wide across all scripts in the experience, automatically triggering experience_permissions or experience_permissions_denied.
 
-   * [[key]] **agent** – UUID of the agent to request permissions from.
-   * [[string]] **name** – Deprecated parameter (no longer used).
+* [[key]] **agent** – UUID of the agent to request permissions from.
+* [[string]] **name** – Deprecated parameter (no longer used).
 
-This request is similar to [[llRequestPermissions]] with all the following permissions: [PERMISSION_TAKE_CONTROLS](https://wiki.secondlife.com/wiki/PERMISSION_TAKE_CONTROLS), [PERMISSION_TRIGGER_ANIMATION](https://wiki.secondlife.com/wiki/PERMISSION_TRIGGER_ANIMATION), [PERMISSION_ATTACH](https://wiki.secondlife.com/wiki/PERMISSION_ATTACH), [PERMISSION_TRACK_CAMERA](https://wiki.secondlife.com/wiki/PERMISSION_TRACK_CAMERA), [PERMISSION_CONTROL_CAMERA](https://wiki.secondlife.com/wiki/PERMISSION_CONTROL_CAMERA) and [PERMISSION_TELEPORT](https://wiki.secondlife.com/wiki/PERMISSION_TELEPORT).  However, unlike [[llRequestPermissions]], the decision to allow or block the request is persistent and applies to all scripts using the experience grid-wide.  
+This request is similar to [[llRequestPermissions]] with all the following permissions: [[PERMISSION_TAKE_CONTROLS]], [[PERMISSION_TRIGGER_ANIMATION]], [[PERMISSION_ATTACH]], [[PERMISSION_TRACK_CAMERA]], [[PERMISSION_CONTROL_CAMERA]] and [[PERMISSION_TELEPORT]].  However, unlike [[llRequestPermissions]], the decision to allow or block the request is persistent and applies to all scripts using the experience grid-wide.  
 
 Subsequent calls to llRequestExperiencePermissions from scripts in the experience will receive the same response automatically with no user interaction.  
 
-Either [experience_permissions](https://wiki.secondlife.com/wiki/experience_permissions) or [experience_permissions_denied](https://wiki.secondlife.com/wiki/experience_permissions_denied) will be generated in response to this call. If no response is given by the [agent](https://wiki.secondlife.com/wiki/agent), the request will time out after at least 5 minutes. Multiple requests by the same [script](https://wiki.secondlife.com/wiki/script) can be made during this time out though the script can only have permission for one agent at a time.   
+Either [[experience_permissions]] or [[experience_permissions_denied]] will be generated in response to this call. If no response is given by the [agent](https://wiki.secondlife.com/wiki/agent), the request will time out after at least 5 minutes. Multiple requests by the same [script](https://wiki.secondlife.com/wiki/script) can be made during this time out though the script can only have permission for one agent at a time.   
 
 Agents in [god mode](https://wiki.secondlife.com/wiki/god_mode) will always see the permission dialog even if the experience has been previously approved.  
 
 Outstanding permission requests will be lost if the script is de-[rezzed](https://wiki.secondlife.com/wiki/Rez), moved to another [region](https://wiki.secondlife.com/wiki/region), or reset.
 
 ## Caveats
-   * This function requires an [[Experience|Experience-Tools]].
+* This function requires an [[Experience|Experience-Tools]].
 
 ## Examples
 ### Example 1
-This is a shell for a [HUD](https://wiki.secondlife.com/wiki/HUD) Dispenser.  It detects an [avatar](https://wiki.secondlife.com/wiki/avatar) by the [collision](https://wiki.secondlife.com/wiki/collision) event, then rezzes an object that will request experience permissions and attach to the avatar:
+This is a shell for a [HUD](https://wiki.secondlife.com/wiki/HUD) Dispenser.  It detects an [avatar](https://wiki.secondlife.com/wiki/avatar) by the [[collision]] event, then rezzes an object that will request experience permissions and attach to the avatar:
 
 ```LSL
 default
@@ -141,5 +141,5 @@ state running
 
 ## See Also
 ### Events
-* [experience_permissions](https://wiki.secondlife.com/wiki/experience_permissions)
-* [experience_permissions_denied](https://wiki.secondlife.com/wiki/experience_permissions_denied)
+* [[experience_permissions]]
+* [[experience_permissions_denied]]

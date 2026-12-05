@@ -1,11 +1,11 @@
 # [Function](functions): llInstantMessage( [[key]] agent, [[string]] msg );
 Sends an instant message containing msg to the agent identified by their key.
 
-   * [[key]] **agent** – UUID of the destination agent.
-   * [[string]] **msg** – Text message string to send.
+* [[key]] **agent** – UUID of the destination agent.
+* [[string]] **msg** – Text message string to send.
 
 ## Caveats
-   * This function causes the script to sleep for 2 seconds.
+* This function causes the script to sleep for 2 seconds.
 * All [object](https://wiki.secondlife.com/wiki/object) IMs are throttled at a maximum of 2500 per 30mins, per owner, per [region](https://wiki.secondlife.com/wiki/region), in a rolling window. This includes IMs sent after the throttle is in place.
    * Throttled IMs are dropped. for implementation see [[notes|llInstantMessage]] below.
 * Messages longer than 1023 bytes will be truncated to 1023 bytes. This can convey 1023 ASCII characters, or fewer if non-ASCII characters are present.
@@ -54,8 +54,8 @@ default
 ## See Also
 ### Functions
 * [[llOwnerSay]] – Sends chat region wide to owner
-   * [[llRegionSay]] – Sends chat region wide
-   * [[llRegionSayTo]] – Sends chat region wide to a specific prim/avatar
-   * [[llWhisper]] – Sends chat limited to 10 meters
-   * [[llSay]] – Sends chat limited to 20 meters
-   * [[llShout]] – Sends chat limited to 100 meters
+* [[llRegionSay]] – Sends chat region wide
+* [[llRegionSayTo]] – Sends chat region wide to a specific prim/avatar
+* [[llWhisper]] – Sends chat limited to 10 meters
+* [[llSay]] – Sends chat limited to 20 meters
+* [[llShout]] – Sends chat limited to 100 meters

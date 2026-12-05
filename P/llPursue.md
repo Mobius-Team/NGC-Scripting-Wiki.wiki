@@ -1,8 +1,8 @@
 # [Function](functions): llPursue( [[key]] target, [[list]] options );
 Directs a pathfinding character to pursue and chase target, configured by the parameters specified in options.
 
-   * [[key]] **target** – UUID of the group, avatar, or object to pursue.
-   * [[list]] **options** – A list of options to configure pursuit behavior.
+* [[key]] **target** – UUID of the group, avatar, or object to pursue.
+* [[list]] **options** – A list of options to configure pursuit behavior.
 
 ## Caveats
 * Must use llCreateCharacter or script crash (script error)
@@ -42,4 +42,4 @@ default
 * [[llUpdateCharacter]]
 * [[llWanderWithin]]
 ### Events
-* [path_update](https://wiki.secondlife.com/wiki/path_update)
+* [[path_update]]

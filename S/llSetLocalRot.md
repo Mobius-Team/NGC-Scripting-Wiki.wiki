@@ -1,14 +1,14 @@
 # [Function](functions): llSetLocalRot( [[rotation]] rot );
 Sets the rotation of a child prim relative to its root prim using rot.
 
-   * [[rotation]] **rot** – Local rotation to set.
+* [[rotation]] **rot** – Local rotation to set.
 
 ## Caveats
-   * This function causes the script to sleep for 0.2 seconds.
+* This function causes the script to sleep for 0.2 seconds.
 
 ## Examples
 ### Example 1
-Drop this script into a *child* prim to rotate it in 1 degree increments on each [touch](https://wiki.secondlife.com/wiki/touch).
+Drop this script into a *child* prim to rotate it in 1 degree increments on each [[touch]].
 
 ```LSL
 rotation rot_xyzs;
@@ -40,11 +40,11 @@ llSetLinkPrimitiveParamsFast( target_prim, [PRIM_ROT_LOCAL, rot] );
 ## See Also
 ### Functions
 * [[llGetRot]]
-   * [[llGetLocalRot]]
-   * [[llGetRootRotation]]
-   * [[llGetPrimitiveParams]]
-   * [[llGetLinkPrimitiveParams]]
-   * [[llSetRot]]
-   * [[llSetPrimitiveParams]]
-   * [[llSetLinkPrimitiveParams]]
-   * [[llSetLinkPrimitiveParamsFast]]
+* [[llGetLocalRot]]
+* [[llGetRootRotation]]
+* [[llGetPrimitiveParams]]
+* [[llGetLinkPrimitiveParams]]
+* [[llSetRot]]
+* [[llSetPrimitiveParams]]
+* [[llSetLinkPrimitiveParams]]
+* [[llSetLinkPrimitiveParamsFast]]

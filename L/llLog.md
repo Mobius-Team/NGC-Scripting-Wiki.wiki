@@ -1,7 +1,7 @@
 # [Function](functions): [[float]] llLog( [[float]] val );
 Returns natural (base e) logarithm of val. If negative, return 0.0.
 
-   * [[float]] **val** – Number to compute the logarithm of.
+* [[float]] **val** – Number to compute the logarithm of.
 
 To get the base 10 logarithm use llLog10.
 
@@ -58,7 +58,7 @@ If Base is a constant, your script will run faster if you calculate it's log and
 ## See Also
 ### Functions
 * [[llLog10]]
-   * [[llPow]]
-   * [[llSqrt]]
+* [[llPow]]
+* [[llSqrt]]
 ### Articles
 * [Natural logarithm](https://en.wikipedia.org/wiki/Natural_logarithm)

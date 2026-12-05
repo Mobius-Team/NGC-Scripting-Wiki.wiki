@@ -1,8 +1,8 @@
 # [Function](functions): [[string]] llComputeHash( [[string]] message, [[string]] algorithm );
 Returns a hex-encoded hash digest string of message using the specified cryptographic algorithm.
 
-   * [[string]] **message** – Message string to be hashed.
-   * [[string]] **algorithm** – Cryptographic digest algorithm to use (e.g., md5, sha1, sha224, sha256, sha384, or sha512).
+* [[string]] **message** – Message string to be hashed.
+* [[string]] **algorithm** – Cryptographic digest algorithm to use (e.g., md5, sha1, sha224, sha256, sha384, or sha512).
 
 Supported values of **algorithm** are **md5**, **md5_sha1**, **sha1**, **sha224**, **sha256**, **sha384**, **sha512**.
 
@@ -39,8 +39,8 @@ default
 ## See Also
 ### Functions
 * [[llSignRSA]]
-   * [[llVerifyRSA]]
-   * [[llHMAC]]
-   * [[llSHA1String]]
-   * [[llSHA256String]]
-   * [[llMD5String]]
+* [[llVerifyRSA]]
+* [[llHMAC]]
+* [[llSHA1String]]
+* [[llSHA256String]]
+* [[llMD5String]]

@@ -1,10 +1,10 @@
 # [Function](functions): llStartAnimation( [[string]] anim );
 Starts the animation anim (inventory or built-in) on the avatar who granted the script the PERMISSION_TRIGGER_ANIMATION permission (automatically granted for attached or sat-on objects).
 
-   * [[string]] **anim** – Name of the animation in the prim's inventory, or the built-in animation name.
+* [[string]] **anim** – Name of the animation in the prim's inventory, or the built-in animation name.
 
 ## Caveats
-   * Requires the `PERMISSION_TRIGGER_ANIMATION` permission.
+* Requires the `PERMISSION_TRIGGER_ANIMATION` permission.
 * Only 30 animations can be played at a time.  (Prior to 1.25.4 the limit was 15 and prior to 1.25.3 there was no limit at all.)
 
 ## Examples

@@ -1,9 +1,9 @@
 # [Function](functions): [[vector]] llVecNorm( [[vector]] vec );
 Returns the normalized unit vector pointing the same direction as vec. If \<0, 0, 0>, return \<0, 0, 0>.
 
-   * [[vector]] **vec** – Vector to normalize.
+* [[vector]] **vec** – Vector to normalize.
 
-If **vec** is a [ZERO_VECTOR](https://wiki.secondlife.com/wiki/ZERO_VECTOR), than the value returned is a [ZERO_VECTOR](https://wiki.secondlife.com/wiki/ZERO_VECTOR).
+If **vec** is a [[ZERO_VECTOR]], than the value returned is a [[ZERO_VECTOR]].
 
 ## Examples
 ### Example 1
@@ -25,4 +25,4 @@ default {
 ## See Also
 ### Functions
 * [[llVecMag]]
-   * [[llVecDist]]
+* [[llVecDist]]

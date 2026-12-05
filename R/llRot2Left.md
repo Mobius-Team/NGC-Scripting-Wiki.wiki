@@ -1,7 +1,7 @@
 # [Function](functions): [[vector]] llRot2Left( [[rotation]] q );
 Returns the unit vector pointing toward positive Y (left) in the coordinate space of rotation q. Equivalent to \<0, 1, 0> * q.
 
-   * [[rotation]] **q** – Rotation to convert.
+* [[rotation]] **q** – Rotation to convert.
 
 Mathematically equivalent to:
 
@@ -38,6 +38,6 @@ Can be useful to identify the orientation of the local [sagittal-plane](https://
 ## See Also
 ### Functions
 * [[llRot2Up]]
-   * [[llRot2Fwd]]
-   * [[llRot2Axis]]
-   * [[llRot2Angle]]
+* [[llRot2Fwd]]
+* [[llRot2Axis]]
+* [[llRot2Angle]]

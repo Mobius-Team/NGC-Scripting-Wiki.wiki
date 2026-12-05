@@ -1,7 +1,7 @@
 # [Function](functions): llForceMouselook( [[integer]] mouselook );
 Sets whether any avatar sitting on this prim is forced into mouselook mode. Setting mouselook to TRUE forces the mode; FALSE (default) allows the avatar to keep their current camera mode.
 
-   * [[integer]] **mouselook** – Boolean. If TRUE, forces a sitting avatar into mouselook; if FALSE, allows them to keep their current camera mode.
+* [[integer]] **mouselook** – Boolean. If TRUE, forces a sitting avatar into mouselook; if FALSE, allows them to keep their current camera mode.
 
 A [[sit target|llSitTarget]] is not necessary for this function to work.
 
@@ -31,7 +31,7 @@ default
 ## See Also
 ### Functions
 * [[llAvatarOnSitTarget]]
-   * [[llGetAgentInfo]]
-   * [[llGetCameraRot]]
-   * [[llSetCameraAtOffset]]
-   * [[llSetCameraEyeOffset]]
+* [[llGetAgentInfo]]
+* [[llGetCameraRot]]
+* [[llSetCameraAtOffset]]
+* [[llSetCameraEyeOffset]]

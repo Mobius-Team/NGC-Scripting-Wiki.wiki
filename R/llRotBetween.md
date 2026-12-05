@@ -1,8 +1,8 @@
 # [Function](functions): [[rotation]] llRotBetween( [[vector]] start_vec, [[vector]] end_vec );
 Returns the shortest-path quaternion that rotates start_vec onto end_vec.
 
-   * [[vector]] **start_vec** – Starting vector.
-   * [[vector]] **end_vec** – Ending vector.
+* [[vector]] **start_vec** – Starting vector.
+* [[vector]] **end_vec** – Ending vector.
 
 **start** and **end** are *directions* and are relative to the origin <0.0, 0.0, 0.0>. If you have coordinates relative to a different origin, subtract that origin from the input vectors.
 
@@ -72,7 +72,7 @@ rotation RotBetween(vector start, vector end) //adjusts quaternion magnitude so 
 ## See Also
 ### Functions
 * [[llAngleBetween]]
-   * [[llRot2Fwd]]
-   * [[llRot2Left]]
-   * [[llRot2Up]]
-   * [[llVecNorm]]
+* [[llRot2Fwd]]
+* [[llRot2Left]]
+* [[llRot2Up]]
+* [[llVecNorm]]

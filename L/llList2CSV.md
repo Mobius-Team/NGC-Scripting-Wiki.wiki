@@ -1,11 +1,11 @@
 # [Function](functions): [[string]] llList2CSV( [[list]] src );
 Returns a string of comma-separated values taken in order from the list src.
 
-   * [[list]] **src** – Source list to convert.
+* [[list]] **src** – Source list to convert.
 
 More precisely the values are separated with a comma and a space (", ").
 
-This function's functionality is equivalent to `[[llDumpList2String]](**src**, ", ");`
+This function's functionality is equivalent to `llDumpList2String(src, ", ");`
 
 The result of this function is more or less the [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) format, but it does not conform in all its details.
 
@@ -32,8 +32,8 @@ default
 ## See Also
 ### Functions
 * [[llCSV2List]]
-   * [[llDumpList2String]]
-   * [[llParseString2List]]
-   * [[llParseStringKeepNulls]]
+* [[llDumpList2String]]
+* [[llParseString2List]]
+* [[llParseStringKeepNulls]]
 ### Articles
 * [Typecast](https://wiki.secondlife.com/wiki/Typecast)

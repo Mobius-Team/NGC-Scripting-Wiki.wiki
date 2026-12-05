@@ -1,12 +1,12 @@
 # [Function](functions): [[vector]] llDetectedGrab( [[integer]] number );
 Returns a vector representing the grab offset of the user touching the object. Only works in touch events and returns \<0.0, 0.0, 0.0> if number is not a valid index.
 
-   * [[integer]] **number** – Index of the detection information.
+* [[integer]] **number** – Index of the detection information.
 
 * If the object is [physical](https://wiki.secondlife.com/wiki/LSL_Glossary#physical), grabs are detected if the avatar has permission to move the object and the object is not [locked](https://wiki.secondlife.com/wiki/locked).
 * If the object is [nonphysical](https://wiki.secondlife.com/wiki/LSL_Glossary#nonphysical), grabs from all avatars are detected.
 
-Returns [<0.0, 0.0, 0.0>](https://wiki.secondlife.com/wiki/ZERO_VECTOR) if **number** is out of range or if called from an event other than the [touch](https://wiki.secondlife.com/wiki/touch) event.
+Returns [[<0.0, 0.0, 0.0>|ZERO_VECTOR]] if **number** is out of range or if called from an event other than the [[touch]] event.
 
 ## Caveats
 * When called in HUD attachments, values returned are affected by the wearer's position and rotation.
@@ -64,14 +64,14 @@ default
 ```
 
 ## Notes
-llDetectedGrab() is not blocked by [STATUS_BLOCK_GRAB](https://wiki.secondlife.com/wiki/STATUS_BLOCK_GRAB) or [STATUS_BLOCK_GRAB_OBJECT](https://wiki.secondlife.com/wiki/STATUS_BLOCK_GRAB_OBJECT).
+llDetectedGrab() is not blocked by [[STATUS_BLOCK_GRAB]] or [[STATUS_BLOCK_GRAB_OBJECT]].
 
 ## See Also
 ### Functions
 * [[llPassTouches]]
 ### Events
-* [touch_start](https://wiki.secondlife.com/wiki/touch_start)
-   * [touch](https://wiki.secondlife.com/wiki/touch)
-   * [touch_end](https://wiki.secondlife.com/wiki/touch_end)
+* [[touch_start]]
+* [[touch]]
+* [[touch_end]]
 ### Articles
 * Grab

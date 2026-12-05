@@ -1,8 +1,8 @@
 # [Function](functions): [[string]] llJsonValueType( [[string]] json, [[list]] specifiers );
 Parses the JSON string json and returns the JSON type constant (JSON_*) representing the value found at specifiers.
 
-   * [[string]] **json** – JSON string containing the value to query.
-   * [[list]] **specifiers** – A list of key names or array indices specifying the path to the value.
+* [[string]] **json** – JSON string containing the value to query.
+* [[list]] **specifiers** – A list of key names or array indices specifying the path to the value.
 
 See [Json usage in LSL](https://wiki.secondlife.com/wiki/Json_usage_in_LSL).
 
@@ -96,8 +96,8 @@ Jnested(string j,list rope){//goes trough each value of a nested JSON_ARRAY and 
 ## See Also
 ### Functions
 * [[llList2Json]]
-   * [[llJson2List]]
-   * [[llJsonSetValue]]
-   * [[llJsonGetValue]]
+* [[llJson2List]]
+* [[llJsonSetValue]]
+* [[llJsonGetValue]]
 ### Articles
 * [Typecast](https://wiki.secondlife.com/wiki/Typecast)

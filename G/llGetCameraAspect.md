@@ -2,7 +2,7 @@
 Returns a float representing the camera's current aspect ratio (width/height) of the agent who granted PERMISSION_TRACK_CAMERA. Returns 0.0 if permissions are not granted.
 
 ## Caveats
-   * Requires the `PERMISSION_TRACK_CAMERA` permission.
+* Requires the `PERMISSION_TRACK_CAMERA` permission.
 Returns zero when permissions have not been granted.
 
 ## Examples
@@ -58,8 +58,8 @@ The reported aspect ratio is based on values provided by the viewer to the simul
 ## See Also
 ### Functions
 * llGetCameraFOV
-   * llGetCameraPos
-   * llGetCameraRot
-   * llSetCameraParams
-   * llSetCameraAtOffset
-   * llSetCameraEyeOffset
+* llGetCameraPos
+* llGetCameraRot
+* llSetCameraParams
+* llSetCameraAtOffset
+* llSetCameraEyeOffset

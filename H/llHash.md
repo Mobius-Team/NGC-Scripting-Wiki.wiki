@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llHash( [[string]] val );
 Returns an integer representing the 32-bit hash value of the string val (returns 0 if the string is empty).
 
-   * [[string]] **val** – String to hash.
+* [[string]] **val** – String to hash.
 
 The SDBM algorithm provides a good general purpose hash function with a fairly even distribution across the 32 bit space in the general case. 
 The characters fed into the hash function are 32bit wide. 
@@ -64,7 +64,7 @@ integer pickIDForObject()
 ## See Also
 ### Functions
 * [[llOrd]] Convert a character into an ordinal
-   * [[llChar]] Convert an ordinal into a character
+* [[llChar]] Convert an ordinal into a character
 ### Articles
 * [List of hash functions](https://en.wikipedia.org/wiki/List_of_hash_functions)
-   * [Hash Collision Probabilities](https://preshing.com/20110504/hash-collision-probabilities/)
+* [Hash Collision Probabilities](https://preshing.com/20110504/hash-collision-probabilities/)

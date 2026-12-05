@@ -1,15 +1,15 @@
 # [Function](functions): llSetPayPrice( [[integer]] price, [[list]] quick_pay_buttons );
 Suggests default amounts for the pay text input field price and the four payment dialog quick_pay_buttons when an avatar pays this object.
 
-   * [[integer]] **price** – Default price integer shown in the text field (can accept PAY_* constants or positive values).
-   * [[list]] **quick_pay_buttons** – A list of four integer values or PAY_* constants specifying the button payment choices.
+* [[integer]] **price** – Default price integer shown in the text field (can accept PAY_* constants or positive values).
+* [[list]] **quick_pay_buttons** – A list of four integer values or PAY_* constants specifying the button payment choices.
 
 * {|
-* [PAY_HIDE](https://wiki.secondlife.com/wiki/PAY_HIDE)
+* [[PAY_HIDE]]
    * -1
    * *Description:* 0
    * Hides this quick pay button.
-* [PAY_DEFAULT](https://wiki.secondlife.com/wiki/PAY_DEFAULT)
+* [[PAY_DEFAULT]]
    * -2
    * Use the default value for this quick pay button.
 
@@ -30,12 +30,12 @@ Suggests default amounts for the pay text input field price and the four payment
    * There is currently a [viewer bug](https://feedback.secondlife.com/slua-alpha/p/child-prim-in-linkset-cannot-be-paid-if-previously-a-root-prim-with-llsetpaypric) where calls from child prims will **prevent** payment to the object.
 * Payment to a prim can be blocked by the llSetPayPrice() setting in the prim, which persists even if the script with llSetPayPrice() is removed.
 * **Caution:** Calling this function will enable payment on the prim (or the whole object if it is the root prim) for the current state, even when this state has no money event.
-* Otherwise, the pay option will only be shown in prims having a running script with a [money](https://wiki.secondlife.com/wiki/money) event (or in all the prims of the object if the root has a running script with a money event).
-* The effect seems to persist even if the script is recompiled with out the [[llSetPayPrice]] function, even if the script is replaced with another one which includes a [money](https://wiki.secondlife.com/wiki/money) event, but not [[llSetPayPrice]].
+* Otherwise, the pay option will only be shown in prims having a running script with a [[money]] event (or in all the prims of the object if the root has a running script with a money event).
+* The effect seems to persist even if the script is recompiled with out the [[llSetPayPrice]] function, even if the script is replaced with another one which includes a [[money]] event, but not [[llSetPayPrice]].
 * Money cannot be paid to an attachment; "Pay" will go directly to the wearer instead.
 * If **quick_pay_buttons** contains a negative value or zero, the button will not be shown at all.
    * However, zero is allowed for **price**, which is used to set the custom text field's value within the Pay window.
-* If *price* is [PAY_HIDE](https://wiki.secondlife.com/wiki/PAY_HIDE) and a payment is made that does not match any value in *quick_pay_buttons*, then the simulator will block the payment and the payer will receive an error message.
+* If *price* is [[PAY_HIDE]] and a payment is made that does not match any value in *quick_pay_buttons*, then the simulator will block the payment and the payer will receive an error message.
 
 ## Examples
 ### Example 1
@@ -88,4 +88,4 @@ state cash
 ### Functions
 * [[llGiveMoney]]
 ### Events
-* [money](https://wiki.secondlife.com/wiki/money)
+* [[money]]

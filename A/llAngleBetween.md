@@ -1,8 +1,8 @@
 # [Function](functions): [[float]] llAngleBetween( [[rotation]] start_rot, [[rotation]] end_rot );
 Returns the angle, in radians, between rotations start_rot and and end_rot.
 
-   * [[rotation]] **start_rot** – Starting rotation.
-   * [[rotation]] **end_rot** – Ending rotation.
+* [[rotation]] **start_rot** – Starting rotation.
+* [[rotation]] **end_rot** – Ending rotation.
 
 ## Examples
 ### Example 1
@@ -24,4 +24,4 @@ default
 ## See Also
 ### Functions
 * [[llRotBetween]]
-   * [[llRot2Angle]] – Similar functionality used for the Axis-Angle format
+* [[llRot2Angle]] – Similar functionality used for the Axis-Angle format

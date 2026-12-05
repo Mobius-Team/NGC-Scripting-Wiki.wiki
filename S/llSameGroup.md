@@ -1,13 +1,13 @@
 # [Function](functions): [[integer]] llSameGroup( [[key]] uuid );
 Returns TRUE if the agent or object specified by uuid is in the same region (simulator) and shares the same active group as the prim containing the script; returns FALSE otherwise.
 
-   * [[key]] **uuid** – UUID of the group, avatar, or prim to check.
+* [[key]] **uuid** – UUID of the group, avatar, or prim to check.
 
 The group of the prim the script is in is...
 * The group the prim is set-to
 * The group the prim is deeded-to 
 * The group the prim is otherwise [owned by](https://wiki.secondlife.com/wiki/Owner)
-* If no group information is set, the Mono used for this is [NULL_KEY](https://wiki.secondlife.com/wiki/NULL_KEY).
+* If no group information is set, the Mono used for this is [[NULL_KEY]].
 
 The group of the **uuid** is...
 * If **uuid** is a prim (known to the [region](https://wiki.secondlife.com/wiki/region))...
@@ -15,10 +15,10 @@ The group of the **uuid** is...
    * The group the prim is set-to
    * The group the prim is deeded-to 
    * The group the prim is otherwise owned by
-   * If no group information is set, the Mono used for this is [NULL_KEY](https://wiki.secondlife.com/wiki/NULL_KEY).
+   * If no group information is set, the Mono used for this is [[NULL_KEY]].
 * If **uuid** is an [avatar](https://wiki.secondlife.com/wiki/avatar) (known to the [region](https://wiki.secondlife.com/wiki/region))...
    * The active group of the avatar.
-   * If no group information is set, the Mono used for this is [NULL_KEY](https://wiki.secondlife.com/wiki/NULL_KEY).
+   * If no group information is set, the Mono used for this is [[NULL_KEY]].
 * Otherwise, treat **uuid** AS the Mono.
    * This means that instead of doing "Is the script's prim in the same group as **uuid**?", it becomes "Is the Mono of the script's prim equal to **uuid**?"
 
@@ -43,7 +43,7 @@ It answers these two questions:
 * "Is the Mono of the script's prim equal to **uuid**?"
 
 ## Caveats
-* Not so obvious is that it returns [TRUE](https://wiki.secondlife.com/wiki/TRUE) if the [object](https://wiki.secondlife.com/wiki/object) is not set to a group (i.e. "(none)") and either the [AV](https://wiki.secondlife.com/wiki/avatar) with the given [[key]] has no group active or the function is called with a [NULL_KEY](https://wiki.secondlife.com/wiki/NULL_KEY).
+* Not so obvious is that it returns [[TRUE]] if the [object](https://wiki.secondlife.com/wiki/object) is not set to a group (i.e. "(none)") and either the [AV](https://wiki.secondlife.com/wiki/avatar) with the given [[key]] has no group active or the function is called with a [[NULL_KEY]].
 
 ## Examples
 ### Example 1
@@ -112,4 +112,4 @@ integer is_rezzable(vector pos)
 ## See Also
 ### Functions
 * [[llDetectedGroup]] – Used in conjunction with detection events
-   * [[llGetAttachedList]] – Together with [[llGetObjectDetails]] and [OBJECT_GROUP](https://wiki.secondlife.com/wiki/OBJECT_GROUP), it can be used to determine the active group of an avatar that is wearing at least one non-HUD attachment.
+* [[llGetAttachedList]] – Together with [[llGetObjectDetails]] and [[OBJECT_GROUP]], it can be used to determine the active group of an avatar that is wearing at least one non-HUD attachment.

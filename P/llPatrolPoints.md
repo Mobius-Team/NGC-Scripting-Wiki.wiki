@@ -1,8 +1,8 @@
 # [Function](functions): llPatrolPoints( [[list]] patrolPoints, [[list]] options );
 Directs a pathfinding character to patrol sequentially through the coordinates specified in patrolPoints, configured by options.
 
-   * [[list]] **patrolPoints** – A list of at least two position vectors representing the patrol path.
-   * [[list]] **options** – A list of PATROL_* flags and parameters to configure the patrol behavior.
+* [[list]] **patrolPoints** – A list of at least two position vectors representing the patrol path.
+* [[list]] **options** – A list of PATROL_* flags and parameters to configure the patrol behavior.
 
 ## Caveats
 * Must use [[llCreateCharacter]] or script won't compile
@@ -43,4 +43,4 @@ default
 * [[llUpdateCharacter]]
 * [[llWanderWithin]]
 ### Events
-* [path_update](https://wiki.secondlife.com/wiki/path_update)
+* [[path_update]]

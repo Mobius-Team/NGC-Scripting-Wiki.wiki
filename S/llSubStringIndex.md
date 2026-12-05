@@ -1,8 +1,8 @@
 # [Function](functions): [[integer]] llSubStringIndex( [[string]] source, [[string]] pattern );
 Returns the codepoint index of the first occurrence of pattern inside the string source. Returns -1 if not found. No regex.
 
-   * [[string]] **source** – Source string to search within.
-   * [[string]] **pattern** – Substring pattern to search for.
+* [[string]] **source** – Source string to search within.
+* [[string]] **pattern** – Substring pattern to search for.
 
 If **pattern** is not found in **source**, -1 (in LSL) or nil (in SLua) is returned.
 
@@ -189,5 +189,5 @@ Note: Smaller was not noticeably faster or slower when our [Code Racer](https://
 ## See Also
 ### Functions
 * [[llListFindList]] – Find a list in another list
-   * [[llGetSubString]] – Copy out part of a string of characters
-   * [uSubStringLastIndex](https://wiki.secondlife.com/wiki/SubStringLastIndex) – Returns an integer that is the index of the **last** pattern in source.
+* [[llGetSubString]] – Copy out part of a string of characters
+* [uSubStringLastIndex](https://wiki.secondlife.com/wiki/SubStringLastIndex) – Returns an integer that is the index of the **last** pattern in source.

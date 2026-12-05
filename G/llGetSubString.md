@@ -1,9 +1,9 @@
 # [Function](functions): [[string]] llGetSubString( [[string]] src, [[integer]] start_index, [[integer]] end_index );
 Returns a copy of the substring from src within the inclusive codepoint range start_index..end_index. Negative indices count backward from the end of the string. If start_index is greater than end_index, the substring is the excluded range.
 
-   * [[string]] **src** – Source string to slice.
-   * [[integer]] **start_index** – Starting codepoint index (inclusive). Supports negative indexing.
-   * [[integer]] **end_index** – Ending codepoint index (inclusive). Supports negative indexing.
+* [[string]] **src** – Source string to slice.
+* [[integer]] **start_index** – Starting codepoint index (inclusive). Supports negative indexing.
+* [[integer]] **end_index** – Ending codepoint index (inclusive). Supports negative indexing.
 
 ## Examples
 ### Example 1
@@ -63,7 +63,7 @@ To ascertain how long a string is, use [[llStringLength]].
 ## See Also
 ### Functions
 * [[llReplaceSubString]]
-   * [[llDeleteSubString]]
-   * [[llInsertString]]
+* [[llDeleteSubString]]
+* [[llInsertString]]
 ### Articles
 * [CombinedLibrary: str_replace](https://wiki.secondlife.com/wiki/Library_Combined_Library#str_replace)

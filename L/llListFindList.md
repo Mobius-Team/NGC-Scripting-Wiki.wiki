@@ -1,8 +1,8 @@
 # [Function](functions): [[integer]] llListFindList( [[list]] src, [[list]] test );
 Returns the integer index of the first instance of list test within the list src (returns -1 if not found).
 
-   * [[list]] **src** – List to search within.
-   * [[list]] **test** – List elements to search for.
+* [[list]] **src** – List to search within.
+* [[list]] **test** – List elements to search for.
 
 If **test** is not found in **src**, -1 (in LSL) or nil (in SLua) is returned.
 

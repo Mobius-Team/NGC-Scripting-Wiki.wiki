@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llGetAnimation( [[key]] avatar );
 Returns a string representing the name of the currently playing locomotion animation for the specified avatar.
 
-   * [[key]] **avatar** – UUID of the avatar in the same region.
+* [[key]] **avatar** – UUID of the avatar in the same region.
 
 [[llGetAgentInfo]] provides information on some animation states not covered by this function (typing, away, busy). [[llGetAnimationList]] provides more detailed information about the running animations, but may not reflect avatar state as accurately as llGetAnimation.
 
@@ -117,4 +117,4 @@ default
 ## See Also
 ### Functions
 * [[llGetAgentInfo]]
-   * [[llGetAnimationList]]
+* [[llGetAnimationList]]

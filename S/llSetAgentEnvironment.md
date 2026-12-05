@@ -2,9 +2,9 @@
 ![Exp](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Exp.png)
 Sets an individual agent's environmental settings using the attributes in params over a duration of transition seconds. Must be used as part of an experience; passing an empty list removes overrides.
 
-   * [[key]] **agent_id** – UUID of the agent participating in the experience.
-   * [[float]] **transition** – Transition duration in seconds.
-   * [[list]] **params** – A list of environmental parameters to apply.
+* [[key]] **agent_id** – UUID of the agent participating in the experience.
+* [[float]] **transition** – Transition duration in seconds.
+* [[list]] **params** – A list of environmental parameters to apply.
 
 | Value | Constant | Description |
 | :--- | :--- | :--- |
@@ -19,7 +19,7 @@ Sets an individual agent's environmental settings using the attributes in params
 | ENV_THROTTLE | -8 | The scripts have exceeded the throttle.  Wait and retry the request. |
 
 ## Caveats
-   * This function requires an [[Experience|Experience-Tools]].
+* This function requires an [[Experience|Experience-Tools]].
 * The list of valid parameters differs from those available for [[llGetEnvironment]].
 * The agent's viewer may choose to ignore this command.
 * An environment set locally on the viewer will override any environment set from this function.
@@ -73,6 +73,6 @@ default
 ## See Also
 ### Functions
 * [[llGetEnvironment]]
-   * [[llSetEnvironment]]
-   * [[llReplaceAgentEnvironment]]
-   * [[llReplaceEnvironment]]
+* [[llSetEnvironment]]
+* [[llReplaceAgentEnvironment]]
+* [[llReplaceEnvironment]]

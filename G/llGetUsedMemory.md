@@ -32,5 +32,5 @@ The amount of used memory is updated only at the start of a server frame, meanin
 ## See Also
 ### Functions
 * [[llGetFreeMemory]]
-   * [[llSetMemoryLimit]]
-   * [[llScriptProfiler]]
+* [[llSetMemoryLimit]]
+* [[llScriptProfiler]]

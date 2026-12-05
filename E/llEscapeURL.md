@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llEscapeURL( [[string]] url );
 Returns a string representing the escaped/encoded version of url, replacing spaces with '%20' and non-alphanumeric characters with their '%xx' hexadecimal UTF-8 equivalent.
 
-   * [[string]] **url** – Unescaped URL string to escape.
+* [[string]] **url** – Unescaped URL string to escape.
 
 To clarify, numbers and ASCII7 alphabetical characters are NOT escaped. If a character requires more then one byte in [UTF-8](https://en.wikipedia.org/wiki/UTF-8) [byte](https://en.wikipedia.org/wiki/Byte) form then it returns multiple `"%xx"` sequences chained together.
 

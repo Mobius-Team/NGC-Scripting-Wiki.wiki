@@ -1,9 +1,9 @@
 # [Function](functions): [[integer]] llModPow( [[integer]] base, [[integer]] exponent, [[integer]] modulus );
 Returns base raised to the power exponent, modulo modulus (i.e., (b^e)%m). All inputs are wrapped to unsigned 32-bit integer range [0..4294967295]. Output is wrapped to signed 32-bit integer range [-2147483648..2147483647]. Will never overflow, unlike (b^e), which can overflow to inf.
 
-   * [[integer]] **base** – 32-bit unsigned integer base.
-   * [[integer]] **exponent** – 32-bit unsigned integer exponent.
-   * [[integer]] **modulus** – 32-bit unsigned integer modulus.
+* [[integer]] **base** – 32-bit unsigned integer base.
+* [[integer]] **exponent** – 32-bit unsigned integer exponent.
+* [[integer]] **modulus** – 32-bit unsigned integer modulus.
 
 ## Examples
 ### Example 1

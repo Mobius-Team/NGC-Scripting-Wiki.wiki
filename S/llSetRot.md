@@ -1,12 +1,12 @@
 # [Function](functions): llSetRot( [[rotation]] rot );
 Sets the rotation of the prim to rot. If in a child prim, rot is treated as root-relative; if in the root prim of a non-physical object, rotates the entire object.
 
-   * [[rotation]] **rot** – Target rotation.
+* [[rotation]] **rot** – Target rotation.
 
 This function is available for nonphysical root prims and all child prims. It has no effect on the root prim if the object is physical. It has no effect for "static objects" as type of [pathfinding](https://wiki.secondlife.com/wiki/pathfinding)
 
 ## Caveats
-   * This function causes the script to sleep for 0.2 seconds.
+* This function causes the script to sleep for 0.2 seconds.
 * If the prim is attached, then this function offsets the rotation by the avatar's rotation.
 * If the prim is not the root prim it is offset by the root's rotation.
    * If you are trying to set the rotation of a child prim relative to the root prim then divide the rotation by the root rotation.
@@ -75,11 +75,11 @@ llSetPrimitiveParams( [PRIM_ROT_LOCAL, rot / llGetRootRotation() ] )
 ## See Also
 ### Functions
 * [[llGetRot]]
-   * [[llGetLocalRot]]
-   * [[llGetPrimitiveParams]]
-   * [[llGetLinkPrimitiveParams]]
-   * [[llSetLocalRot]]
-   * [[llSetPrimitiveParams]]
-   * [[llSetLinkPrimitiveParams]]
-   * [[llSetLinkPrimitiveParamsFast]]
-   * [[llTargetOmega]]
+* [[llGetLocalRot]]
+* [[llGetPrimitiveParams]]
+* [[llGetLinkPrimitiveParams]]
+* [[llSetLocalRot]]
+* [[llSetPrimitiveParams]]
+* [[llSetLinkPrimitiveParams]]
+* [[llSetLinkPrimitiveParamsFast]]
+* [[llTargetOmega]]

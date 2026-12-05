@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llGetInventoryNumber( [[integer]] type );
 Returns the count of items of the specified type (INVENTORY_*) in the prim's inventory.
 
-   * [[integer]] **type** – INVENTORY_* type constant to count.
+* [[integer]] **type** – INVENTORY_* type constant to count.
 
 ## Examples
 ### Example 1
@@ -123,8 +123,8 @@ default
 ## See Also
 ### Functions
 * [[llGetInventoryAcquireTime]] – Returns the time the item was added to the prim's inventory
-   * [[llGetInventoryName]] – Returns the inventory item's name
-   * [[llGetInventoryType]] – Tests to see if an inventory item exists and returns its type.
-   * [[llGetInventoryCreator]] – Returns the inventory item's creator
-   * [[llGetInventoryPermMask]] – Returns the inventory item's permissions
-   * [[llGetInventoryKey]] – Returns the inventory item's [UUID](https://wiki.secondlife.com/wiki/UUID) (if full perm)
+* [[llGetInventoryName]] – Returns the inventory item's name
+* [[llGetInventoryType]] – Tests to see if an inventory item exists and returns its type.
+* [[llGetInventoryCreator]] – Returns the inventory item's creator
+* [[llGetInventoryPermMask]] – Returns the inventory item's permissions
+* [[llGetInventoryKey]] – Returns the inventory item's [UUID](https://wiki.secondlife.com/wiki/UUID) (if full perm)

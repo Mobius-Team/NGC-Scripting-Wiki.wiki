@@ -1,10 +1,10 @@
 # [Function](functions): [[vector]] llWorldPosToHUD( [[vector]] world_pos );
 Returns the local position vector that places the center of the HUD object directly over the world coordinate world_pos as viewed by the current camera. Requires the PERMISSION_TRACK_CAMERA runtime permission.
 
-   * [[vector]] **world_pos** – World-frame position vector to project into HUD space.
+* [[vector]] **world_pos** – World-frame position vector to project into HUD space.
 
 ## Caveats
-   * Requires the `PERMISSION_TRACK_CAMERA` permission.
+* Requires the `PERMISSION_TRACK_CAMERA` permission.
 Only works for HUD attachments.  The vector's X component will be 1.0 when **world_pos** is in front of camera and -1.0 when it is behind.  Returns zero vector when no permissions have been granted.
 
 ## Examples
@@ -86,6 +86,6 @@ default
 ## See Also
 ### Functions
 * llGetCameraAspect
-   * llGetCameraFOV
-   * llGetCameraPos
-   * llGetCameraRot
+* llGetCameraFOV
+* llGetCameraPos
+* llGetCameraRot

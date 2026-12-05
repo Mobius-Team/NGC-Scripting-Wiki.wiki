@@ -1,8 +1,8 @@
 # [Function](functions): [[string]] llDumpList2String( [[list]] src, [[string]] separator );
 Returns a string that is the list src converted to a single string, with separator placed between each entry.
 
-   * [[list]] **src** – Source list to convert.
-   * [[string]] **separator** – Separator string to place between list entries.
+* [[list]] **src** – Source list to convert.
+* [[string]] **separator** – Separator string to place between list entries.
 
 Use [[llParseString2List]] or [[llParseStringKeepNulls]] to undo the process.
 

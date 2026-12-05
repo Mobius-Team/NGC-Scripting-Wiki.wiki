@@ -1,9 +1,9 @@
 # [Function](functions): [[list]] llLinksetDataFindKeys( [[string]] pattern, [[integer]] start, [[integer]] count );
 Returns an alphabetically sorted list of up to count keys from the linkset datastore that match the regular expression pattern, starting at index start (returns all matching keys if count \< 1).
 
-   * [[string]] **pattern** – Regular expression (regex) matching the keys to return.
-   * [[integer]] **start** – Index of the first matching key to return.
-   * [[integer]] **count** – Maximum number of keys to return (or less than 1 to retrieve all matching keys).
+* [[string]] **pattern** – Regular expression (regex) matching the keys to return.
+* [[integer]] **start** – Index of the first matching key to return.
+* [[integer]] **count** – Maximum number of keys to return (or less than 1 to retrieve all matching keys).
 
 **pattern** is a [Regular expression](https://en.wikipedia.org/wiki/Regular_expression).
 
@@ -196,11 +196,11 @@ default
 ## See Also
 ### Functions
 * [[llLinksetDataAvailable]]
-   * [[llLinksetDataCountFound]]
-   * [[llLinksetDataCountKeys]]
-   * [[llLinksetDataDelete]]
-   * [[llLinksetDataDeleteFound]]
-   * [[llLinksetDataListKeys]]
-   * [[llLinksetDataRead]]
-   * [[llLinksetDataReset]]
-   * [[llLinksetDataWrite]]
+* [[llLinksetDataCountFound]]
+* [[llLinksetDataCountKeys]]
+* [[llLinksetDataDelete]]
+* [[llLinksetDataDeleteFound]]
+* [[llLinksetDataListKeys]]
+* [[llLinksetDataRead]]
+* [[llLinksetDataReset]]
+* [[llLinksetDataWrite]]

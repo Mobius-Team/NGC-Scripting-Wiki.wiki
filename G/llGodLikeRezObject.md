@@ -2,11 +2,11 @@
 ![God](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/God.png)
 Rezzes an object directly from a UUID specified by id at the position pos, provided the owner has the god-bit set.
 
-   * [[key]] **id** – Asset UUID of the object to rez.
-   * [[vector]] **pos** – Position vector in region coordinates where the object will be rezzed.
+* [[key]] **id** – Asset UUID of the object to rez.
+* [[vector]] **pos** – Position vector in region coordinates where the object will be rezzed.
 
 ## Caveats
-   * This function requires god mode and cannot be used by normal scripts.
+* This function requires god mode and cannot be used by normal scripts.
 
 ## Examples
 ### Example 1

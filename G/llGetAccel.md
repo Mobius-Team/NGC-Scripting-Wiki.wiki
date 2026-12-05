@@ -2,8 +2,8 @@
 Returns a vector representing the acceleration of the object in the region's frame of reference.
 
 ## Caveats
-* Returns [ZERO_VECTOR](https://wiki.secondlife.com/wiki/ZERO_VECTOR) in attachments regardless of the avatar's acceleration.
-* Returns [ZERO_VECTOR](https://wiki.secondlife.com/wiki/ZERO_VECTOR) in child prims regardless of the linkset's acceleration.
+* Returns [[ZERO_VECTOR]] in attachments regardless of the avatar's acceleration.
+* Returns [[ZERO_VECTOR]] in child prims regardless of the linkset's acceleration.
 
 ## Examples
 ### Example 1
@@ -25,10 +25,10 @@ default {
 ## See Also
 ### Functions
 * [[llGetOmega]]
-   * [[llGetVel]]
-   * [[llGetTorque]]
-   * [[llGetMass]]
-   * [[llGetForce]]
-   * [[llSetForce]]
-   * [[llSetTorque]]
-   * [[llSetForceAndTorque]]
+* [[llGetVel]]
+* [[llGetTorque]]
+* [[llGetMass]]
+* [[llGetForce]]
+* [[llSetForce]]
+* [[llSetTorque]]
+* [[llSetForceAndTorque]]

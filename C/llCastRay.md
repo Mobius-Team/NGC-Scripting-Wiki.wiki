@@ -1,9 +1,9 @@
 # [Function](functions): [[list]] llCastRay( [[vector]] start_pos, [[vector]] end_pos, [[list]] options );
 Casts a ray into the physics world from start to end and reports collision data for intersections with objects based on options. Returns a list of strided values [UUID_1, {link_number_1}, hit_position_1, {hit_normal_1}, ..., status_code]. A negative status_code indicates an error; otherwise, it represents the number of hits.
 
-   * [[vector]] **start_pos** – Starting location vector of the ray.
-   * [[vector]] **end_pos** – Ending location vector of the ray.
-   * [[list]] **options** – A list of option flags and their parameters to configure the raycast.
+* [[vector]] **start_pos** – Starting location vector of the ray.
+* [[vector]] **end_pos** – Ending location vector of the ray.
+* [[list]] **options** – A list of option flags and their parameters to configure the raycast.
 
 ### **status_code**
 
@@ -11,7 +11,7 @@ Casts a ray into the physics world from start to end and reports collision data 
 
 If the cast succeeded, it will be \>=0 and will indicate the number of hits.
 
-If the ray cast failed (which should only happen right now if the simulator performance is running low), you'll get a negative status code. [RCERR_SIM_PERF_LOW](https://wiki.secondlife.com/wiki/RCERR_SIM_PERF_LOW) will be used as the status code if the overall physics time in the simulator is too high to perform raycasts. The idea is that you will know to try your cast again in a few frames.
+If the ray cast failed (which should only happen right now if the simulator performance is running low), you'll get a negative status code. [[RCERR_SIM_PERF_LOW]] will be used as the status code if the overall physics time in the simulator is too high to perform raycasts. The idea is that you will know to try your cast again in a few frames.
 
 **status_code error codes and their meanings.**
 
@@ -21,14 +21,14 @@ If the ray cast failed (which should only happen right now if the simulator perf
 | `RCERR_SIM_PERF_LOW` |   | The raycast failed because simulator performance is low. Wait a while and then try again. If possible reduce the scene complexity. |
 | `RCERR_CAST_TIME_EXCEEDED` |   | The raycast failed because the parcel or agent has exceeded the maximum time allowed for raycasting. This resource pool is continually replenished, so waiting a few frames and retrying is likely to succeed. |
 
-### [RCERR_CAST_TIME_EXCEEDED](https://wiki.secondlife.com/wiki/RCERR_CAST_TIME_EXCEEDED)
+### [[RCERR_CAST_TIME_EXCEEDED]]
 
 **Note:** [SCR-199](https://jira.secondlife.com/browse/SCR-199) indicates that pools have been removed from the main grid, so this return code should not appear.
 
 **Tips for Efficient Raycasts:**
 * Keep the max number of hits returned as small as possible
-* Set as many [RC_REJECT_TYPES](https://wiki.secondlife.com/wiki/RC_REJECT_TYPES) as possible (of factors you can control, this will likely have the largest impact). For example, if you only want to know where the nearest agent is along a ray, use `[RC_REJECT_LAND](https://wiki.secondlife.com/wiki/RC_REJECT_LAND) | [RC_REJECT_PHYSICAL](https://wiki.secondlife.com/wiki/RC_REJECT_PHYSICAL) | [RC_REJECT_NONPHYSICAL](https://wiki.secondlife.com/wiki/RC_REJECT_NONPHYSICAL)`
-* When possible, avoid raycasting through piles of prims and avoid raycasting against concave physics objects (anything with cut, hollow, twist, and so on, and any mesh object that has no decomposition and has physics type "prim"). Obviously this can't always be avoided, so some casts may take significantly longer than others. Plan for that with robust scripts that handle [RCERR_CAST_TIME_EXCEEDED](https://wiki.secondlife.com/wiki/RCERR_CAST_TIME_EXCEEDED) responsibly, namely by sleeping briefly after the call and waiting for a few frames to go by before trying again.
+* Set as many [[RC_REJECT_TYPES]] as possible (of factors you can control, this will likely have the largest impact). For example, if you only want to know where the nearest agent is along a ray, use `RC_REJECT_LAND | RC_REJECT_PHYSICAL | RC_REJECT_NONPHYSICAL`
+* When possible, avoid raycasting through piles of prims and avoid raycasting against concave physics objects (anything with cut, hollow, twist, and so on, and any mesh object that has no decomposition and has physics type "prim"). Obviously this can't always be avoided, so some casts may take significantly longer than others. Plan for that with robust scripts that handle [[RCERR_CAST_TIME_EXCEEDED]] responsibly, namely by sleeping briefly after the call and waiting for a few frames to go by before trying again.
 
 ### **options** parameter
 
@@ -39,11 +39,11 @@ If the ray cast failed (which should only happen right now if the simulator perf
 | [ `RC_REJECT_TYPES` ] |   | [ [[integer]] **filter** ] | [ 0 ] | Mask used to ignore specific types of objects (and avatars). |
 | [ `RC_DATA_FLAGS` ] |   | [ [[integer]] **flags** ] | [ 0 ] | Described in the [RC_DATA_FLAGS](https://wiki.secondlife.com/wiki/#RC_DATA_FLAGS) section. |
 | [ `RC_MAX_HITS` ] |   | [ [[integer]] **max_hits** ] | [ 1 ] | Maximum number of hits to return. Maximum value is 256. *To avoid performance issues, keep it small.* |
-| [ `RC_DETECT_PHANTOM` ] |   | [ [[integer]] **detect_phantom** ] | [ [FALSE](https://wiki.secondlife.com/wiki/FALSE) ] | Set to [TRUE](https://wiki.secondlife.com/wiki/TRUE) (or nonzero) to detect phantom AND volume detect objects. It is not possible to detect only phantom objects or only volume detect objects. If set to [TRUE](https://wiki.secondlife.com/wiki/TRUE), phantom and volume detect objects will always be detected, even if [RC_REJECT_NONPHYSICAL](https://wiki.secondlife.com/wiki/RC_REJECT_NONPHYSICAL) and [RC_REJECT_PHYSICAL](https://wiki.secondlife.com/wiki/RC_REJECT_PHYSICAL) are set in [RC_REJECT_TYPES](https://wiki.secondlife.com/wiki/RC_REJECT_TYPES). |
+| [ `RC_DETECT_PHANTOM` ] |   | [ [[integer]] **detect_phantom** ] | [ [[FALSE]] ] | Set to [[TRUE]] (or nonzero) to detect phantom AND volume detect objects. It is not possible to detect only phantom objects or only volume detect objects. If set to [[TRUE]], phantom and volume detect objects will always be detected, even if [[RC_REJECT_NONPHYSICAL]] and [[RC_REJECT_PHYSICAL]] are set in [[RC_REJECT_TYPES]]. |
 
-### [RC_REJECT_TYPES](https://wiki.secondlife.com/wiki/RC_REJECT_TYPES)
+### [[RC_REJECT_TYPES]]
 
-**filter** is a bitwise-or combination of the following constants: [RC_REJECT_AGENTS](https://wiki.secondlife.com/wiki/RC_REJECT_AGENTS), [RC_REJECT_PHYSICAL](https://wiki.secondlife.com/wiki/RC_REJECT_PHYSICAL), [RC_REJECT_NONPHYSICAL](https://wiki.secondlife.com/wiki/RC_REJECT_NONPHYSICAL), and [RC_REJECT_LAND](https://wiki.secondlife.com/wiki/RC_REJECT_LAND).
+**filter** is a bitwise-or combination of the following constants: [[RC_REJECT_AGENTS]], [[RC_REJECT_PHYSICAL]], [[RC_REJECT_NONPHYSICAL]], and [[RC_REJECT_LAND]].
 
 **RC_REJECT_TYPES and their meanings.**
 
@@ -51,16 +51,16 @@ If the ray cast failed (which should only happen right now if the simulator perf
 | :--- | :--- | :--- |
 | `RC_REJECT_AGENTS` |   | Avatars won't be detected. |
 | `RC_REJECT_PHYSICAL` |   | [Physical](https://wiki.secondlife.com/wiki/Physical) objects won't be detected. |
-| `RC_REJECT_NONPHYSICAL` |   | The opposite of the above flag. Objects without physics won't be detected. For phantom objects, see [RC_DETECT_PHANTOM](https://wiki.secondlife.com/wiki/RC_DETECT_PHANTOM). |
+| `RC_REJECT_NONPHYSICAL` |   | The opposite of the above flag. Objects without physics won't be detected. For phantom objects, see [[RC_DETECT_PHANTOM]]. |
 | `RC_REJECT_LAND` |   | Land won't be detected. This refers to actual [ground](https://wiki.secondlife.com/wiki/LlGround) only. |
 
 If you reject everything, a script runtime error will be generated (as it makes no sense to do this). Using 0 as the filter value will accept all types (default).
 
-Also note that seated agents are treated like unseated agents. As in, you either get seated and unseated agents in your results, or you use [RC_REJECT_AGENTS](https://wiki.secondlife.com/wiki/RC_REJECT_AGENTS) and get neither.
+Also note that seated agents are treated like unseated agents. As in, you either get seated and unseated agents in your results, or you use [[RC_REJECT_AGENTS]] and get neither.
 
-### [RC_DATA_FLAGS](https://wiki.secondlife.com/wiki/RC_DATA_FLAGS)
+### [[RC_DATA_FLAGS]]
 
-**flags** is a bitwise-or combination of: [RC_GET_NORMAL](https://wiki.secondlife.com/wiki/RC_GET_NORMAL), [RC_GET_ROOT_KEY](https://wiki.secondlife.com/wiki/RC_GET_ROOT_KEY), and [RC_GET_LINK_NUM](https://wiki.secondlife.com/wiki/RC_GET_LINK_NUM).
+**flags** is a bitwise-or combination of: [[RC_GET_NORMAL]], [[RC_GET_ROOT_KEY]], and [[RC_GET_LINK_NUM]].
 
 **RC_DATA_FLAGS and their meanings.**
 
@@ -101,7 +101,7 @@ In the case of an error, or if the ray hits nothing, the resulting list only con
 ## Caveats
 * Depending upon the value of **flags** (provided via [RC_DATA_FLAGS](https://wiki.secondlife.com/wiki/#RC_DATA_FLAGS)), the number and types of values in the strides will vary. See [RC_DATA_FLAGS](https://wiki.secondlife.com/wiki/#RC_DATA_FLAGS) for details.
 * [[llGetRot]] will not return an avatar's exact visual rotation because the viewer doesn't update the avatar's rotation under a threshold (see VWR-1331). To get an avatar's exact looking direction while in mouselook, use [[llGetCameraRot]] instead.
-* [[llCastRay]] will not detect prims having no physics shape ([PRIM_PHYSICS_SHAPE_TYPE](https://wiki.secondlife.com/wiki/PRIM_PHYSICS_SHAPE_TYPE) = [PRIM_PHYSICS_SHAPE_NONE](https://wiki.secondlife.com/wiki/PRIM_PHYSICS_SHAPE_NONE)).
+* [[llCastRay]] will not detect prims having no physics shape ([[PRIM_PHYSICS_SHAPE_TYPE]] = [[PRIM_PHYSICS_SHAPE_NONE]]).
 * [[llCastRay]] will not detect a prim if the line starts inside the prim. This makes it safe to use the prim position as the start location.
 * [[llCastRay]] can detect the prim the script is in, if the start location is outside the prim.
 * The result of this function has been noted to be **unreliable when the end point is out-of-bounds** (Occasionally returns status code 0 regardless of amount of objects hit). (See [this forum post](https://community.secondlife.com/forums/topic/486603-llcastray-returning-zero-hits-seemingly-at-random/))
@@ -210,7 +210,7 @@ default
 }
 ```
 ### Example 4
-This example casts a ray from the center of the object, 25 meters north, while applying different [RC_REJECT_TYPES](https://wiki.secondlife.com/wiki/RC_REJECT_TYPES) each time.
+This example casts a ray from the center of the object, 25 meters north, while applying different [[RC_REJECT_TYPES]] each time.
 
 ```LSL
 integer filter;// default is 0
@@ -260,7 +260,7 @@ default
 ## Notes
 Use [[llDumpList2String]] to see what the output looks like when you try a new set of flags.
 
-To quickly get the status code use `[[llList2Integer]](result, -1)`.
+To quickly get the status code use `llList2Integer(result, -1)`.
 
 **Ideas for uses**:
 

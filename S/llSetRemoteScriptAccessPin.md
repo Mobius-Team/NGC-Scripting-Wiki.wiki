@@ -1,10 +1,10 @@
 # [Function](functions): llSetRemoteScriptAccessPin( [[integer]] pin );
 Sets the prim's remote script access PIN to pin (a non-zero value enables loading via [[llRemoteLoadScriptPin]], while zero disables it).
 
-   * [[integer]] **pin** – Integer PIN code (non-zero enables, zero disables).
+* [[integer]] **pin** – Integer PIN code (non-zero enables, zero disables).
 
 ## Caveats
-   * This function causes the script to sleep for 0.2 seconds.
+* This function causes the script to sleep for 0.2 seconds.
 * A prim has only one pin for remotely loading scripts.
    * By changing the pin, a script can deny other scripts the ability to load scripts into the prim.
       * This could result in unintentionally breaking a products ability to be updated by an upstream creator.

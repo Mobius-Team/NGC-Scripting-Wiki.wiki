@@ -1,7 +1,7 @@
 # [Function](functions): llListenRemove( [[integer]] handle );
 Completely removes the listener specified by the integer handle.
 
-   * [[integer]] **handle** – Integer listener handle returned by [[llListen]] to remove.
+* [[integer]] **handle** – Integer listener handle returned by [[llListen]] to remove.
 
 ## Caveats
 * On [state](https://wiki.secondlife.com/wiki/state) change or [[script reset|llResetScript]] all listens are removed automatically.
@@ -34,4 +34,4 @@ default
 ## See Also
 ### Functions
 * [[llListen]]
-   * [[llListenControl]]
+* [[llListenControl]]

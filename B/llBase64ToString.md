@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llBase64ToString( [[string]] str );
 Decodes the Base64-encoded string str into a conventional string, interpreting the bytes as a UTF-8 character sequence. Unprintable characters are converted to question marks.
 
-   * [[string]] **str** – Base64-encoded string to decode.
+* [[string]] **str** – Base64-encoded string to decode.
 
 ## Caveats
 * If the conversion creates any unprintable characters, they are converted to spaces.
@@ -35,7 +35,7 @@ llBase64ToString("U2VjcmV0Ok9wZW4="); //will return the string "Secret:Open"
 ## See Also
 ### Functions
 * [[llXorBase64]] – Article also discusses xor based Cryptography.
-   * [[llStringToBase64]]
-   * [[llBase64ToInteger]]
+* [[llStringToBase64]]
+* [[llBase64ToInteger]]
 ### Articles
 * Base64

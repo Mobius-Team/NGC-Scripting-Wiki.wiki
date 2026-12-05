@@ -1,7 +1,7 @@
 # [Function](functions): [[vector]] llGetTextureScale( [[integer]] face );
 Returns a vector containing the texture scales of face in the X and Y components (Z is unused).
 
-   * [[integer]] **face** – Face number or ALL_SIDES.
+* [[integer]] **face** – Face number or ALL_SIDES.
 
 In the default texture mapping mode the scale units are in texture repeats per face. In the planar texture mapping mode the scale units are in texture repeats per half meter. This is in contrast to the in-world editing tool, in which the planar texture scaling units are repeats per meter.
 

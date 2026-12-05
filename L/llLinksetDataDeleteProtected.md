@@ -1,8 +1,8 @@
 # [Function](functions): [[integer]] llLinksetDataDeleteProtected( [[string]] name, [[string]] pass );
 Deletes the protected key name from the linkset datastore using the passphrase pass, triggering a linkset_data event if the datastore changes. Returns an integer success or failure code.
 
-   * [[string]] **name** – Name of the protected key to delete.
-   * [[string]] **pass** – Passphrase required to delete the protected key.
+* [[string]] **name** – Name of the protected key to delete.
+* [[string]] **pass** – Passphrase required to delete the protected key.
 
 ## Caveats
 * If the **name** does not exist or the **pass** does not match, no event is triggered.
@@ -146,13 +146,13 @@ default
 ## See Also
 ### Functions
 * [[llLinksetDataAvailable]]
-   * [[llLinksetDataCountFound]]
-   * [[llLinksetDataCountKeys]]
-   * [[llLinksetDataFindKeys]]
-   * [[llLinksetDataListKeys]]
-   * [[llLinksetDataDeleteFound]]
-   * [[llLinksetDataRead]]
-   * [[llLinksetDataReset]]
-   * [[llLinksetDataWrite]]
+* [[llLinksetDataCountFound]]
+* [[llLinksetDataCountKeys]]
+* [[llLinksetDataFindKeys]]
+* [[llLinksetDataListKeys]]
+* [[llLinksetDataDeleteFound]]
+* [[llLinksetDataRead]]
+* [[llLinksetDataReset]]
+* [[llLinksetDataWrite]]
 ### Events
-* [linkset_data](https://wiki.secondlife.com/wiki/linkset_data)
+* [[linkset_data]]

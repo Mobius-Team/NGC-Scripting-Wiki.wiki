@@ -1,13 +1,13 @@
 # [Function](functions): llTeleportAgent( [[key]] agent, [[string]] landmark, [[vector]] position, [[vector]] look_at );
 Teleports the owning agent (who must grant PERMISSION_TELEPORT) to a landmark in the object's inventory. If landmark is empty, teleports them to position within the current region. Upon arrival, the agent is turned to face look_at. Can only teleport the owner.
 
-   * [[key]] **agent** – UUID of the owning avatar to teleport.
-   * [[string]] **landmark** – Name of the landmark in the prim's inventory, or an empty string to teleport locally.
-   * [[vector]] **position** – Position vector in local region coordinates to teleport to if landmark is empty.
-   * [[vector]] **look_at** – Position vector (or direction unit vector if teleporting out of region) the agent faces upon landing.
+* [[key]] **agent** – UUID of the owning avatar to teleport.
+* [[string]] **landmark** – Name of the landmark in the prim's inventory, or an empty string to teleport locally.
+* [[vector]] **position** – Position vector in local region coordinates to teleport to if landmark is empty.
+* [[vector]] **look_at** – Position vector (or direction unit vector if teleporting out of region) the agent faces upon landing.
 
 ## Caveats
-   * Requires the `PERMISSION_TELEPORT` permission.
+* Requires the `PERMISSION_TELEPORT` permission.
 * **This function can only teleport the owner of the object** (unless part of an [Experience](https://wiki.secondlife.com/wiki/Category:Experience_Tools)).
 * Throttled experiments (August 2026) show:
    * Only 4 initial teleports can be done immediately, or

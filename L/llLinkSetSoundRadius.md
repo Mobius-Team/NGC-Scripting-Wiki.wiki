@@ -1,8 +1,8 @@
 # [Function](functions): llLinkSetSoundRadius( [[integer]] link, [[float]] radius );
 Limits the audibility radius of attached and triggered scripted sounds to distance radius (in meters) around the linked prim link.
 
-   * [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
-   * [[float]] **radius** – Maximum distance in meters at which the sounds can be heard.
+* [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
+* [[float]] **radius** – Maximum distance in meters at which the sounds can be heard.
 
 ## Caveats
 * This function is a prim property, thus will survive script resets.

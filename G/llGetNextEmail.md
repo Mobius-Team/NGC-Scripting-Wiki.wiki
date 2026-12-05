@@ -4,10 +4,10 @@ Requests the next queued email via the email event. Emails must
 2. Be sent from the specified sender Address (or any address if blank)
 3. Have the specified subject Subject (or any subject if blank)
 
-   * [[string]] **address** – Sender email address filter, or "" for any address.
-   * [[string]] **subject** – Email subject filter, or "" for any subject.
+* [[string]] **address** – Sender email address filter, or "" for any address.
+* [[string]] **subject** – Email subject filter, or "" for any subject.
 
-The [email](https://wiki.secondlife.com/wiki/email) [event](https://wiki.secondlife.com/wiki/event) will be triggered only if **address** and **subject** match
+The [[email]] [event](https://wiki.secondlife.com/wiki/event) will be triggered only if **address** and **subject** match
 * Neither parameter is case sensitive.
 * If a parameter is an empty string, then that parameter will be treated as a wildcard, matches anything.
 * If both parameters are empty strings then the first email in the queue will be matched.
@@ -45,4 +45,4 @@ default
 ### Functions
 * [[llEmail]]
 ### Events
-* [email](https://wiki.secondlife.com/wiki/email)
+* [[email]]

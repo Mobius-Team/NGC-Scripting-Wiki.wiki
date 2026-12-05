@@ -1,11 +1,11 @@
 # [Function](functions): [[key]] llGetOwnerKey( [[key]] id );
 Returns the key (UUID) of the owner of the prim specified by id.
 
-   * [[key]] **id** – UUID of the prim in the same region.
+* [[key]] **id** – UUID of the prim in the same region.
 
 ## Caveats
 * Returns **id** if **id** is not found in the region or is not a prim.
-   * Owner information becomes unavailable *immediately* on derez or detach. For example, if a prim chats at derez or detach time, **id** can be returned even inside [listen](https://wiki.secondlife.com/wiki/listen) events of nearby objects. SVC-5095
+   * Owner information becomes unavailable *immediately* on derez or detach. For example, if a prim chats at derez or detach time, **id** can be returned even inside [[listen]] events of nearby objects. SVC-5095
 * Also returns **id** for avatars, use [[llGetAgentSize]] instead to distinguish them from prims that do not exist.
 * Returns NULL_KEY if the id passed in is not a valid key
 
@@ -39,6 +39,6 @@ default
 ## See Also
 ### Functions
 * [[llKey2Name]]
-   * [[llRequestAgentData]]
-   * [[llGetObjectDetails]] – [OBJECT_OWNER](https://wiki.secondlife.com/wiki/OBJECT_OWNER)
-   * [[llGetOwner]]
+* [[llRequestAgentData]]
+* [[llGetObjectDetails]] – [[OBJECT_OWNER]]
+* [[llGetOwner]]

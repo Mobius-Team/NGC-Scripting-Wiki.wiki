@@ -1,9 +1,9 @@
 # [Function](functions): [[float]] llAsin( [[float]] val );
 Returns the arcsine of val in radians.
 
-   * [[float]] **val** – A number in the range [-1.0, 1.0].
+* [[float]] **val** – A number in the range [-1.0, 1.0].
 
-The returned value is in the range [-[PI_BY_TWO](https://wiki.secondlife.com/wiki/PI_BY_TWO), PI_BY_TWO], or  signifying a complex result when the parameter is out of range.
+The returned value is in the range [-[[PI_BY_TWO]], PI_BY_TWO], or NaN signifying a complex result when the parameter is out of range.
 
 ## Caveats
 * Triggers a Math Error for complex results if not compiled in Mono.
@@ -25,7 +25,7 @@ default
 ## See Also
 ### Functions
 * [[llSin]]  – sine
-   * [[llCos]] [[llAcos]] – cosine & inverse cosine
-   * [[llTan]] [[llAtan2]] – tangent & inverse tangent
+* [[llCos]] [[llAcos]] – cosine & inverse cosine
+* [[llTan]] [[llAtan2]] – tangent & inverse tangent
 ### Articles
 * [Inverse trigonometric function](https://en.wikipedia.org/wiki/Inverse_trigonometric_function)

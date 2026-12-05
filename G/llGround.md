@@ -1,7 +1,7 @@
 # [Function](functions): [[float]] llGround( [[vector]] offset );
 Returns a float representing the ground height directly below the prim's position offset by the vector offset.
 
-   * [[vector]] **offset** – Offset relative to the prim's position, expressed in local coordinates.
+* [[vector]] **offset** – Offset relative to the prim's position, expressed in local coordinates.
 
 ## Examples
 ### Example 1
@@ -30,6 +30,6 @@ default
 ## See Also
 ### Functions
 * [[llGroundContour]] – Gets the ground contour
-   * [[llGroundNormal]] – Gets the ground normal
-   * [[llGroundSlope]] – Gets the ground slope
-   * [[llEdgeOfWorld]] – Returns existence of neighboring sims
+* [[llGroundNormal]] – Gets the ground normal
+* [[llGroundSlope]] – Gets the ground slope
+* [[llEdgeOfWorld]] – Returns existence of neighboring sims

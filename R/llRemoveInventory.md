@@ -1,7 +1,7 @@
 # [Function](functions): llRemoveInventory( [[string]] item );
 Permanently deletes the named inventory item from the prim's inventory.
 
-   * [[string]] **item** – Name of the item in the prim's inventory to remove.
+* [[string]] **item** – Name of the item in the prim's inventory to remove.
 
 ## Caveats
 * If the current script is removed it will continue to run for a short period of time after this call.

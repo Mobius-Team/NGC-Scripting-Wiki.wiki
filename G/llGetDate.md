@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llGetDate();
 Returns a string representing the current date in the UTC time zone in the format 'YYYY-MM-DD'.
 
-If you wish to know the time as well use: [[llGetTimestamp]] which uses the format
+If you wish to know the time as well use: [[llGetTimestamp]] which uses the format "YYYY-MM-DDThh:mm:ss.ff..fZ"
 
 ## Examples
 ### Example 1

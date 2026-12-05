@@ -1,7 +1,7 @@
 # [Function](functions): llAttachToAvatarTemp( [[integer]] attach_point );
 Attaches the object temporarily to an avatar who has granted the PERMISSION_ATTACH permission. No permanent inventory is created, and the object disappears on detach or disconnect. Can be used on non-owners (changing ownership to the wearer).
 
-   * [[integer]] **attach_point** – ATTACH_* constant or integer value representing the target attachment point.
+* [[integer]] **attach_point** – ATTACH_* constant or integer value representing the target attachment point.
 
 It should be noted that when an object is attached temporarily, a user cannot 'take' or 'drop' the object that is attached to them.
 
@@ -10,12 +10,12 @@ The user does not have to be the owner of the object in advance; this function t
 If **attach_point** is zero, then the object attaches to the attach point it was most recently attached to.
 
 ## Caveats
-   * Requires the `PERMISSION_ATTACH` permission.
+* Requires the `PERMISSION_ATTACH` permission.
 * When object ownership changes, any granted permissions are reset. After a successful attach, you will need a fresh call to [[llRequestPermissions]] to allow [[llDetachFromAvatar]] and other permission-required functions to work.
    * Until successful attachment via this method, previously granted permissions are retained as normal.
 * The attach step is not guaranteed to succeed, and this function should not be relied on as a security measure. Use the same permission and script precautions you would use with conventional inventory transfers.
 * If you use [[llAttachToAvatarTemp]] in an object that you do not have permission to transfer, the function will fail with a script error *No permission to transfer*, even if you are trying to attach it to yourself.
-* Temporary attachments cannot request the permission [PERMISSION_TELEPORT](https://wiki.secondlife.com/wiki/PERMISSION_TELEPORT), the following error will be returned: *"Temporary attachments cannot request runtime permissions to teleport"*
+* Temporary attachments cannot request the permission [[PERMISSION_TELEPORT]], the following error will be returned: *"Temporary attachments cannot request runtime permissions to teleport"*
 * Attach points can be occupied by multiple attachments.
    * This was not always the case, previously if **attach_point** was occupied, the existing object was detached and the new attachment took it's place. 
 * Objects attached to the head (and any attachment position within the head) will not be visible in First Person view (aka [Mouselook](https://wiki.secondlife.com/wiki/Mouselook)) if "show attachments in mouselook" is disabled.
@@ -188,4 +188,4 @@ default
 ## See Also
 ### Functions
 * [[llDetachFromAvatar]] – Detaches the object from the avatar
-   * [[llGetAttached]] – Gets the attach point number
+* [[llGetAttached]] – Gets the attach point number

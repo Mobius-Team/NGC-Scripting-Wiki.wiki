@@ -1,10 +1,10 @@
 # [Function](functions): llTeleportAgentHome( [[key]] avatar );
 Teleports the avatar (who must be standing on land owned by the script owner) directly to their designated home location without warning (similar to a God Summons).
 
-   * [[key]] **avatar** – UUID of the avatar to teleport.
+* [[key]] **avatar** – UUID of the avatar to teleport.
 
 ## Caveats
-   * This function causes the script to sleep for 5 seconds.
+* This function causes the script to sleep for 5 seconds.
 
 ## Examples
 ### Example 1
@@ -29,5 +29,5 @@ default
 ## See Also
 ### Functions
 * [[llEjectFromLand]]
-   * [[llTeleportAgent]]
-   * [[llTeleportAgentGlobalCoords]]
+* [[llTeleportAgent]]
+* [[llTeleportAgentGlobalCoords]]

@@ -1,8 +1,8 @@
 # [Function](functions): [[integer]] llOrd( [[string]] val, [[integer]] index );
 Returns the ordinal (Unicode copepoint integer) of the character at index in the string val. Negative indices count backward from the end of the string.
 
-   * [[string]] **val** – Source string.
-   * [[integer]] **index** – Codepoint index of the character to convert. Supports negative indexing.
+* [[string]] **val** – Source string.
+* [[integer]] **index** – Codepoint index of the character to convert. Supports negative indexing.
 
 The returned value is the UTF-32 value of the character at the specified index.  If index is outside the bounds of the string, this function returns 0.
 
@@ -45,6 +45,6 @@ default
 ## See Also
 ### Functions
 * [[llChar]] Convert an ordinal into a character
-   * [[llHash]] Calculate a 32bit hash for a string
+* [[llHash]] Calculate a 32bit hash for a string
 ### Articles
 * [UTF-32](https://en.wikipedia.org/wiki/UTF-32)

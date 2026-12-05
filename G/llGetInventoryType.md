@@ -1,9 +1,9 @@
 # [Function](functions): [[integer]] llGetInventoryType( [[string]] item );
 Returns an integer representing the INVENTORY_* type of the named inventory item.
 
-   * [[string]] **item** – Name of the item in the prim's inventory.
+* [[string]] **item** – Name of the item in the prim's inventory.
 
-If **name** does not exist, [INVENTORY_NONE](https://wiki.secondlife.com/wiki/INVENTORY_NONE) is returned (no errors or messages are generated), making this function ideal for testing the existence of a certain item in [inventory](https://wiki.secondlife.com/wiki/inventory).
+If **name** does not exist, [[INVENTORY_NONE]] is returned (no errors or messages are generated), making this function ideal for testing the existence of a certain item in [inventory](https://wiki.secondlife.com/wiki/inventory).
 
 ## Examples
 ### Example 1
@@ -102,8 +102,8 @@ integer InventoryExists(string name, integer type)
 ## See Also
 ### Functions
 * [[llGetInventoryAcquireTime]] – Returns the time the item was added to the prim's inventory
-   * [[llGetInventoryName]] – Returns the inventory item's name
-   * [[llGetInventoryNumber]] – Returns the number of items of a specific type in inventory
-   * [[llGetInventoryCreator]] – Returns the inventory item's creator
-   * [[llGetInventoryPermMask]] – Returns the inventory item's permissions
-   * [[llGetInventoryKey]] – Returns the inventory item's [UUID](https://wiki.secondlife.com/wiki/UUID) (if full perm)
+* [[llGetInventoryName]] – Returns the inventory item's name
+* [[llGetInventoryNumber]] – Returns the number of items of a specific type in inventory
+* [[llGetInventoryCreator]] – Returns the inventory item's creator
+* [[llGetInventoryPermMask]] – Returns the inventory item's permissions
+* [[llGetInventoryKey]] – Returns the inventory item's [UUID](https://wiki.secondlife.com/wiki/UUID) (if full perm)

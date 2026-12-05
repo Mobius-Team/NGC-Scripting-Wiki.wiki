@@ -1,7 +1,7 @@
 # [Function](functions): [[integer]] llReturnObjectsByID( [[list]] objects );
 Returns objects specified by the list of UUIDs objects to their owners. Requires the PERMISSION_RETURN_OBJECTS permission, and the script owner must own the parcel or be an estate manager/region owner.
 
-   * [[list]] **objects** – A list of object UUID keys to return.
+* [[list]] **objects** – A list of object UUID keys to return.
 
 ### Script Owner and Scope
 
@@ -16,7 +16,7 @@ Throttled at max parcel land impact capacity region-wide per hour.
 If the return value is negative, it represents an [error](https://wiki.secondlife.com/wiki/#) flag.
 
 ## Caveats
-   * Requires the `PERMISSION_RETURN_OBJECTS` permission.
+* Requires the `PERMISSION_RETURN_OBJECTS` permission.
 * Objects owned by other groups will be returned to their previous owner if the object is transferable, deleted otherwise.
 
 ## Examples
@@ -90,5 +90,5 @@ default
 ## See Also
 ### Functions
 * [[llReturnObjectsByOwner]]
-   * [[llGetParcelPrimOwners]]
-   * [[llDie]]
+* [[llGetParcelPrimOwners]]
+* [[llDie]]

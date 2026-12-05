@@ -1,7 +1,7 @@
 # [Function](functions): [[vector]] llDetectedTouchST( [[integer]] index );
 Returns the surface coordinates (\<s, t, 0.0>) where the prim was touched, specified by index. X and Y contain the horizontal (s) and vertical (t) face coordinates, typically in the interval [0.0, 1.0]. Returns TOUCH_INVALID_TEXCOORD if coordinates cannot be determined.
 
-   * [[integer]] **index** – Index of the detection information.
+* [[integer]] **index** – Index of the detection information.
 
 For the touch category of events only. The prim that was touched may not be the prim receiving the event, use [[llDetectedLinkNumber]] to check for this; likewise, you can use [[llDetectedTouchFace]] to determine which face was touched.
 
@@ -97,12 +97,12 @@ default
 ## See Also
 ### Functions
 * [[llDetectedLinkNumber]]
-   * [[llDetectedTouchFace]]
-   * [[llDetectedTouchUV]]
-   * [[llDetectedTouchPos]]
-   * [[llDetectedTouchNormal]]
-   * [[llDetectedTouchBinormal]]
+* [[llDetectedTouchFace]]
+* [[llDetectedTouchUV]]
+* [[llDetectedTouchPos]]
+* [[llDetectedTouchNormal]]
+* [[llDetectedTouchBinormal]]
 ### Events
-* [touch_start](https://wiki.secondlife.com/wiki/touch_start)
-   * [touch](https://wiki.secondlife.com/wiki/touch)
-   * [touch_end](https://wiki.secondlife.com/wiki/touch_end)
+* [[touch_start]]
+* [[touch]]
+* [[touch_end]]

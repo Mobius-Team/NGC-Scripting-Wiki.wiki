@@ -1,9 +1,9 @@
 # [Function](functions): [[string]] llJsonSetValue( [[string]] json, [[list]] specifiers, [[string]] value );
 Returns a new JSON string representing json with the target located at specifiers set to value. Supports JSON_APPEND to append elements. Writing JSON_DELETE deletes the target. Overwriting array bounds or setting non-array levels with array indices returns JSON_INVALID.
 
-   * [[string]] **json** – Source JSON string to modify.
-   * [[list]] **specifiers** – A list of key names or array indices specifying the path to add, update, or delete.
-   * [[string]] **value** – New value to set, or the JSON_DELETE constant to delete the targeted element.
+* [[string]] **json** – Source JSON string to modify.
+* [[list]] **specifiers** – A list of key names or array indices specifying the path to add, update, or delete.
+* [[string]] **value** – New value to set, or the JSON_DELETE constant to delete the targeted element.
 
 See [Json usage in LSL](https://wiki.secondlife.com/wiki/Json_usage_in_LSL)
 
@@ -212,8 +212,8 @@ default
 ## See Also
 ### Functions
 * [[llList2Json]]
-   * [[llJson2List]]
-   * [[llJsonGetValue]]
-   * [[llJsonValueType]]
+* [[llJson2List]]
+* [[llJsonGetValue]]
+* [[llJsonValueType]]
 ### Articles
 * [Typecast](https://wiki.secondlife.com/wiki/Typecast)

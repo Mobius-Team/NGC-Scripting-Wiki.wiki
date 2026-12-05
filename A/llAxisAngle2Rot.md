@@ -1,8 +1,8 @@
 # [Function](functions): [[rotation]] llAxisAngle2Rot( [[vector]] axis, [[float]] angle );
 Returns the rotation that rotates angle radians around the axis vector.
 
-   * [[vector]] **axis** – Axis vector to rotate around.
-   * [[float]] **angle** – Angle to rotate, in radians.
+* [[vector]] **axis** – Axis vector to rotate around.
+* [[float]] **angle** – Angle to rotate, in radians.
 
 **axis** need not be [[normalized|llVecNorm]], only the direction is important.                       
 
@@ -32,4 +32,4 @@ default
 ## See Also
 ### Functions
 * [[llRot2Angle]]
-   * [[llRot2Axis]]
+* [[llRot2Axis]]

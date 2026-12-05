@@ -1,7 +1,7 @@
 # [Function](functions): llSetSitText( [[string]] text );
 Displays the string text instead of 'Sit' (or 'Sit Here') in the viewer's right-click context menu.
 
-   * [[string]] **text** – Context menu text to display.
+* [[string]] **text** – Context menu text to display.
 
 ## Caveats
 * **Text** will only be displayed if set by a script calling this function in the root. If **text** is set by a script in a child the **text** will only be displayed after unlinking it or relinking it as the root. If either a child or the root is selected as an individual prim and right clicked, the **text** displayed will be the default even if a script in the root has set **text**. More simply - The **text** property displayed on right click will always be that of the root unless, right clicking a prim under individual edit when it will always be the LL default.
@@ -43,4 +43,4 @@ Upon your having done so, the text that appears will revert to "Sit Here."
 ## See Also
 ### Functions
 * [[llSitTarget]]
-   * [[llSetTouchText]]
+* [[llSetTouchText]]

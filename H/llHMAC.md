@@ -1,9 +1,9 @@
 # [Function](functions): [[string]] llHMAC( [[string]] private_key, [[string]] msg, [[string]] algorithm );
 Returns a Base64-encoded HMAC hash of msg using the secret key private_key and the specified digest algorithm (md5, sha1, sha224, sha256, sha384, or sha512).
 
-   * [[string]] **private_key** – PEM-formatted secret key to use for the HMAC hash.
-   * [[string]] **msg** – Message string to be hashed.
-   * [[string]] **algorithm** – Cryptographic digest algorithm to use.
+* [[string]] **private_key** – PEM-formatted secret key to use for the HMAC hash.
+* [[string]] **msg** – Message string to be hashed.
+* [[string]] **algorithm** – Cryptographic digest algorithm to use.
 
 This function supports md5, sha1, sha224, sha256, sha384, sha512 for **algorithm**.
 
@@ -47,7 +47,7 @@ default
 ## See Also
 ### Functions
 * [[llSignRSA]]
-   * [[llVerifyRSA]]
-   * [[llSHA1String]]
-   * [[llSHA256String]]
-   * [[llMD5String]]
+* [[llVerifyRSA]]
+* [[llSHA1String]]
+* [[llSHA256String]]
+* [[llMD5String]]

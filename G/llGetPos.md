@@ -4,7 +4,7 @@ Returns a vector representing the current position of the object in region coord
 ## Caveats
 * When called from the root of an attachment, returns the wearer's region position. To see the position used, enable **Develop>Avatar>Display Agent Target** and use the red crosshair. If the avatar is sitting on an object, the red crosshair may be hidden by the white one, in the same position.
 
-* When called in an attachment's child prim, the position given is again relative to the *avatar's* root position and rotation, but with the offset from the root prim added. Visually, the reported position will only be correct if the object's root is attached to [ATTACH_AVATAR_CENTER](https://wiki.secondlife.com/wiki/ATTACH_AVATAR_CENTER), at [ZERO_ROTATION](https://wiki.secondlife.com/wiki/ZERO_ROTATION) and [ZERO_VECTOR](https://wiki.secondlife.com/wiki/ZERO_VECTOR). Moving the attachment's root or changing the attachment point will not affect the reported position. Avatar animation is invisible to the simulator, so it also does not affect the reported position.
+* When called in an attachment's child prim, the position given is again relative to the *avatar's* root position and rotation, but with the offset from the root prim added. Visually, the reported position will only be correct if the object's root is attached to [[ATTACH_AVATAR_CENTER]], at [[ZERO_ROTATION]] and [[ZERO_VECTOR]]. Moving the attachment's root or changing the attachment point will not affect the reported position. Avatar animation is invisible to the simulator, so it also does not affect the reported position.
 
 ## Examples
 ### Example 1
@@ -40,8 +40,8 @@ default
 ## See Also
 ### Functions
 * [[llGetLocalPos]] – Gets the prim [local](https://wiki.secondlife.com/wiki/Viewer_coordinate_frames#Local) position
-   * [[llGetPrimitiveParams]] – Gets prim properties
-   * [[llGetRootPosition]] – Gets the root prims position
-   * [[llSetPos]] – Sets the prim position
-   * [[llSetPrimitiveParams]] – Sets prim properties
-   * [[llSetLinkPrimitiveParams]] – Sets linked prim properties
+* [[llGetPrimitiveParams]] – Gets prim properties
+* [[llGetRootPosition]] – Gets the root prims position
+* [[llSetPos]] – Sets the prim position
+* [[llSetPrimitiveParams]] – Sets prim properties
+* [[llSetLinkPrimitiveParams]] – Sets linked prim properties

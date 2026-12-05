@@ -1,12 +1,12 @@
 # [Function](functions): llSetLinkTexture( [[integer]] link, [[string]] texture, [[integer]] face );
 Applies texture (UUID or inventory name) to face of the linked prim link.
 
-   * [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
-   * [[string]] **texture** – Name of a texture in the prim's inventory, or a UUID.
-   * [[integer]] **face** – Face number or ALL_SIDES.
+* [[integer]] **link** – Link number (1 for root, >1 for children) or a LINK_* flag.
+* [[string]] **texture** – Name of a texture in the prim's inventory, or a UUID.
+* [[integer]] **face** – Face number or ALL_SIDES.
 
 ## Caveats
-   * This function causes the script to sleep for 0.2 seconds.
+* This function causes the script to sleep for 0.2 seconds.
 
 ## Examples
 ### Example 1
@@ -54,7 +54,7 @@ SetLinkTextureFast(integer link, string texture, integer face)
 ## See Also
 ### Functions
 * [[llSetLinkAlpha]]
-   * [[llSetLinkColor]]
-   * [[llSetLinkPrimitiveParams]]
+* [[llSetLinkColor]]
+* [[llSetLinkPrimitiveParams]]
 ### Articles
 * [Internal Textures](https://wiki.secondlife.com/wiki/Internal_Textures)

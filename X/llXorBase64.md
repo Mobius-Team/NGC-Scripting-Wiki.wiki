@@ -1,8 +1,8 @@
 # [Function](functions): [[string]] llXorBase64( [[string]] str1, [[string]] str2 );
 Correctly performs a bitwise exclusive OR (XOR) on Base64 strings str1 and str2, returning the result as a Base64 string. The string str2 repeats if it is shorter than str1.
 
-   * [[string]] **str1** – First Base64 string.
-   * [[string]] **str2** – Second Base64 string (will repeat if shorter than str1).
+* [[string]] **str1** – First Base64 string.
+* [[string]] **str2** – Second Base64 string (will repeat if shorter than str1).
 
 **str2** repeats if it is shorter than **str1**. If the inputs are not Base64 strings the result will be erratic.
 

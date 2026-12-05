@@ -3,8 +3,8 @@
 Deprecated. Creates a channel to listen for incoming XML-RPC calls, triggering a remote_data event with the channel ID once available.
 
 ## Caveats
-   * This function causes the script to sleep for 1 second.
-   * This function is deprecated.
+* This function causes the script to sleep for 1 second.
+* This function is deprecated.
 * **XML-RPC should not be used anymore.  Use http-in instead, see [LSL_http_server](https://wiki.secondlife.com/wiki/LSL_http_server).**
 * If an object moves from one region to another it must re-open the channel
    * The object will get the *same* channel as before, but without re-opening no requests will get through

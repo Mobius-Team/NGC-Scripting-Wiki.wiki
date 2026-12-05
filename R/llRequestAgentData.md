@@ -1,16 +1,16 @@
 # [Function](functions): [[key]] llRequestAgentData( [[key]] id, [[integer]] data );
 Asynchronously requests the specified data category (DATA_*) about the agent id. Triggers a dataserver event with the results and returns a key query handle.
 
-   * [[key]] **id** – UUID of the agent.
-   * [[integer]] **data** – DATA_* category flag of the requested information.
+* [[key]] **id** – UUID of the agent.
+* [[integer]] **data** – DATA_* category flag of the requested information.
 
 | **data** Constant | Type | Description |
 | :--- | :--- | :--- |
 
 ## Caveats
-   * This function causes the script to sleep for 0.1 seconds.
-* [DATA_BORN](https://wiki.secondlife.com/wiki/DATA_BORN) is not UTC. It is Pacific Time based.
-* It's worth restating: if the requested data does not exist - or if the key given is not for an agent - then [dataserver](https://wiki.secondlife.com/wiki/dataserver) will **not** be raised.
+* This function causes the script to sleep for 0.1 seconds.
+* [[DATA_BORN]] is not UTC. It is Pacific Time based.
+* It's worth restating: if the requested data does not exist - or if the key given is not for an agent - then [[dataserver]] will **not** be raised.
 
 ## Examples
 ### Example 1
@@ -106,4 +106,4 @@ default
 ### Functions
 * [[llGetAgentInfo]]
 ### Events
-* [dataserver](https://wiki.secondlife.com/wiki/dataserver)
+* [[dataserver]]

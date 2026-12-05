@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llChar( [[integer]] val );
 Constructs and returns a single-character string from the given Unicode codepoint ordinal.
 
-   * [[integer]] **val** – Unicode codepoint integer (ordinal) to convert.
+* [[integer]] **val** – Unicode codepoint integer (ordinal) to convert.
 
 This function returns a single character string generated from the character at the indicated UTF-32 codepoint.
 
@@ -55,6 +55,6 @@ default
 ## See Also
 ### Functions
 * [[llOrd]] Convert a character into an ordinal
-   * [[llHash]] Calculate a 32bit hash for a string
+* [[llHash]] Calculate a 32bit hash for a string
 ### Articles
 * [UTF-32](https://en.wikipedia.org/wiki/UTF-32)

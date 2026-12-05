@@ -1,8 +1,8 @@
 # [Function](functions): llPlaySound( [[string]] sound, [[float]] volume );
 Plays the specified sound once at volume, attached to the object. Only one sound can be attached to a prim at a time; new sounds or calling [[llStopSound]] stops previous playback. A second call with the same sound adjusts the volume without restarting it.
 
-   * [[string]] **sound** – Name of a sound in the prim's inventory, or a UUID.
-   * [[float]] **volume** – Volume level to set, between 0.0 (silent) and 1.0 (loud).
+* [[string]] **sound** – Name of a sound in the prim's inventory, or a UUID.
+* [[float]] **volume** – Volume level to set, between 0.0 (silent) and 1.0 (loud).
 
 ## Caveats
 * A call to llPlaySound replaces any other sound (so that only one sound can be played at the same time from the same prim), except sounds started with the deprecated [[llSound]] which always plays sound files till the end.
@@ -31,15 +31,15 @@ default
 ## See Also
 ### Functions
 * [[llTriggerSound]] – Plays a sound unattached.
-   * [[llTriggerSoundLimited]]
-   * [[llLoopSound]] – Plays a sound attached.
-   * [[llLoopSoundMaster]]
-   * [[llLoopSoundSlave]]
-   * [[llPlaySoundSlave]]
-   * [[llSetSoundQueueing]] – Sets a prim property which allows sounds to be queued, instead of overwriting each other.
-   * [[llStopSound]]
-   * [[llLinkPlaySound]] – Plays a sound from a prim in the linkset, with flexible options.
-   * [[llPreloadSound]] – Preloads sound on viewers in range.
-   * [[llAdjustSoundVolume]] – Adjusts volume of attached sound.
+* [[llTriggerSoundLimited]]
+* [[llLoopSound]] – Plays a sound attached.
+* [[llLoopSoundMaster]]
+* [[llLoopSoundSlave]]
+* [[llPlaySoundSlave]]
+* [[llSetSoundQueueing]] – Sets a prim property which allows sounds to be queued, instead of overwriting each other.
+* [[llStopSound]]
+* [[llLinkPlaySound]] – Plays a sound from a prim in the linkset, with flexible options.
+* [[llPreloadSound]] – Preloads sound on viewers in range.
+* [[llAdjustSoundVolume]] – Adjusts volume of attached sound.
 ### Articles
 * [Sound Clips](https://wiki.secondlife.com/wiki/Sound_Clips)  – Specifications for uploading sounds.

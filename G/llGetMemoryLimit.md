@@ -30,6 +30,6 @@ default
 ## See Also
 ### Functions
 * [[llSetMemoryLimit]]
-   * [[llGetFreeMemory]]
-   * [[llGetUsedMemory]]
-   * [[llGetObjectDetails]]
+* [[llGetFreeMemory]]
+* [[llGetUsedMemory]]
+* [[llGetObjectDetails]]

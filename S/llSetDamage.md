@@ -1,10 +1,10 @@
 # [Function](functions): llSetDamage( [[float]] damage );
 Sets the amount of damage delivered when this object hits an avatar. The object is immediately destroyed upon inflicting damage, and no collision event is triggered.
 
-   * [[float]] **damage** – Float damage value to set (range -100.0 for full heal to 100.0 for instant kill).
+* [[float]] **damage** – Float damage value to set (range -100.0 for full heal to 100.0 for instant kill).
 
 For an avatar to take damage when the object collides with an avatar...
-* The object must not be [phantom](https://wiki.secondlife.com/wiki/STATUS_PHANTOM) or [[llVolumeDetect]]([TRUE](https://wiki.secondlife.com/wiki/TRUE))
+* The object must not be [[phantom|STATUS_PHANTOM]] or [[llVolumeDetect]]([[TRUE]])
 * The avatar must be on the land where "Safe (no damage)" is disabled.
    * The object however does not need to be on or even partially over damage enabled land.
 
@@ -49,6 +49,6 @@ default
 ## See Also
 ### Articles
 * [Damage](https://wiki.secondlife.com/wiki/Damage) – How damage works in Second Life
-   * [Death](https://wiki.secondlife.com/wiki/Death) – The concept of death in Second Life
-   * [Combat](https://wiki.secondlife.com/wiki/Combat) – Combat in Second Life
-   * [Weapon](https://wiki.secondlife.com/wiki/Weapon) – Weapons in Second Life
+* [Death](https://wiki.secondlife.com/wiki/Death) – The concept of death in Second Life
+* [Combat](https://wiki.secondlife.com/wiki/Combat) – Combat in Second Life
+* [Weapon](https://wiki.secondlife.com/wiki/Weapon) – Weapons in Second Life

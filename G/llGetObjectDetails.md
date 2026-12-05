@@ -1,8 +1,8 @@
 # [Function](functions): [[list]] llGetObjectDetails( [[key]] id, [[list]] params );
 Returns a list containing the requested parameters of the specified avatar or object id, retrieved in the order requested by params.
 
-   * [[key]] **id** – UUID of the avatar or prim (in the same or adjacent regions) to query.
-   * [[list]] **params** – A list of OBJECT_* flags specifying the attributes to retrieve.
+* [[key]] **id** – UUID of the avatar or prim (in the same or adjacent regions) to query.
+* [[list]] **params** – A list of OBJECT_* flags specifying the attributes to retrieve.
 
 **id Parameter**
 
@@ -18,24 +18,25 @@ The **params** list is used to indicate the object attributes of interest. The o
    * If **params** contains non-[[integer]] types, those values will be silently ignored.
 
 An empty list if **id** is not found.
+
 `OBJECT_UNKNOWN_DETAIL` is returned when passed an invalid integer parameter.
 
 ## Caveats
-* [OBJECT_ROT](https://wiki.secondlife.com/wiki/OBJECT_ROT) will return an accurate facing for Avatars seated or in mouselook, but only a rough direction otherwise.
+* [[OBJECT_ROT]] will return an accurate facing for Avatars seated or in mouselook, but only a rough direction otherwise.
 * Adjacent regions are not searched for prims which match **id**.
 * Information for avatars that can no longer be found will still be available for a short period (about 45 seconds) but it is not updated.
 * Items in **params** that are not integers are silently ignored, `OBJECT_UNKNOWN_DETAIL` is not returned.
 * This function does not return information about items in inventory.
-* [[llTargetOmega]] will only effect the return of [OBJECT_ROT](https://wiki.secondlife.com/wiki/OBJECT_ROT) if the object is [physical](https://wiki.secondlife.com/wiki/STATUS_PHYSICS). If the object is not physical then the original start rotation is returned, [[llTargetOmega]] is a client side effect.
+* [[llTargetOmega]] will only effect the return of [[OBJECT_ROT]] if the object is [[physical|STATUS_PHYSICS]]. If the object is not physical then the original start rotation is returned, [[llTargetOmega]] is a client side effect.
 * `OBJECT_SCRIPT_MEMORY` reports the maximum memory that all scripts in an object could use, not the actual amount of real memory currently used.  In particular, [Mono](https://wiki.secondlife.com/wiki/Mono) scripts only report the default 64K or what they chose with [[llSetMemoryLimit]], not the current dynamic allocation that is only accessible from within the script. For [LSO](https://wiki.secondlife.com/wiki/LSO) scripts, the 16K is real usage in all cases. In practice, this makes the number reported a worst case scenario.
 * `OBJECT_RUNNING_SCRIPT_COUNT` includes crashed scripts in its count.
-* `OBJECT_REZZER_KEY` will return [NULL_KEY](https://wiki.secondlife.com/wiki/NULL_KEY) for objects rezzed prior to server version 16.01.16.310114
+* `OBJECT_REZZER_KEY` will return [[NULL_KEY]] for objects rezzed prior to server version 16.01.16.310114
 * Objects copied in-world between server versions 16.01.16.310114 & 16.10.14.320687 return the object's creator key for rezzer key.
 * Child prims linked before server version 17.11.11.510664 return the root prim's rezzer key.
 * Child prims delinked before server version 17.11.11.510664 return NULL_KEY for rezzer key.
 * When targeting an agent with `OBJECT_REZZER_KEY` while they are sitting on an object, the rezzer key of the object's root prim is returned.
 * When targeting an attachment with `OBJECT_MASS`, the mass of the avatar (or that of the avatar's sat-upon object) is returned.
-* Since `OBJECT_GROUP` returns [NULL_KEY](https://wiki.secondlife.com/wiki/NULL_KEY) for avatars, a workaround is required to acquire an avatar's active group. A common approach is to query the avatar's attachments with [[llGetAttachedList]] and if at least one is found, get the OBJECT_GROUP for that attachment as it is likely to match the avatar's group.
+* Since `OBJECT_GROUP` returns [[NULL_KEY]] for avatars, a workaround is required to acquire an avatar's active group. A common approach is to query the avatar's attachments with [[llGetAttachedList]] and if at least one is found, get the OBJECT_GROUP for that attachment as it is likely to match the avatar's group.
 
 ## Examples
 ### Example 1
@@ -169,10 +170,10 @@ integer isLindenTreeOrGrass(key id){
 ## See Also
 ### Functions
 * [[llKey2Name]]
-   * [[llGetPrimitiveParams]]
-   * [[llSetLinkPrimitiveParams]]
-   * [[llSetPrimitiveParams]]
-   * [[llGetParcelDetails]]
+* [[llGetPrimitiveParams]]
+* [[llSetLinkPrimitiveParams]]
+* [[llSetPrimitiveParams]]
+* [[llGetParcelDetails]]
 ### Articles
 * Detected
-   * [Prim Attribute Overloading](https://wiki.secondlife.com/wiki/Prim_Attribute_Overloading)
+* [Prim Attribute Overloading](https://wiki.secondlife.com/wiki/Prim_Attribute_Overloading)

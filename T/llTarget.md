@@ -1,8 +1,8 @@
 # [Function](functions): [[integer]] llTarget( [[vector]] position, [[float]] range );
 Registers a positional target at position with a leeway radius range. This triggers at_target and not_at_target events. Returns an integer handle to unregister the target via [[llTargetRemove]].
 
-   * [[vector]] **position** – Target position vector in region coordinates.
-   * [[float]] **range** – Radius tolerance in meters surrounding the target position.
+* [[vector]] **position** – Target position vector in region coordinates.
+* [[float]] **range** – Radius tolerance in meters surrounding the target position.
 
 A similar function exists for rotations: llRotTarget
 
@@ -10,7 +10,7 @@ This function does not move the object, to do that use llSetPos or llMoveToTarge
 
 ## Caveats
 * The position always references the current region. If you set llTarget to <100, 100, 100> while in Region A and then move the object to region B, the target automatically becomes <100, 100, 100> in Region B.
-* The position can be set outside the region boundaries, but [at_target](https://wiki.secondlife.com/wiki/at_target) can only happen if the range extends into the current region.  The part of the range outside the current region will not activate [at_target](https://wiki.secondlife.com/wiki/at_target).
+* The position can be set outside the region boundaries, but [[at_target]] can only happen if the range extends into the current region.  The part of the range outside the current region will not activate [[at_target]].
 * Only 8 targets can be active to a script. Additional llTarget will remove the oldest target set.
 
 ## Examples
@@ -50,8 +50,8 @@ default
 ## See Also
 ### Functions
 * [[llTargetRemove]] – Cancel a target position
-   * [[llRotTarget]] – Register a target rotation
-   * [[llRotTargetRemove]] – Cancel a target rotation
+* [[llRotTarget]] – Register a target rotation
+* [[llRotTargetRemove]] – Cancel a target rotation
 ### Events
-* [at_target](https://wiki.secondlife.com/wiki/at_target) [not_at_target](https://wiki.secondlife.com/wiki/not_at_target) – positional target events
-   * [at_rot_target](https://wiki.secondlife.com/wiki/at_rot_target) [not_at_rot_target](https://wiki.secondlife.com/wiki/not_at_rot_target) – rotational target events
+* [[at_target]] [[not_at_target]] – positional target events
+* [[at_rot_target]] [[not_at_rot_target]] – rotational target events

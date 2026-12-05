@@ -1,10 +1,10 @@
 # [Function](functions): [[list]] llList2ListStrided( [[list]] src, [[integer]] start_index, [[integer]] end_index, [[integer]] stride );
 Returns a new list containing the first element of every stride in the strided list src within the inclusive range from start to end.
 
-   * [[list]] **src** – Source strided list.
-   * [[integer]] **start_index** – Zero-based start index (inclusive).
-   * [[integer]] **end_index** – Zero-based end index (inclusive).
-   * [[integer]] **stride** – Number of entries per stride (defaults to 1 if less than 1).
+* [[list]] **src** – Source strided list.
+* [[integer]] **start_index** – Zero-based start index (inclusive).
+* [[integer]] **end_index** – Zero-based end index (inclusive).
+* [[integer]] **stride** – Number of entries per stride (defaults to 1 if less than 1).
 
 ## Examples
 ### Example 1

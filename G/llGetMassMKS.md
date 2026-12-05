@@ -26,9 +26,9 @@ default
 ## See Also
 ### Functions
 * [[llGetObjectMass]] – Gets the object mass (in Lindograms)
-   * [[llGetForce]] – Gets the objects force
-   * [[llGetOmega]]
-   * [[llGetVel]]
-   * [[llGetTorque]]
-   * [[llGetAccel]]
-   * [[llGetMass]] – Get the mass of an object (in Lindograms)
+* [[llGetForce]] – Gets the objects force
+* [[llGetOmega]]
+* [[llGetVel]]
+* [[llGetTorque]]
+* [[llGetAccel]]
+* [[llGetMass]] – Get the mass of an object (in Lindograms)

@@ -1,9 +1,9 @@
 # [Function](functions): [[integer]] llListFindListNext( [[list]] src, [[list]] test, [[integer]] instance );
 Returns the integer index of the specified instance of list test within the list src (returns -1 if not found).
 
-   * [[list]] **src** – List to search within.
-   * [[list]] **test** – List elements to search for.
-   * [[integer]] **instance** – Zero-based occurrence index of the match to find.
+* [[list]] **src** – List to search within.
+* [[list]] **test** – List elements to search for.
+* [[integer]] **instance** – Zero-based occurrence index of the match to find.
 
 If **test** is not found in **src**, -1 (in LSL) or nil (in SLua) is returned.
 

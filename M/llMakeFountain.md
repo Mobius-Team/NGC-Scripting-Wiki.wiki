@@ -2,19 +2,19 @@
 ![Deprecated](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Deprecated.png)
 Deprecated. Generates a fountain of particles. Use [[llParticleSystem]] instead.
 
-   * [[integer]] **particles**
-   * [[float]] **scale**
-   * [[float]] **vel**
-   * [[float]] **lifetime**
-   * [[float]] **arc**
-   * [[integer]] **bounce**
-   * [[string]] **texture** – Name of a texture in the prim's inventory, or a UUID.
-   * [[vector]] **offset** – Offset relative to the prim's position (expressed in local coordinates; completely ignored by the system).
-   * [[float]] **bounce_offset**
+* [[integer]] **particles**
+* [[float]] **scale**
+* [[float]] **vel**
+* [[float]] **lifetime**
+* [[float]] **arc**
+* [[integer]] **bounce**
+* [[string]] **texture** – Name of a texture in the prim's inventory, or a UUID.
+* [[vector]] **offset** – Offset relative to the prim's position (expressed in local coordinates; completely ignored by the system).
+* [[float]] **bounce_offset**
 
 ## Caveats
-   * This function causes the script to sleep for 0.1 seconds.
-   * This function is deprecated; use [[llParticleSystem]] instead.
+* This function causes the script to sleep for 0.1 seconds.
+* This function is deprecated; use [[llParticleSystem]] instead.
 
 ## Notes
 Beginning in 1.14, the simulator will be using [[llParticleSystem]] to emulate legacy llMakeFountain particles.

@@ -2,8 +2,8 @@
 ![Exp](https://github.com/Mobius-Team/YEngineWiki/blob/main/Img/LSLKey/Exp.png)
 Forces the avatar specified by agent_id (who must be participating in the experience) to sit on the sit target of the prim indicated by link. If occupied, searches down the linkset for an available sit target. Returns an integer.
 
-   * [[key]] **agent_id** – UUID of the avatar being forced to sit.
-   * [[integer]] **link** – Link number for the prim containing the desired sit target.
+* [[key]] **agent_id** – UUID of the avatar being forced to sit.
+* [[integer]] **link** – Link number for the prim containing the desired sit target.
 
 If successful, this method returns SIT_OK.  
 
@@ -20,7 +20,7 @@ If there are no valid sit targets remaining in the linkset this method returns N
 If the avatar does not have access to the parcel containing the prim running this script, this call fails.
 
 ## Caveats
-   * This function requires an [[Experience|Experience-Tools]].
+* This function requires an [[Experience|Experience-Tools]].
 * The SIT_OK constant is only present on Lua-enabled sims. On older sims, use it's value of 1 instead
 
 ## Examples
@@ -52,7 +52,7 @@ default
 ```
 
 ## Notes
-This function was introduced in conjunction with new [[primitive parameter|llSetPrimitiveParams]] constants: [PRIM_ALLOW_UNSIT](https://wiki.secondlife.com/wiki/PRIM_ALLOW_UNSIT), [PRIM_SCRIPTED_SITS_ONLY](https://wiki.secondlife.com/wiki/PRIM_SCRIPTED_SITS_ONLY), and [PRIM_SIT_TARGET](https://wiki.secondlife.com/wiki/PRIM_SIT_TARGET).
+This function was introduced in conjunction with new [[primitive parameter|llSetPrimitiveParams]] constants: [[PRIM_ALLOW_UNSIT]], [PRIM_SCRIPTED_SITS_ONLY](https://wiki.secondlife.com/wiki/PRIM_SCRIPTED_SITS_ONLY), and [[PRIM_SIT_TARGET]].
 
 ## See Also
 ### Functions
@@ -65,6 +65,6 @@ This function was introduced in conjunction with new [[primitive parameter|llSet
 
 ### Constants
 
-* [PRIM_ALLOW_UNSIT](https://wiki.secondlife.com/wiki/PRIM_ALLOW_UNSIT)
-* [PRIM_SCRIPTED_SIT_ONLY](https://wiki.secondlife.com/wiki/PRIM_SCRIPTED_SIT_ONLY)
-* [PRIM_SIT_TARGET](https://wiki.secondlife.com/wiki/PRIM_SIT_TARGET)
+* [[PRIM_ALLOW_UNSIT]]
+* [[PRIM_SCRIPTED_SIT_ONLY]]
+* [[PRIM_SIT_TARGET]]

@@ -1,7 +1,7 @@
 # [Function](functions): [[string]] llUnescapeURL( [[string]] url );
 Returns a string representing the unescaped/decoded version of url, replacing '%20' with spaces and decoding raw UTF-8 characters.
 
-   * [[string]] **url** – Escaped URL string to decode.
+* [[string]] **url** – Escaped URL string to decode.
 
 ## Caveats
 * The [hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal) encoded representation of [UTF-8](https://en.wikipedia.org/wiki/UTF-8) [byte](https://en.wikipedia.org/wiki/Byte) encoding is the only supported means of access to non ASCII7 characters (Unicode characters).
@@ -42,5 +42,5 @@ default
 * [[llEscapeURL]] – Opposite of llUnescapeURL
 ### Articles
 * [UTF-8](https://wiki.secondlife.com/wiki/UTF-8)
-   * Base64
-   * [Combined Library: UnicodeIntegerToUTF8](https://wiki.secondlife.com/wiki/Combined_Library#Unicode_Integer_to_UTF8) – Easily convert unicode character codes to string form.
+* Base64
+* [Combined Library: UnicodeIntegerToUTF8](https://wiki.secondlife.com/wiki/Combined_Library#Unicode_Integer_to_UTF8) – Easily convert unicode character codes to string form.

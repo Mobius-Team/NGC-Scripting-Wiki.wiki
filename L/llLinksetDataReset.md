@@ -25,13 +25,13 @@ default
 ## See Also
 ### Functions
 * [[llLinksetDataAvailable]]
-   * [[llLinksetDataCountFound]]
-   * [[llLinksetDataCountKeys]]
-   * [[llLinksetDataDelete]]
-   * [[llLinksetDataDeleteFound]]
-   * [[llLinksetDataFindKeys]]
-   * [[llLinksetDataListKeys]]
-   * [[llLinksetDataRead]]
-   * [[llLinksetDataWrite]]
+* [[llLinksetDataCountFound]]
+* [[llLinksetDataCountKeys]]
+* [[llLinksetDataDelete]]
+* [[llLinksetDataDeleteFound]]
+* [[llLinksetDataFindKeys]]
+* [[llLinksetDataListKeys]]
+* [[llLinksetDataRead]]
+* [[llLinksetDataWrite]]
 ### Events
-* [linkset_data](https://wiki.secondlife.com/wiki/linkset_data)
+* [[linkset_data]]

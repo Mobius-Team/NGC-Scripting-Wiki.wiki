@@ -1,7 +1,7 @@
 # [Function](functions): llStartObjectAnimation( [[string]] anim );
 Starts the specified animation anim (inventory or built-in) on the rigged mesh object associated with the current script.
 
-   * [[string]] **anim** – Name of the animation in the prim's inventory, or the built-in animation name.
+* [[string]] **anim** – Name of the animation in the prim's inventory, or the built-in animation name.
 
 ## Caveats
 * Unlike with [[llStartAnimation]], Animesh non-looping animations must explicitly be removed from the [[llGetObjectAnimationNames]] list with [[llStopObjectAnimation]], and cannot be started again until they are removed. This persists through script resets. [BUG-21594](https://jira.secondlife.com/browse/BUG-215954)
@@ -70,4 +70,4 @@ Animated objects work by associating a skeleton with a linkset containing one or
 ## See Also
 ### Functions
 * [[llStopObjectAnimation]] – Stop playing an animation in the current object
-   * [[llGetObjectAnimationNames]] – List currently playing animations in the current object
+* [[llGetObjectAnimationNames]] – List currently playing animations in the current object

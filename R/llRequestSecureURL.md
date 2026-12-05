@@ -3,8 +3,8 @@ Asynchronously requests one secure HTTPS (SSL, port 12043) URL for use by this o
 
 ## Caveats
 * HTTPS-in uses port Mono (that port is in the URL returned by this method).
-* When a [region](https://wiki.secondlife.com/wiki/region) is (re)started all [HTTP server](https://wiki.secondlife.com/wiki/http_request) URLs are automatically released and invalidated.
-   * Use [CHANGED_REGION_START](https://wiki.secondlife.com/wiki/CHANGED_REGION_START) to detect this so a new URL can be requested.
+* When a [region](https://wiki.secondlife.com/wiki/region) is (re)started all [[HTTP server|http_request]] URLs are automatically released and invalidated.
+   * Use [[CHANGED_REGION_START]] to detect this so a new URL can be requested.
 
 ## Examples
 ### Example 1
@@ -120,9 +120,9 @@ default
 ## See Also
 ### Functions
 * [[llRequestURL]]
-   * [[llGetFreeURLs]]
-   * [[llReleaseURL]]
-   * [[llHTTPResponse]]
-   * [[llGetHTTPHeader]]
+* [[llGetFreeURLs]]
+* [[llReleaseURL]]
+* [[llHTTPResponse]]
+* [[llGetHTTPHeader]]
 ### Articles
 * [LSL http server](https://wiki.secondlife.com/wiki/LSL_http_server)
