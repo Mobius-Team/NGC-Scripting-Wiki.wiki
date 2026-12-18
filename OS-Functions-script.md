@@ -1,0 +1,4 @@
+### Script
+| Function | Description |
+| :------: | :---------- |
+| [[osResetAllScripts]] |  |
